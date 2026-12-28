@@ -1,0 +1,8642 @@
+[
+ {
+  "photo": 2347554,
+  "source": "photo",
+  "question": "How many elephants are there?",
+  "human": "4.",
+  "answer": "Four",
+  "right": 1
+ },
+ {
+  "photo": 2347554,
+  "source": "photo",
+  "question": "What animal is leading the parade?",
+  "human": "An elephant.",
+  "answer": "Elephant",
+  "right": 1
+ },
+ {
+  "photo": 2347554,
+  "source": "photo",
+  "question": "Who is wearing a tie?",
+  "human": "The man in a yellow shirt.",
+  "answer": "Man in white cap (striped shirt, no tie visible)",
+  "right": 0
+ },
+ {
+  "photo": 2347554,
+  "source": "graph",
+  "question": "How many elephants are there?",
+  "human": "4.",
+  "answer": "Six elephants",
+  "right": 0
+ },
+ {
+  "photo": 2347554,
+  "source": "graph",
+  "question": "What animal is leading the parade?",
+  "human": "An elephant.",
+  "answer": "An elephant",
+  "right": 1
+ },
+ {
+  "photo": 2347554,
+  "source": "graph",
+  "question": "Who is wearing a tie?",
+  "human": "The man in a yellow shirt.",
+  "answer": "Man#27 (black tie)",
+  "right": 0
+ },
+ {
+  "photo": 2347554,
+  "source": "both",
+  "question": "How many elephants are there?",
+  "human": "4.",
+  "answer": "3",
+  "right": 0
+ },
+ {
+  "photo": 2347554,
+  "source": "both",
+  "question": "What animal is leading the parade?",
+  "human": "An elephant.",
+  "answer": "An elephant",
+  "right": 1
+ },
+ {
+  "photo": 2347554,
+  "source": "both",
+  "question": "Who is wearing a tie?",
+  "human": "The man in a yellow shirt.",
+  "answer": "The man in the black shirt near the center-left",
+  "right": 0
+ },
+ {
+  "photo": 2390271,
+  "source": "photo",
+  "question": "Who has dark hair?",
+  "human": "The girl.",
+  "answer": "The girl with dark hair.",
+  "right": 1
+ },
+ {
+  "photo": 2390271,
+  "source": "photo",
+  "question": "What color is the frisbee?",
+  "human": "White.",
+  "answer": "White.",
+  "right": 1
+ },
+ {
+  "photo": 2390271,
+  "source": "photo",
+  "question": "What is the girl doing?",
+  "human": "Running on field.",
+  "answer": "Running and throwing a frisbee.",
+  "right": 1
+ },
+ {
+  "photo": 2390271,
+  "source": "graph",
+  "question": "Who has dark hair?",
+  "human": "The girl.",
+  "answer": "Woman#1 has dark hair.",
+  "right": 1
+ },
+ {
+  "photo": 2390271,
+  "source": "graph",
+  "question": "What color is the frisbee?",
+  "human": "White.",
+  "answer": "The frisbee is white.",
+  "right": 1
+ },
+ {
+  "photo": 2390271,
+  "source": "graph",
+  "question": "What is the girl doing?",
+  "human": "Running on field.",
+  "answer": "The woman is running and about to catch the frisbee.",
+  "right": 1
+ },
+ {
+  "photo": 2390271,
+  "source": "both",
+  "question": "Who has dark hair?",
+  "human": "The girl.",
+  "answer": "The woman has dark hair.",
+  "right": 0
+ },
+ {
+  "photo": 2390271,
+  "source": "both",
+  "question": "What color is the frisbee?",
+  "human": "White.",
+  "answer": "The frisbee is white.",
+  "right": 1
+ },
+ {
+  "photo": 2390271,
+  "source": "both",
+  "question": "What is the girl doing?",
+  "human": "Running on field.",
+  "answer": "The girl is running and catching a frisbee.",
+  "right": 1
+ },
+ {
+  "photo": 2372896,
+  "source": "photo",
+  "question": "How tall is the grass?",
+  "human": "Very tall.",
+  "answer": "Tall, about knee-to-waist height",
+  "right": 1
+ },
+ {
+  "photo": 2372896,
+  "source": "photo",
+  "question": "What is the most visible part of body?",
+  "human": "Side of face.",
+  "answer": "Trunk",
+  "right": 0
+ },
+ {
+  "photo": 2372896,
+  "source": "photo",
+  "question": "Who is walking through grass?",
+  "human": "The elepahnt.",
+  "answer": "Elephant",
+  "right": 1
+ },
+ {
+  "photo": 2372896,
+  "source": "graph",
+  "question": "How tall is the grass?",
+  "human": "Very tall.",
+  "answer": "Tall (tall grass#40)",
+  "right": 1
+ },
+ {
+  "photo": 2372896,
+  "source": "graph",
+  "question": "What is the most visible part of body?",
+  "human": "Side of face.",
+  "answer": "Ear (ear#37, ear#29, ear#23, ear#16 and eye are all large, but ears are most listed)",
+  "right": 0
+ },
+ {
+  "photo": 2372896,
+  "source": "graph",
+  "question": "Who is walking through grass?",
+  "human": "The elepahnt.",
+  "answer": "Elephant#18",
+  "right": 1
+ },
+ {
+  "photo": 2372896,
+  "source": "both",
+  "question": "How tall is the grass?",
+  "human": "Very tall.",
+  "answer": "Tall, reaching about waist-high on the elephant",
+  "right": 1
+ },
+ {
+  "photo": 2372896,
+  "source": "both",
+  "question": "What is the most visible part of body?",
+  "human": "Side of face.",
+  "answer": "Trunk",
+  "right": 0
+ },
+ {
+  "photo": 2372896,
+  "source": "both",
+  "question": "Who is walking through grass?",
+  "human": "The elepahnt.",
+  "answer": "Elephant",
+  "right": 1
+ },
+ {
+  "photo": 2374414,
+  "source": "photo",
+  "question": "Where is this animal?",
+  "human": "Zoo.",
+  "answer": "Outdoors, at a zoo enclosure",
+  "right": 1
+ },
+ {
+  "photo": 2374414,
+  "source": "photo",
+  "question": "Where is the zebra's mane located?",
+  "human": "The zebra's mane is located on top and runs along the back.",
+  "answer": "On top of its neck/head",
+  "right": 0
+ },
+ {
+  "photo": 2374414,
+  "source": "photo",
+  "question": "Where is the fence relative to the animal?",
+  "human": "Behind.",
+  "answer": "Behind the zebra",
+  "right": 1
+ },
+ {
+  "photo": 2374414,
+  "source": "graph",
+  "question": "Where is this animal?",
+  "human": "Zoo.",
+  "answer": "Zoo enclosure, outdoors",
+  "right": 1
+ },
+ {
+  "photo": 2374414,
+  "source": "graph",
+  "question": "Where is the zebra's mane located?",
+  "human": "The zebra's mane is located on top and runs along the back.",
+  "answer": "On the zebra's neck",
+  "right": 1
+ },
+ {
+  "photo": 2374414,
+  "source": "graph",
+  "question": "Where is the fence relative to the animal?",
+  "human": "Behind.",
+  "answer": "Around the zebra, enclosing it",
+  "right": 0
+ },
+ {
+  "photo": 2374414,
+  "source": "both",
+  "question": "Where is this animal?",
+  "human": "Zoo.",
+  "answer": "A zoo or wildlife enclosure with sandy ground.",
+  "right": 1
+ },
+ {
+  "photo": 2374414,
+  "source": "both",
+  "question": "Where is the zebra's mane located?",
+  "human": "The zebra's mane is located on top and runs along the back.",
+  "answer": "Along the top of its neck.",
+  "right": 0
+ },
+ {
+  "photo": 2374414,
+  "source": "both",
+  "question": "Where is the fence relative to the animal?",
+  "human": "Behind.",
+  "answer": "Behind the zebra, in the background.",
+  "right": 1
+ },
+ {
+  "photo": 2390693,
+  "source": "photo",
+  "question": "How many women are pictured?",
+  "human": "5.",
+  "answer": "Three women are visible.",
+  "right": 0
+ },
+ {
+  "photo": 2390693,
+  "source": "photo",
+  "question": "What woman is wearing a straw hat?",
+  "human": "The woman on the left.",
+  "answer": "The woman on the left wears the straw hat.",
+  "right": 1
+ },
+ {
+  "photo": 2390693,
+  "source": "photo",
+  "question": "What is the hair color of the woman on the right?",
+  "human": "Black.",
+  "answer": "The woman on the right has dark hair.",
+  "right": 1
+ },
+ {
+  "photo": 2390693,
+  "source": "graph",
+  "question": "How many women are pictured?",
+  "human": "5.",
+  "answer": "11",
+  "right": 0
+ },
+ {
+  "photo": 2390693,
+  "source": "graph",
+  "question": "What woman is wearing a straw hat?",
+  "human": "The woman on the left.",
+  "answer": "Woman#26 (also old woman#34)",
+  "right": 0
+ },
+ {
+  "photo": 2390693,
+  "source": "graph",
+  "question": "What is the hair color of the woman on the right?",
+  "human": "Black.",
+  "answer": "Black",
+  "right": 1
+ },
+ {
+  "photo": 2390693,
+  "source": "both",
+  "question": "How many women are pictured?",
+  "human": "5.",
+  "answer": "About 4 women.",
+  "right": 0
+ },
+ {
+  "photo": 2390693,
+  "source": "both",
+  "question": "What woman is wearing a straw hat?",
+  "human": "The woman on the left.",
+  "answer": "The woman on the left, under the straw hat.",
+  "right": 1
+ },
+ {
+  "photo": 2390693,
+  "source": "both",
+  "question": "What is the hair color of the woman on the right?",
+  "human": "Black.",
+  "answer": "Black.",
+  "right": 1
+ },
+ {
+  "photo": 2378507,
+  "source": "photo",
+  "question": "How many giraffes are in the photo?",
+  "human": "One.",
+  "answer": "One giraffe",
+  "right": 1
+ },
+ {
+  "photo": 2378507,
+  "source": "photo",
+  "question": "Where is the giraffe?",
+  "human": "Fenced enclosure.",
+  "answer": "Standing behind a wire fence on grass",
+  "right": 1
+ },
+ {
+  "photo": 2378507,
+  "source": "photo",
+  "question": "Where is this taking place?",
+  "human": "The zoo.",
+  "answer": "A zoo or wildlife park",
+  "right": 1
+ },
+ {
+  "photo": 2378507,
+  "source": "graph",
+  "question": "How many giraffes are in the photo?",
+  "human": "One.",
+  "answer": "Three giraffes",
+  "right": 0
+ },
+ {
+  "photo": 2378507,
+  "source": "graph",
+  "question": "Where is the giraffe?",
+  "human": "Fenced enclosure.",
+  "answer": "Standing in an enclosure, on grass",
+  "right": 1
+ },
+ {
+  "photo": 2378507,
+  "source": "graph",
+  "question": "Where is this taking place?",
+  "human": "The zoo.",
+  "answer": "A wildlife park or zoo",
+  "right": 1
+ },
+ {
+  "photo": 2378507,
+  "source": "both",
+  "question": "How many giraffes are in the photo?",
+  "human": "One.",
+  "answer": "One giraffe",
+  "right": 1
+ },
+ {
+  "photo": 2378507,
+  "source": "both",
+  "question": "Where is the giraffe?",
+  "human": "Fenced enclosure.",
+  "answer": "Behind a wire fence, on grass",
+  "right": 1
+ },
+ {
+  "photo": 2378507,
+  "source": "both",
+  "question": "Where is this taking place?",
+  "human": "The zoo.",
+  "answer": "A zoo or wildlife park",
+  "right": 1
+ },
+ {
+  "photo": 2357217,
+  "source": "photo",
+  "question": "What is the airplane's main color?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2357217,
+  "source": "photo",
+  "question": "What color is the back of the plane?",
+  "human": "Purple.",
+  "answer": "Purple",
+  "right": 1
+ },
+ {
+  "photo": 2357217,
+  "source": "photo",
+  "question": "Where was this taken?",
+  "human": "At an airport.",
+  "answer": "Airport tarmac",
+  "right": 1
+ },
+ {
+  "photo": 2357217,
+  "source": "graph",
+  "question": "What is the airplane's main color?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2357217,
+  "source": "graph",
+  "question": "What color is the back of the plane?",
+  "human": "Purple.",
+  "answer": "Purple",
+  "right": 1
+ },
+ {
+  "photo": 2357217,
+  "source": "graph",
+  "question": "Where was this taken?",
+  "human": "At an airport.",
+  "answer": "Airport",
+  "right": 1
+ },
+ {
+  "photo": 2357217,
+  "source": "both",
+  "question": "What is the airplane's main color?",
+  "human": "White.",
+  "answer": "White and purple",
+  "right": 0
+ },
+ {
+  "photo": 2357217,
+  "source": "both",
+  "question": "What color is the back of the plane?",
+  "human": "Purple.",
+  "answer": "Purple",
+  "right": 1
+ },
+ {
+  "photo": 2357217,
+  "source": "both",
+  "question": "Where was this taken?",
+  "human": "At an airport.",
+  "answer": "Airport tarmac (Thai Airways plane on a runway)",
+  "right": 1
+ },
+ {
+  "photo": 2394581,
+  "source": "photo",
+  "question": "What time does the clock show?",
+  "human": "4:00.",
+  "answer": "About 4:35 (hands appear near 4 and 5)",
+  "right": 0
+ },
+ {
+  "photo": 2394581,
+  "source": "photo",
+  "question": "What is blue in the picture?",
+  "human": "The sky.",
+  "answer": "The sky",
+  "right": 1
+ },
+ {
+  "photo": 2394581,
+  "source": "photo",
+  "question": "What is in the bell tower?",
+  "human": "A bell.",
+  "answer": "A bell",
+  "right": 1
+ },
+ {
+  "photo": 2394581,
+  "source": "graph",
+  "question": "What time does the clock show?",
+  "human": "4:00.",
+  "answer": "4:00",
+  "right": 1
+ },
+ {
+  "photo": 2394581,
+  "source": "graph",
+  "question": "What is blue in the picture?",
+  "human": "The sky.",
+  "answer": "Sky",
+  "right": 1
+ },
+ {
+  "photo": 2394581,
+  "source": "graph",
+  "question": "What is in the bell tower?",
+  "human": "A bell.",
+  "answer": "Bell",
+  "right": 1
+ },
+ {
+  "photo": 2394581,
+  "source": "both",
+  "question": "What time does the clock show?",
+  "human": "4:00.",
+  "answer": "4:00",
+  "right": 1
+ },
+ {
+  "photo": 2394581,
+  "source": "both",
+  "question": "What is blue in the picture?",
+  "human": "The sky.",
+  "answer": "The sky",
+  "right": 1
+ },
+ {
+  "photo": 2394581,
+  "source": "both",
+  "question": "What is in the bell tower?",
+  "human": "A bell.",
+  "answer": "A bell",
+  "right": 1
+ },
+ {
+  "photo": 2345413,
+  "source": "photo",
+  "question": "What color is the sky?",
+  "human": "Blue.",
+  "answer": "Blue",
+  "right": 1
+ },
+ {
+  "photo": 2345413,
+  "source": "photo",
+  "question": "What is in the background?",
+  "human": "Trees.",
+  "answer": "Trees and hills",
+  "right": 1
+ },
+ {
+  "photo": 2345413,
+  "source": "photo",
+  "question": "What color are the sheep?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2345413,
+  "source": "graph",
+  "question": "What color is the sky?",
+  "human": "Blue.",
+  "answer": "Blue",
+  "right": 1
+ },
+ {
+  "photo": 2345413,
+  "source": "graph",
+  "question": "What is in the background?",
+  "human": "Trees.",
+  "answer": "Mountains",
+  "right": 0
+ },
+ {
+  "photo": 2345413,
+  "source": "graph",
+  "question": "What color are the sheep?",
+  "human": "White.",
+  "answer": "White, beige",
+  "right": 0
+ },
+ {
+  "photo": 2345413,
+  "source": "both",
+  "question": "What color is the sky?",
+  "human": "Blue.",
+  "answer": "Blue (clear sky)",
+  "right": 1
+ },
+ {
+  "photo": 2345413,
+  "source": "both",
+  "question": "What is in the background?",
+  "human": "Trees.",
+  "answer": "Trees, hills, and mountains",
+  "right": 1
+ },
+ {
+  "photo": 2345413,
+  "source": "both",
+  "question": "What color are the sheep?",
+  "human": "White.",
+  "answer": "White (cream/beige)",
+  "right": 1
+ },
+ {
+  "photo": 2324501,
+  "source": "photo",
+  "question": "How many wheels can be seen?",
+  "human": "Four.",
+  "answer": "4 wheels",
+  "right": 1
+ },
+ {
+  "photo": 2324501,
+  "source": "photo",
+  "question": "What is the person standing on?",
+  "human": "A skateboard.",
+  "answer": "A longboard (skateboard)",
+  "right": 1
+ },
+ {
+  "photo": 2324501,
+  "source": "photo",
+  "question": "What color is the skateboard?",
+  "human": "Yellow.",
+  "answer": "Natural wood/tan (light brown)",
+  "right": 0
+ },
+ {
+  "photo": 2324501,
+  "source": "graph",
+  "question": "How many wheels can be seen?",
+  "human": "Four.",
+  "answer": "About 16 wheels",
+  "right": 0
+ },
+ {
+  "photo": 2324501,
+  "source": "graph",
+  "question": "What is the person standing on?",
+  "human": "A skateboard.",
+  "answer": "A skateboard",
+  "right": 1
+ },
+ {
+  "photo": 2324501,
+  "source": "graph",
+  "question": "What color is the skateboard?",
+  "human": "Yellow.",
+  "answer": "Tan, wood-colored",
+  "right": 0
+ },
+ {
+  "photo": 2324501,
+  "source": "both",
+  "question": "How many wheels can be seen?",
+  "human": "Four.",
+  "answer": "4 wheels",
+  "right": 1
+ },
+ {
+  "photo": 2324501,
+  "source": "both",
+  "question": "What is the person standing on?",
+  "human": "A skateboard.",
+  "answer": "A longboard",
+  "right": 1
+ },
+ {
+  "photo": 2324501,
+  "source": "both",
+  "question": "What color is the skateboard?",
+  "human": "Yellow.",
+  "answer": "Tan (natural wood)",
+  "right": 0
+ },
+ {
+  "photo": 2401827,
+  "source": "photo",
+  "question": "What are the men playing?",
+  "human": "Baseball.",
+  "answer": "Baseball",
+  "right": 1
+ },
+ {
+  "photo": 2401827,
+  "source": "photo",
+  "question": "What hand is the catcher using?",
+  "human": "His left hand.",
+  "answer": "Left hand",
+  "right": 1
+ },
+ {
+  "photo": 2401827,
+  "source": "photo",
+  "question": "Who is behind the catcher?",
+  "human": "Umpire.",
+  "answer": "Umpire",
+  "right": 1
+ },
+ {
+  "photo": 2401827,
+  "source": "graph",
+  "question": "What are the men playing?",
+  "human": "Baseball.",
+  "answer": "Baseball",
+  "right": 1
+ },
+ {
+  "photo": 2401827,
+  "source": "graph",
+  "question": "What hand is the catcher using?",
+  "human": "His left hand.",
+  "answer": "Left hand",
+  "right": 1
+ },
+ {
+  "photo": 2401827,
+  "source": "graph",
+  "question": "Who is behind the catcher?",
+  "human": "Umpire.",
+  "answer": "Umpire",
+  "right": 1
+ },
+ {
+  "photo": 2401827,
+  "source": "both",
+  "question": "What are the men playing?",
+  "human": "Baseball.",
+  "answer": "Baseball",
+  "right": 1
+ },
+ {
+  "photo": 2401827,
+  "source": "both",
+  "question": "What hand is the catcher using?",
+  "human": "His left hand.",
+  "answer": "Left hand",
+  "right": 1
+ },
+ {
+  "photo": 2401827,
+  "source": "both",
+  "question": "Who is behind the catcher?",
+  "human": "Umpire.",
+  "answer": "Umpire",
+  "right": 1
+ },
+ {
+  "photo": 2341839,
+  "source": "photo",
+  "question": "What color is the flag?",
+  "human": "The flag is red.",
+  "answer": "Red",
+  "right": 1
+ },
+ {
+  "photo": 2341839,
+  "source": "photo",
+  "question": "What color are the boots?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2341839,
+  "source": "photo",
+  "question": "Who is being represented?",
+  "human": "The USA.",
+  "answer": "Olympic skier (Team USA, likely a Winter Olympics racer)",
+  "right": 1
+ },
+ {
+  "photo": 2341839,
+  "source": "graph",
+  "question": "What color is the flag?",
+  "human": "The flag is red.",
+  "answer": "Red",
+  "right": 1
+ },
+ {
+  "photo": 2341839,
+  "source": "graph",
+  "question": "What color are the boots?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2341839,
+  "source": "graph",
+  "question": "Who is being represented?",
+  "human": "The USA.",
+  "answer": "A skier, likely a ski racer or a man skiing downhill",
+  "right": 0
+ },
+ {
+  "photo": 2341839,
+  "source": "both",
+  "question": "What color is the flag?",
+  "human": "The flag is red.",
+  "answer": "Red",
+  "right": 1
+ },
+ {
+  "photo": 2341839,
+  "source": "both",
+  "question": "What color are the boots?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2341839,
+  "source": "both",
+  "question": "Who is being represented?",
+  "human": "The USA.",
+  "answer": "An Olympic alpine skier in a blue race suit",
+  "right": 0
+ },
+ {
+  "photo": 2414814,
+  "source": "photo",
+  "question": "What is beyond the fence?",
+  "human": "Trees.",
+  "answer": "Trees and power lines",
+  "right": 1
+ },
+ {
+  "photo": 2414814,
+  "source": "photo",
+  "question": "What is the man playing?",
+  "human": "Frisbee.",
+  "answer": "Frisbee",
+  "right": 1
+ },
+ {
+  "photo": 2414814,
+  "source": "photo",
+  "question": "What is in the immediate background?",
+  "human": "A fence.",
+  "answer": "Trees",
+  "right": 0
+ },
+ {
+  "photo": 2414814,
+  "source": "graph",
+  "question": "What is beyond the fence?",
+  "human": "Trees.",
+  "answer": "Wood and a metal fence\u2014wait, correction: beyond the fence is wood (a tall wooden structure) and trees.",
+  "right": 1
+ },
+ {
+  "photo": 2414814,
+  "source": "graph",
+  "question": "What is the man playing?",
+  "human": "Frisbee.",
+  "answer": "Frisbee.",
+  "right": 1
+ },
+ {
+  "photo": 2414814,
+  "source": "graph",
+  "question": "What is in the immediate background?",
+  "human": "A fence.",
+  "answer": "Trees and grass.",
+  "right": 0
+ },
+ {
+  "photo": 2414814,
+  "source": "both",
+  "question": "What is beyond the fence?",
+  "human": "Trees.",
+  "answer": "Trees and a power line",
+  "right": 1
+ },
+ {
+  "photo": 2414814,
+  "source": "both",
+  "question": "What is the man playing?",
+  "human": "Frisbee.",
+  "answer": "Frisbee",
+  "right": 1
+ },
+ {
+  "photo": 2414814,
+  "source": "both",
+  "question": "What is in the immediate background?",
+  "human": "A fence.",
+  "answer": "Trees",
+  "right": 0
+ },
+ {
+  "photo": 2384652,
+  "source": "photo",
+  "question": "What color is the umbrella?",
+  "human": "Brown.",
+  "answer": "Yellow and red",
+  "right": 0
+ },
+ {
+  "photo": 2384652,
+  "source": "photo",
+  "question": "What is the lady holding?",
+  "human": "Umbrella.",
+  "answer": "Umbrella handle (a pole)",
+  "right": 1
+ },
+ {
+  "photo": 2384652,
+  "source": "photo",
+  "question": "What is the man riding?",
+  "human": "Horse.",
+  "answer": "A white horse",
+  "right": 1
+ },
+ {
+  "photo": 2384652,
+  "source": "graph",
+  "question": "What color is the umbrella?",
+  "human": "Brown.",
+  "answer": "Red and gold/yellow",
+  "right": 0
+ },
+ {
+  "photo": 2384652,
+  "source": "graph",
+  "question": "What is the lady holding?",
+  "human": "Umbrella.",
+  "answer": "Umbrella",
+  "right": 1
+ },
+ {
+  "photo": 2384652,
+  "source": "graph",
+  "question": "What is the man riding?",
+  "human": "Horse.",
+  "answer": "Horse",
+  "right": 1
+ },
+ {
+  "photo": 2384652,
+  "source": "both",
+  "question": "What color is the umbrella?",
+  "human": "Brown.",
+  "answer": "Red and gold",
+  "right": 0
+ },
+ {
+  "photo": 2384652,
+  "source": "both",
+  "question": "What is the lady holding?",
+  "human": "Umbrella.",
+  "answer": "An umbrella",
+  "right": 1
+ },
+ {
+  "photo": 2384652,
+  "source": "both",
+  "question": "What is the man riding?",
+  "human": "Horse.",
+  "answer": "A white horse",
+  "right": 1
+ },
+ {
+  "photo": 2386889,
+  "source": "photo",
+  "question": "What color is the bat?",
+  "human": "Black.",
+  "answer": "Black",
+  "right": 1
+ },
+ {
+  "photo": 2386889,
+  "source": "photo",
+  "question": "Where are the people?",
+  "human": "Baseball field.",
+  "answer": "On a baseball field",
+  "right": 1
+ },
+ {
+  "photo": 2386889,
+  "source": "photo",
+  "question": "How many people are there?",
+  "human": "Three.",
+  "answer": "Three",
+  "right": 1
+ },
+ {
+  "photo": 2386889,
+  "source": "graph",
+  "question": "What color is the bat?",
+  "human": "Black.",
+  "answer": "Black",
+  "right": 1
+ },
+ {
+  "photo": 2386889,
+  "source": "graph",
+  "question": "Where are the people?",
+  "human": "Baseball field.",
+  "answer": "On a baseball field",
+  "right": 1
+ },
+ {
+  "photo": 2386889,
+  "source": "graph",
+  "question": "How many people are there?",
+  "human": "Three.",
+  "answer": "Multiple (at least 4)",
+  "right": 0
+ },
+ {
+  "photo": 2386889,
+  "source": "both",
+  "question": "What color is the bat?",
+  "human": "Black.",
+  "answer": "Black",
+  "right": 1
+ },
+ {
+  "photo": 2386889,
+  "source": "both",
+  "question": "Where are the people?",
+  "human": "Baseball field.",
+  "answer": "On a baseball field",
+  "right": 1
+ },
+ {
+  "photo": 2386889,
+  "source": "both",
+  "question": "How many people are there?",
+  "human": "Three.",
+  "answer": "Three",
+  "right": 1
+ },
+ {
+  "photo": 2382402,
+  "source": "photo",
+  "question": "How many hands are in the picture?",
+  "human": "One.",
+  "answer": "One hand (visible at bottom)",
+  "right": 1
+ },
+ {
+  "photo": 2382402,
+  "source": "photo",
+  "question": "What color is the person's hand?",
+  "human": "Pink.",
+  "answer": "Light skin tone (pale/peach)",
+  "right": 0
+ },
+ {
+  "photo": 2382402,
+  "source": "photo",
+  "question": "Where is the polar bear?",
+  "human": "In the water.",
+  "answer": "In the water (underwater, swimming in the pool)",
+  "right": 1
+ },
+ {
+  "photo": 2382402,
+  "source": "graph",
+  "question": "How many hands are in the picture?",
+  "human": "One.",
+  "answer": "1",
+  "right": 1
+ },
+ {
+  "photo": 2382402,
+  "source": "graph",
+  "question": "What color is the person's hand?",
+  "human": "Pink.",
+  "answer": "Skin-toned (light)",
+  "right": 0
+ },
+ {
+  "photo": 2382402,
+  "source": "graph",
+  "question": "Where is the polar bear?",
+  "human": "In the water.",
+  "answer": "In the water, inside the enclosure",
+  "right": 1
+ },
+ {
+  "photo": 2382402,
+  "source": "both",
+  "question": "How many hands are in the picture?",
+  "human": "One.",
+  "answer": "One hand (a finger pointing).",
+  "right": 1
+ },
+ {
+  "photo": 2382402,
+  "source": "both",
+  "question": "What color is the person's hand?",
+  "human": "Pink.",
+  "answer": "Light skin tone (pale/peach).",
+  "right": 0
+ },
+ {
+  "photo": 2382402,
+  "source": "both",
+  "question": "Where is the polar bear?",
+  "human": "In the water.",
+  "answer": "Swimming in the water tank/enclosure.",
+  "right": 1
+ },
+ {
+  "photo": 2360232,
+  "source": "photo",
+  "question": "How many people are pictured?",
+  "human": "0.",
+  "answer": "Zero",
+  "right": 1
+ },
+ {
+  "photo": 2360232,
+  "source": "photo",
+  "question": "What is underneath the toilet?",
+  "human": "Dirt.",
+  "answer": "Stone slab/concrete base",
+  "right": 0
+ },
+ {
+  "photo": 2360232,
+  "source": "photo",
+  "question": "What else is the toilet missing?",
+  "human": "Seat.",
+  "answer": "Toilet seat lid",
+  "right": 0
+ },
+ {
+  "photo": 2360232,
+  "source": "graph",
+  "question": "How many people are pictured?",
+  "human": "0.",
+  "answer": "Zero people",
+  "right": 1
+ },
+ {
+  "photo": 2360232,
+  "source": "graph",
+  "question": "What is underneath the toilet?",
+  "human": "Dirt.",
+  "answer": "Ground (rocky)",
+  "right": 0
+ },
+ {
+  "photo": 2360232,
+  "source": "graph",
+  "question": "What else is the toilet missing?",
+  "human": "Seat.",
+  "answer": "Lid",
+  "right": 0
+ },
+ {
+  "photo": 2360232,
+  "source": "both",
+  "question": "How many people are pictured?",
+  "human": "0.",
+  "answer": "Zero people are pictured.",
+  "right": 1
+ },
+ {
+  "photo": 2360232,
+  "source": "both",
+  "question": "What is underneath the toilet?",
+  "human": "Dirt.",
+  "answer": "Ground, rocks, and a stone base are underneath the toilet.",
+  "right": 0
+ },
+ {
+  "photo": 2360232,
+  "source": "both",
+  "question": "What else is the toilet missing?",
+  "human": "Seat.",
+  "answer": "The toilet tank is missing its lid.",
+  "right": 0
+ },
+ {
+  "photo": 2384690,
+  "source": "photo",
+  "question": "What color are the middle street lines?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2384690,
+  "source": "photo",
+  "question": "Where was the picture taken?",
+  "human": "On the road.",
+  "answer": "Brazil (rural road)",
+  "right": 1
+ },
+ {
+  "photo": 2384690,
+  "source": "photo",
+  "question": "Who on the motorcycle?",
+  "human": "Two people.",
+  "answer": "A man driving, with a passenger",
+  "right": 1
+ },
+ {
+  "photo": 2384690,
+  "source": "graph",
+  "question": "What color are the middle street lines?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2384690,
+  "source": "graph",
+  "question": "Where was the picture taken?",
+  "human": "On the road.",
+  "answer": "On a road",
+  "right": 1
+ },
+ {
+  "photo": 2384690,
+  "source": "graph",
+  "question": "Who on the motorcycle?",
+  "human": "Two people.",
+  "answer": "Couple",
+  "right": 1
+ },
+ {
+  "photo": 2384690,
+  "source": "both",
+  "question": "What color are the middle street lines?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2384690,
+  "source": "both",
+  "question": "Where was the picture taken?",
+  "human": "On the road.",
+  "answer": "Rural road in Brazil",
+  "right": 1
+ },
+ {
+  "photo": 2384690,
+  "source": "both",
+  "question": "Who on the motorcycle?",
+  "human": "Two people.",
+  "answer": "A couple, the driver and a passenger in a purple shirt",
+  "right": 1
+ },
+ {
+  "photo": 2350598,
+  "source": "photo",
+  "question": "What is hanging from the top of the pole?",
+  "human": "A wire.",
+  "answer": "Wire/cable (crossarm wires)",
+  "right": 1
+ },
+ {
+  "photo": 2350598,
+  "source": "photo",
+  "question": "What color is the bottom of the train?",
+  "human": "Red.",
+  "answer": "Red",
+  "right": 1
+ },
+ {
+  "photo": 2350598,
+  "source": "photo",
+  "question": "What color is the smoke?",
+  "human": "Black.",
+  "answer": "Black",
+  "right": 1
+ },
+ {
+  "photo": 2350598,
+  "source": "graph",
+  "question": "What is hanging from the top of the pole?",
+  "human": "A wire.",
+  "answer": "Telephone wires",
+  "right": 1
+ },
+ {
+  "photo": 2350598,
+  "source": "graph",
+  "question": "What color is the bottom of the train?",
+  "human": "Red.",
+  "answer": "Black",
+  "right": 0
+ },
+ {
+  "photo": 2350598,
+  "source": "graph",
+  "question": "What color is the smoke?",
+  "human": "Black.",
+  "answer": "Black",
+  "right": 1
+ },
+ {
+  "photo": 2350598,
+  "source": "both",
+  "question": "What is hanging from the top of the pole?",
+  "human": "A wire.",
+  "answer": "A yellow sign",
+  "right": 0
+ },
+ {
+  "photo": 2350598,
+  "source": "both",
+  "question": "What color is the bottom of the train?",
+  "human": "Red.",
+  "answer": "Red",
+  "right": 1
+ },
+ {
+  "photo": 2350598,
+  "source": "both",
+  "question": "What color is the smoke?",
+  "human": "Black.",
+  "answer": "Black",
+  "right": 1
+ },
+ {
+  "photo": 2377237,
+  "source": "photo",
+  "question": "What is orange?",
+  "human": "Truck.",
+  "answer": "The tow truck",
+  "right": 1
+ },
+ {
+  "photo": 2377237,
+  "source": "photo",
+  "question": "What house feature is to the right of the big window?",
+  "human": "A door.",
+  "answer": "A chimney",
+  "right": 0
+ },
+ {
+  "photo": 2377237,
+  "source": "photo",
+  "question": "What building is on top of the hill?",
+  "human": "A house.",
+  "answer": "A house",
+  "right": 1
+ },
+ {
+  "photo": 2377237,
+  "source": "graph",
+  "question": "What is orange?",
+  "human": "Truck.",
+  "answer": "Tow truck",
+  "right": 1
+ },
+ {
+  "photo": 2377237,
+  "source": "graph",
+  "question": "What house feature is to the right of the big window?",
+  "human": "A door.",
+  "answer": "Chimney",
+  "right": 0
+ },
+ {
+  "photo": 2377237,
+  "source": "graph",
+  "question": "What building is on top of the hill?",
+  "human": "A house.",
+  "answer": "House",
+  "right": 1
+ },
+ {
+  "photo": 2377237,
+  "source": "both",
+  "question": "What is orange?",
+  "human": "Truck.",
+  "answer": "Tow truck",
+  "right": 1
+ },
+ {
+  "photo": 2377237,
+  "source": "both",
+  "question": "What house feature is to the right of the big window?",
+  "human": "A door.",
+  "answer": "Chimney",
+  "right": 0
+ },
+ {
+  "photo": 2377237,
+  "source": "both",
+  "question": "What building is on top of the hill?",
+  "human": "A house.",
+  "answer": "House",
+  "right": 1
+ },
+ {
+  "photo": 2386697,
+  "source": "photo",
+  "question": "How many people are shown?",
+  "human": "1.",
+  "answer": "One",
+  "right": 1
+ },
+ {
+  "photo": 2386697,
+  "source": "photo",
+  "question": "Who is this person?",
+  "human": "A skier.",
+  "answer": "Unknown skier (can't identify from photo)",
+  "right": 1
+ },
+ {
+  "photo": 2386697,
+  "source": "photo",
+  "question": "What color coat does the person have on?",
+  "human": "Blue.",
+  "answer": "Turquoise/teal",
+  "right": 0
+ },
+ {
+  "photo": 2386697,
+  "source": "graph",
+  "question": "How many people are shown?",
+  "human": "1.",
+  "answer": "One person",
+  "right": 1
+ },
+ {
+  "photo": 2386697,
+  "source": "graph",
+  "question": "Who is this person?",
+  "human": "A skier.",
+  "answer": "Unidentified skier, no name given",
+  "right": 1
+ },
+ {
+  "photo": 2386697,
+  "source": "graph",
+  "question": "What color coat does the person have on?",
+  "human": "Blue.",
+  "answer": "Blue (aqua blue jacket)",
+  "right": 1
+ },
+ {
+  "photo": 2386697,
+  "source": "both",
+  "question": "How many people are shown?",
+  "human": "1.",
+  "answer": "One person shown.",
+  "right": 1
+ },
+ {
+  "photo": 2386697,
+  "source": "both",
+  "question": "Who is this person?",
+  "human": "A skier.",
+  "answer": "Unknown; cannot identify the skier.",
+  "right": 0
+ },
+ {
+  "photo": 2386697,
+  "source": "both",
+  "question": "What color coat does the person have on?",
+  "human": "Blue.",
+  "answer": "Aqua blue (turquoise) jacket.",
+  "right": 1
+ },
+ {
+  "photo": 2417251,
+  "source": "photo",
+  "question": "What is the bed frame made of?",
+  "human": "Wood.",
+  "answer": "Dark carved wood",
+  "right": 1
+ },
+ {
+  "photo": 2417251,
+  "source": "photo",
+  "question": "Where was this image taken?",
+  "human": "In a bedroom.",
+  "answer": "A hotel bedroom",
+  "right": 1
+ },
+ {
+  "photo": 2417251,
+  "source": "photo",
+  "question": "What is the person sitting on?",
+  "human": "A bed.",
+  "answer": "A quilted bed",
+  "right": 1
+ },
+ {
+  "photo": 2417251,
+  "source": "graph",
+  "question": "What is the bed frame made of?",
+  "human": "Wood.",
+  "answer": "Wood",
+  "right": 1
+ },
+ {
+  "photo": 2417251,
+  "source": "graph",
+  "question": "Where was this image taken?",
+  "human": "In a bedroom.",
+  "answer": "Bedroom",
+  "right": 1
+ },
+ {
+  "photo": 2417251,
+  "source": "graph",
+  "question": "What is the person sitting on?",
+  "human": "A bed.",
+  "answer": "Bed",
+  "right": 1
+ },
+ {
+  "photo": 2417251,
+  "source": "both",
+  "question": "What is the bed frame made of?",
+  "human": "Wood.",
+  "answer": "Carved dark wood",
+  "right": 1
+ },
+ {
+  "photo": 2417251,
+  "source": "both",
+  "question": "Where was this image taken?",
+  "human": "In a bedroom.",
+  "answer": "A hotel bedroom",
+  "right": 1
+ },
+ {
+  "photo": 2417251,
+  "source": "both",
+  "question": "What is the person sitting on?",
+  "human": "A bed.",
+  "answer": "A bed",
+  "right": 1
+ },
+ {
+  "photo": 2342436,
+  "source": "photo",
+  "question": "What color is the water?",
+  "human": "Blue.",
+  "answer": "Blue",
+  "right": 1
+ },
+ {
+  "photo": 2342436,
+  "source": "photo",
+  "question": "Where was the photo taken?",
+  "human": "At a marina.",
+  "answer": "Harbor marina by lake",
+  "right": 1
+ },
+ {
+  "photo": 2342436,
+  "source": "photo",
+  "question": "What time of day is it?",
+  "human": "Morning.",
+  "answer": "Daytime",
+  "right": 0
+ },
+ {
+  "photo": 2342436,
+  "source": "graph",
+  "question": "What color is the water?",
+  "human": "Blue.",
+  "answer": "Blue-green (dark blue)",
+  "right": 1
+ },
+ {
+  "photo": 2342436,
+  "source": "graph",
+  "question": "Where was the photo taken?",
+  "human": "At a marina.",
+  "answer": "Harbor with yachts and docks",
+  "right": 1
+ },
+ {
+  "photo": 2342436,
+  "source": "graph",
+  "question": "What time of day is it?",
+  "human": "Morning.",
+  "answer": "Daytime",
+  "right": 0
+ },
+ {
+  "photo": 2342436,
+  "source": "both",
+  "question": "What color is the water?",
+  "human": "Blue.",
+  "answer": "Blue",
+  "right": 1
+ },
+ {
+  "photo": 2342436,
+  "source": "both",
+  "question": "Where was the photo taken?",
+  "human": "At a marina.",
+  "answer": "Harbor marina, likely Chicago lakefront",
+  "right": 1
+ },
+ {
+  "photo": 2342436,
+  "source": "both",
+  "question": "What time of day is it?",
+  "human": "Morning.",
+  "answer": "Daytime",
+  "right": 0
+ },
+ {
+  "photo": 2377299,
+  "source": "photo",
+  "question": "What color is this person's jacket?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2377299,
+  "source": "photo",
+  "question": "What is fastened?",
+  "human": "A jacket.",
+  "answer": "Goggles",
+  "right": 0
+ },
+ {
+  "photo": 2377299,
+  "source": "photo",
+  "question": "Where are the markings, rippling the snow?",
+  "human": "To the right of the skier.",
+  "answer": "Ski slope",
+  "right": 0
+ },
+ {
+  "photo": 2377299,
+  "source": "graph",
+  "question": "What color is this person's jacket?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2377299,
+  "source": "graph",
+  "question": "What is fastened?",
+  "human": "A jacket.",
+  "answer": "Jacket",
+  "right": 1
+ },
+ {
+  "photo": 2377299,
+  "source": "graph",
+  "question": "Where are the markings, rippling the snow?",
+  "human": "To the right of the skier.",
+  "answer": "Ground/snow (skis)",
+  "right": 0
+ },
+ {
+  "photo": 2377299,
+  "source": "both",
+  "question": "What color is this person's jacket?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2377299,
+  "source": "both",
+  "question": "What is fastened?",
+  "human": "A jacket.",
+  "answer": "Jacket",
+  "right": 1
+ },
+ {
+  "photo": 2377299,
+  "source": "both",
+  "question": "Where are the markings, rippling the snow?",
+  "human": "To the right of the skier.",
+  "answer": "In the snow",
+  "right": 0
+ },
+ {
+  "photo": 2378336,
+  "source": "photo",
+  "question": "What color is the icing?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2378336,
+  "source": "photo",
+  "question": "What is the donut sitting on?",
+  "human": "Paper.",
+  "answer": "Wax paper",
+  "right": 1
+ },
+ {
+  "photo": 2378336,
+  "source": "photo",
+  "question": "Who is taking the picture?",
+  "human": "A photographer.",
+  "answer": "Unknown (likely the person holding the camera, a customer)",
+  "right": 0
+ },
+ {
+  "photo": 2378336,
+  "source": "graph",
+  "question": "What color is the icing?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2378336,
+  "source": "graph",
+  "question": "What is the donut sitting on?",
+  "human": "Paper.",
+  "answer": "Foil",
+  "right": 0
+ },
+ {
+  "photo": 2378336,
+  "source": "graph",
+  "question": "Who is taking the picture?",
+  "human": "A photographer.",
+  "answer": "Unknown, likely someone off-camera",
+  "right": 0
+ },
+ {
+  "photo": 2378336,
+  "source": "both",
+  "question": "What color is the icing?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2378336,
+  "source": "both",
+  "question": "What is the donut sitting on?",
+  "human": "Paper.",
+  "answer": "Black table",
+  "right": 0
+ },
+ {
+  "photo": 2378336,
+  "source": "both",
+  "question": "Who is taking the picture?",
+  "human": "A photographer.",
+  "answer": "Photographer",
+  "right": 1
+ },
+ {
+  "photo": 2398079,
+  "source": "photo",
+  "question": "What kind of jacket is the man on the far right wearing?",
+  "human": "Vest.",
+  "answer": "Vest (tan quilted/puffer vest)",
+  "right": 1
+ },
+ {
+  "photo": 2398079,
+  "source": "photo",
+  "question": "What sport is about to be played?",
+  "human": "Tennis.",
+  "answer": "Tennis",
+  "right": 1
+ },
+ {
+  "photo": 2398079,
+  "source": "photo",
+  "question": "What are the people holding?",
+  "human": "Tennis rackets.",
+  "answer": "Tennis rackets",
+  "right": 1
+ },
+ {
+  "photo": 2398079,
+  "source": "graph",
+  "question": "What kind of jacket is the man on the far right wearing?",
+  "human": "Vest.",
+  "answer": "Tan vest (sleeveless, no jacket listed)",
+  "right": 1
+ },
+ {
+  "photo": 2398079,
+  "source": "graph",
+  "question": "What sport is about to be played?",
+  "human": "Tennis.",
+  "answer": "Tennis",
+  "right": 1
+ },
+ {
+  "photo": 2398079,
+  "source": "graph",
+  "question": "What are the people holding?",
+  "human": "Tennis rackets.",
+  "answer": "Tennis rackets",
+  "right": 1
+ },
+ {
+  "photo": 2398079,
+  "source": "both",
+  "question": "What kind of jacket is the man on the far right wearing?",
+  "human": "Vest.",
+  "answer": "Tan vest (sleeveless jacket).",
+  "right": 1
+ },
+ {
+  "photo": 2398079,
+  "source": "both",
+  "question": "What sport is about to be played?",
+  "human": "Tennis.",
+  "answer": "Tennis.",
+  "right": 1
+ },
+ {
+  "photo": 2398079,
+  "source": "both",
+  "question": "What are the people holding?",
+  "human": "Tennis rackets.",
+  "answer": "Tennis rackets.",
+  "right": 1
+ },
+ {
+  "photo": 2370349,
+  "source": "photo",
+  "question": "What is the vegetation growing around the giraffe?",
+  "human": "Plants.",
+  "answer": "Tall green acacia trees and dry grass",
+  "right": 0
+ },
+ {
+  "photo": 2370349,
+  "source": "photo",
+  "question": "What animal is eating from a tree?",
+  "human": "Giraffe.",
+  "answer": "A giraffe is eating from the tree",
+  "right": 1
+ },
+ {
+  "photo": 2370349,
+  "source": "photo",
+  "question": "What is the giraffe doing in a field?",
+  "human": "Grazing on tree.",
+  "answer": "Walking through the tall dry grass",
+  "right": 0
+ },
+ {
+  "photo": 2370349,
+  "source": "graph",
+  "question": "What is the vegetation growing around the giraffe?",
+  "human": "Plants.",
+  "answer": "Trees and leaves (tall green trees, bushes)",
+  "right": 1
+ },
+ {
+  "photo": 2370349,
+  "source": "graph",
+  "question": "What animal is eating from a tree?",
+  "human": "Giraffe.",
+  "answer": "Giraffe",
+  "right": 1
+ },
+ {
+  "photo": 2370349,
+  "source": "graph",
+  "question": "What is the giraffe doing in a field?",
+  "human": "Grazing on tree.",
+  "answer": "Grazing",
+  "right": 1
+ },
+ {
+  "photo": 2370349,
+  "source": "both",
+  "question": "What is the vegetation growing around the giraffe?",
+  "human": "Plants.",
+  "answer": "Acacia trees and tall dry grass",
+  "right": 1
+ },
+ {
+  "photo": 2370349,
+  "source": "both",
+  "question": "What animal is eating from a tree?",
+  "human": "Giraffe.",
+  "answer": "Giraffe",
+  "right": 1
+ },
+ {
+  "photo": 2370349,
+  "source": "both",
+  "question": "What is the giraffe doing in a field?",
+  "human": "Grazing on tree.",
+  "answer": "Grazing on leaves",
+  "right": 1
+ },
+ {
+  "photo": 2386867,
+  "source": "photo",
+  "question": "What is the man doing?",
+  "human": "Cutting pizza.",
+  "answer": "Cutting a pizza with a knife.",
+  "right": 1
+ },
+ {
+  "photo": 2386867,
+  "source": "photo",
+  "question": "How many people do you see?",
+  "human": "Three.",
+  "answer": "Three people.",
+  "right": 1
+ },
+ {
+  "photo": 2386867,
+  "source": "photo",
+  "question": "What color is the man's shirt?",
+  "human": "Black.",
+  "answer": "Dark navy blue.",
+  "right": 0
+ },
+ {
+  "photo": 2386867,
+  "source": "graph",
+  "question": "What is the man doing?",
+  "human": "Cutting pizza.",
+  "answer": "Man#8 is cutting pizza with a pie slicer.",
+  "right": 1
+ },
+ {
+  "photo": 2386867,
+  "source": "graph",
+  "question": "How many people do you see?",
+  "human": "Three.",
+  "answer": "Two people (men#1 and #8).",
+  "right": 0
+ },
+ {
+  "photo": 2386867,
+  "source": "graph",
+  "question": "What color is the man's shirt?",
+  "human": "Black.",
+  "answer": "White t-shirt (man#1); polo shirt is dark blue (man#8).",
+  "right": 0
+ },
+ {
+  "photo": 2386867,
+  "source": "both",
+  "question": "What is the man doing?",
+  "human": "Cutting pizza.",
+  "answer": "Cutting a pizza with a pie slicer.",
+  "right": 1
+ },
+ {
+  "photo": 2386867,
+  "source": "both",
+  "question": "How many people do you see?",
+  "human": "Three.",
+  "answer": "Three people.",
+  "right": 1
+ },
+ {
+  "photo": 2386867,
+  "source": "both",
+  "question": "What color is the man's shirt?",
+  "human": "Black.",
+  "answer": "Dark blue.",
+  "right": 0
+ },
+ {
+  "photo": 2350946,
+  "source": "photo",
+  "question": "How many sinks are there?",
+  "human": "One.",
+  "answer": "One sink.",
+  "right": 1
+ },
+ {
+  "photo": 2350946,
+  "source": "photo",
+  "question": "Where is the mirror?",
+  "human": "On the wall.",
+  "answer": "On the left wall.",
+  "right": 1
+ },
+ {
+  "photo": 2350946,
+  "source": "photo",
+  "question": "What color is the wall?",
+  "human": "White.",
+  "answer": "White.",
+  "right": 1
+ },
+ {
+  "photo": 2350946,
+  "source": "graph",
+  "question": "How many sinks are there?",
+  "human": "One.",
+  "answer": "Four",
+  "right": 0
+ },
+ {
+  "photo": 2350946,
+  "source": "graph",
+  "question": "Where is the mirror?",
+  "human": "On the wall.",
+  "answer": "Above the sink",
+  "right": 0
+ },
+ {
+  "photo": 2350946,
+  "source": "graph",
+  "question": "What color is the wall?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2350946,
+  "source": "both",
+  "question": "How many sinks are there?",
+  "human": "One.",
+  "answer": "One sink",
+  "right": 1
+ },
+ {
+  "photo": 2350946,
+  "source": "both",
+  "question": "Where is the mirror?",
+  "human": "On the wall.",
+  "answer": "On the left wall, above the sink",
+  "right": 1
+ },
+ {
+  "photo": 2350946,
+  "source": "both",
+  "question": "What color is the wall?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2382704,
+  "source": "photo",
+  "question": "What color is the building?",
+  "human": "Gray.",
+  "answer": "Gray",
+  "right": 1
+ },
+ {
+  "photo": 2382704,
+  "source": "photo",
+  "question": "What color is the car?",
+  "human": "Silver.",
+  "answer": "White",
+  "right": 0
+ },
+ {
+  "photo": 2382704,
+  "source": "photo",
+  "question": "What color is the boys jeans?",
+  "human": "Blue.",
+  "answer": "Blue",
+  "right": 1
+ },
+ {
+  "photo": 2382704,
+  "source": "graph",
+  "question": "What color is the building?",
+  "human": "Gray.",
+  "answer": "Grey",
+  "right": 1
+ },
+ {
+  "photo": 2382704,
+  "source": "graph",
+  "question": "What color is the car?",
+  "human": "Silver.",
+  "answer": "Silver",
+  "right": 1
+ },
+ {
+  "photo": 2382704,
+  "source": "graph",
+  "question": "What color is the boys jeans?",
+  "human": "Blue.",
+  "answer": "Blue",
+  "right": 1
+ },
+ {
+  "photo": 2382704,
+  "source": "both",
+  "question": "What color is the building?",
+  "human": "Gray.",
+  "answer": "Gray",
+  "right": 1
+ },
+ {
+  "photo": 2382704,
+  "source": "both",
+  "question": "What color is the car?",
+  "human": "Silver.",
+  "answer": "Silver",
+  "right": 1
+ },
+ {
+  "photo": 2382704,
+  "source": "both",
+  "question": "What color is the boys jeans?",
+  "human": "Blue.",
+  "answer": "Blue",
+  "right": 1
+ },
+ {
+  "photo": 2403957,
+  "source": "photo",
+  "question": "Where are white lines?",
+  "human": "On street.",
+  "answer": "On the road",
+  "right": 1
+ },
+ {
+  "photo": 2403957,
+  "source": "photo",
+  "question": "What is on the road?",
+  "human": "Cars.",
+  "answer": "Cars",
+  "right": 1
+ },
+ {
+  "photo": 2403957,
+  "source": "photo",
+  "question": "Where are white clouds?",
+  "human": "In the sky.",
+  "answer": "In the sky",
+  "right": 1
+ },
+ {
+  "photo": 2403957,
+  "source": "graph",
+  "question": "Where are white lines?",
+  "human": "On street.",
+  "answer": "Road#11 (best guess)",
+  "right": 1
+ },
+ {
+  "photo": 2403957,
+  "source": "graph",
+  "question": "What is on the road?",
+  "human": "Cars.",
+  "answer": "Vehicles, cars, and traffic#7",
+  "right": 1
+ },
+ {
+  "photo": 2403957,
+  "source": "graph",
+  "question": "Where are white clouds?",
+  "human": "In the sky.",
+  "answer": "In sky#9",
+  "right": 1
+ },
+ {
+  "photo": 2403957,
+  "source": "both",
+  "question": "Where are white lines?",
+  "human": "On street.",
+  "answer": "On the road, at the lane edges.",
+  "right": 1
+ },
+ {
+  "photo": 2403957,
+  "source": "both",
+  "question": "What is on the road?",
+  "human": "Cars.",
+  "answer": "Cars and vehicles.",
+  "right": 1
+ },
+ {
+  "photo": 2403957,
+  "source": "both",
+  "question": "Where are white clouds?",
+  "human": "In the sky.",
+  "answer": "In the sky.",
+  "right": 1
+ },
+ {
+  "photo": 2370054,
+  "source": "photo",
+  "question": "Who is squatting on the ground?",
+  "human": "The catcher.",
+  "answer": "A catcher/umpire-style player (a man in a blue shirt and black shorts) is squatting",
+  "right": 1
+ },
+ {
+  "photo": 2370054,
+  "source": "photo",
+  "question": "What's the standing man doing?",
+  "human": "Swinging bat.",
+  "answer": "The standing man is swinging a bat",
+  "right": 1
+ },
+ {
+  "photo": 2370054,
+  "source": "photo",
+  "question": "What's on the man's head?",
+  "human": "Hat.",
+  "answer": "A red baseball cap",
+  "right": 1
+ },
+ {
+  "photo": 2370054,
+  "source": "graph",
+  "question": "Who is squatting on the ground?",
+  "human": "The catcher.",
+  "answer": "Man#11 (catcher#4).",
+  "right": 1
+ },
+ {
+  "photo": 2370054,
+  "source": "graph",
+  "question": "What's the standing man doing?",
+  "human": "Swinging bat.",
+  "answer": "Swinging a bat.",
+  "right": 1
+ },
+ {
+  "photo": 2370054,
+  "source": "graph",
+  "question": "What's on the man's head?",
+  "human": "Hat.",
+  "answer": "A red cap.",
+  "right": 1
+ },
+ {
+  "photo": 2370054,
+  "source": "both",
+  "question": "Who is squatting on the ground?",
+  "human": "The catcher.",
+  "answer": "The man in the squatting position (the catcher).",
+  "right": 1
+ },
+ {
+  "photo": 2370054,
+  "source": "both",
+  "question": "What's the standing man doing?",
+  "human": "Swinging bat.",
+  "answer": "Swinging a baseball bat.",
+  "right": 1
+ },
+ {
+  "photo": 2370054,
+  "source": "both",
+  "question": "What's on the man's head?",
+  "human": "Hat.",
+  "answer": "A red cap.",
+  "right": 1
+ },
+ {
+  "photo": 2392652,
+  "source": "photo",
+  "question": "What is the name of the photographer?",
+  "human": "G Haywood.",
+  "answer": "G Haywood Photography",
+  "right": 1
+ },
+ {
+  "photo": 2392652,
+  "source": "photo",
+  "question": "What is the total number of horses?",
+  "human": "2.",
+  "answer": "Two",
+  "right": 1
+ },
+ {
+  "photo": 2392652,
+  "source": "photo",
+  "question": "What is behind the trees?",
+  "human": "Fence.",
+  "answer": "Sky",
+  "right": 0
+ },
+ {
+  "photo": 2392652,
+  "source": "graph",
+  "question": "What is the name of the photographer?",
+  "human": "G Haywood.",
+  "answer": "Unknown (the scene graph names no photographer)",
+  "right": 0
+ },
+ {
+  "photo": 2392652,
+  "source": "graph",
+  "question": "What is the total number of horses?",
+  "human": "2.",
+  "answer": "Two horses",
+  "right": 1
+ },
+ {
+  "photo": 2392652,
+  "source": "graph",
+  "question": "What is behind the trees?",
+  "human": "Fence.",
+  "answer": "Fence",
+  "right": 1
+ },
+ {
+  "photo": 2392652,
+  "source": "both",
+  "question": "What is the name of the photographer?",
+  "human": "G Haywood.",
+  "answer": "G Haywood (G Haywood Photography)",
+  "right": 1
+ },
+ {
+  "photo": 2392652,
+  "source": "both",
+  "question": "What is the total number of horses?",
+  "human": "2.",
+  "answer": "2",
+  "right": 1
+ },
+ {
+  "photo": 2392652,
+  "source": "both",
+  "question": "What is behind the trees?",
+  "human": "Fence.",
+  "answer": "A fence",
+  "right": 1
+ },
+ {
+  "photo": 2387166,
+  "source": "photo",
+  "question": "What color is the comforter?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2387166,
+  "source": "photo",
+  "question": "What is this?",
+  "human": "A bed with a note.",
+  "answer": "A bed (with a pillow and a small blue packet on the pillow)",
+  "right": 0
+ },
+ {
+  "photo": 2387166,
+  "source": "photo",
+  "question": "Where is the lamp?",
+  "human": "Beside the bed.",
+  "answer": "On the nightstand, top right, against the dark wall",
+  "right": 1
+ },
+ {
+  "photo": 2387166,
+  "source": "graph",
+  "question": "What color is the comforter?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2387166,
+  "source": "graph",
+  "question": "What is this?",
+  "human": "A bed with a note.",
+  "answer": "Bed in a bedroom",
+  "right": 0
+ },
+ {
+  "photo": 2387166,
+  "source": "graph",
+  "question": "Where is the lamp?",
+  "human": "Beside the bed.",
+  "answer": "On the side table",
+  "right": 0
+ },
+ {
+  "photo": 2387166,
+  "source": "both",
+  "question": "What color is the comforter?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2387166,
+  "source": "both",
+  "question": "What is this?",
+  "human": "A bed with a note.",
+  "answer": "A bed",
+  "right": 1
+ },
+ {
+  "photo": 2387166,
+  "source": "both",
+  "question": "Where is the lamp?",
+  "human": "Beside the bed.",
+  "answer": "On the side table",
+  "right": 0
+ },
+ {
+  "photo": 2409009,
+  "source": "photo",
+  "question": "Where is the cake?",
+  "human": "On a plate.",
+  "answer": "On a green plate, on a plaid tablecloth",
+  "right": 1
+ },
+ {
+  "photo": 2409009,
+  "source": "photo",
+  "question": "What kind of utensil is in the picture?",
+  "human": "Cake knife.",
+  "answer": "A cake server (spatula)",
+  "right": 1
+ },
+ {
+  "photo": 2409009,
+  "source": "photo",
+  "question": "Where is the cake?",
+  "human": "On the plate.",
+  "answer": "On a green plate, on a plaid tablecloth",
+  "right": 1
+ },
+ {
+  "photo": 2409009,
+  "source": "graph",
+  "question": "Where is the cake?",
+  "human": "On a plate.",
+  "answer": "On a table, under the peaches, with plate#4 beneath it",
+  "right": 0
+ },
+ {
+  "photo": 2409009,
+  "source": "graph",
+  "question": "What kind of utensil is in the picture?",
+  "human": "Cake knife.",
+  "answer": "Slicer (cake slicer with a silver blade and green handle)",
+  "right": 1
+ },
+ {
+  "photo": 2409009,
+  "source": "graph",
+  "question": "Where is the cake?",
+  "human": "On the plate.",
+  "answer": "On plate#4, which sits on the table",
+  "right": 1
+ },
+ {
+  "photo": 2409009,
+  "source": "both",
+  "question": "Where is the cake?",
+  "human": "On a plate.",
+  "answer": "On a plate on a table",
+  "right": 1
+ },
+ {
+  "photo": 2409009,
+  "source": "both",
+  "question": "What kind of utensil is in the picture?",
+  "human": "Cake knife.",
+  "answer": "Cake slicer (spatula)",
+  "right": 1
+ },
+ {
+  "photo": 2409009,
+  "source": "both",
+  "question": "Where is the cake?",
+  "human": "On the plate.",
+  "answer": "On a plate on a table",
+  "right": 1
+ },
+ {
+  "photo": 2325697,
+  "source": "photo",
+  "question": "How many people are in this picture?",
+  "human": "Zero.",
+  "answer": "Zero people",
+  "right": 1
+ },
+ {
+  "photo": 2325697,
+  "source": "photo",
+  "question": "What is the object on the ground?",
+  "human": "Toilet.",
+  "answer": "Bucket/trash can",
+  "right": 0
+ },
+ {
+  "photo": 2325697,
+  "source": "photo",
+  "question": "What is the yellow thing behind toilet?",
+  "human": "Plunger.",
+  "answer": "Mop handle",
+  "right": 0
+ },
+ {
+  "photo": 2325697,
+  "source": "graph",
+  "question": "How many people are in this picture?",
+  "human": "Zero.",
+  "answer": "Zero people",
+  "right": 1
+ },
+ {
+  "photo": 2325697,
+  "source": "graph",
+  "question": "What is the object on the ground?",
+  "human": "Toilet.",
+  "answer": "Trash",
+  "right": 0
+ },
+ {
+  "photo": 2325697,
+  "source": "graph",
+  "question": "What is the yellow thing behind toilet?",
+  "human": "Plunger.",
+  "answer": "Stick",
+  "right": 0
+ },
+ {
+  "photo": 2325697,
+  "source": "both",
+  "question": "How many people are in this picture?",
+  "human": "Zero.",
+  "answer": "No people, zero",
+  "right": 1
+ },
+ {
+  "photo": 2325697,
+  "source": "both",
+  "question": "What is the object on the ground?",
+  "human": "Toilet.",
+  "answer": "Trash bin, floral can",
+  "right": 0
+ },
+ {
+  "photo": 2325697,
+  "source": "both",
+  "question": "What is the yellow thing behind toilet?",
+  "human": "Plunger.",
+  "answer": "Yellow stick, broom handle",
+  "right": 0
+ },
+ {
+  "photo": 2330602,
+  "source": "photo",
+  "question": "Who makes the topiaries?",
+  "human": "A gardner.",
+  "answer": "Gardener or topiary artist",
+  "right": 1
+ },
+ {
+  "photo": 2330602,
+  "source": "photo",
+  "question": "What is the topiary supposed to be?",
+  "human": "A bear.",
+  "answer": "A teddy bear",
+  "right": 1
+ },
+ {
+  "photo": 2330602,
+  "source": "photo",
+  "question": "What is on the side of the building?",
+  "human": "Bricks.",
+  "answer": "Window and pebbledash render",
+  "right": 0
+ },
+ {
+  "photo": 2330602,
+  "source": "graph",
+  "question": "Who makes the topiaries?",
+  "human": "A gardner.",
+  "answer": "Gardener",
+  "right": 1
+ },
+ {
+  "photo": 2330602,
+  "source": "graph",
+  "question": "What is the topiary supposed to be?",
+  "human": "A bear.",
+  "answer": "A bunny",
+  "right": 0
+ },
+ {
+  "photo": 2330602,
+  "source": "graph",
+  "question": "What is on the side of the building?",
+  "human": "Bricks.",
+  "answer": "Brick",
+  "right": 1
+ },
+ {
+  "photo": 2330602,
+  "source": "both",
+  "question": "Who makes the topiaries?",
+  "human": "A gardner.",
+  "answer": "Homeowner or local professional gardener",
+  "right": 0
+ },
+ {
+  "photo": 2330602,
+  "source": "both",
+  "question": "What is the topiary supposed to be?",
+  "human": "A bear.",
+  "answer": "A teddy bear (listed as a bunny)",
+  "right": 1
+ },
+ {
+  "photo": 2330602,
+  "source": "both",
+  "question": "What is on the side of the building?",
+  "human": "Bricks.",
+  "answer": "A window with flowers",
+  "right": 0
+ },
+ {
+  "photo": 2328666,
+  "source": "photo",
+  "question": "What is the weather like?",
+  "human": "Partly cloudy.",
+  "answer": "Sunny with clear blue skies",
+  "right": 0
+ },
+ {
+  "photo": 2328666,
+  "source": "photo",
+  "question": "What time was this taken?",
+  "human": "3 o'clock.",
+  "answer": "Daytime, around midday",
+  "right": 0
+ },
+ {
+  "photo": 2328666,
+  "source": "photo",
+  "question": "What are they riding?",
+  "human": "A bus.",
+  "answer": "A double-decker tour bus",
+  "right": 1
+ },
+ {
+  "photo": 2328666,
+  "source": "graph",
+  "question": "What is the weather like?",
+  "human": "Partly cloudy.",
+  "answer": "Cloudy",
+  "right": 0
+ },
+ {
+  "photo": 2328666,
+  "source": "graph",
+  "question": "What time was this taken?",
+  "human": "3 o'clock.",
+  "answer": "Daytime",
+  "right": 0
+ },
+ {
+  "photo": 2328666,
+  "source": "graph",
+  "question": "What are they riding?",
+  "human": "A bus.",
+  "answer": "Double-decker bus",
+  "right": 1
+ },
+ {
+  "photo": 2328666,
+  "source": "both",
+  "question": "What is the weather like?",
+  "human": "Partly cloudy.",
+  "answer": "Partly cloudy and sunny",
+  "right": 1
+ },
+ {
+  "photo": 2328666,
+  "source": "both",
+  "question": "What time was this taken?",
+  "human": "3 o'clock.",
+  "answer": "Midday, around 11 a.m.",
+  "right": 0
+ },
+ {
+  "photo": 2328666,
+  "source": "both",
+  "question": "What are they riding?",
+  "human": "A bus.",
+  "answer": "A red double-decker tour bus",
+  "right": 1
+ },
+ {
+  "photo": 2398967,
+  "source": "photo",
+  "question": "Where is the man?",
+  "human": "Ocean.",
+  "answer": "In the ocean, surfing a wave",
+  "right": 1
+ },
+ {
+  "photo": 2398967,
+  "source": "photo",
+  "question": "Where is the board?",
+  "human": "In the water.",
+  "answer": "Under the man's feet, on the wave",
+  "right": 0
+ },
+ {
+  "photo": 2398967,
+  "source": "photo",
+  "question": "What kind of bottoms is the man wearing?",
+  "human": "Shorts.",
+  "answer": "Blue swim trunks (shorts)",
+  "right": 1
+ },
+ {
+  "photo": 2398967,
+  "source": "graph",
+  "question": "Where is the man?",
+  "human": "Ocean.",
+  "answer": "In the ocean, on a white surfboard, riding a wave.",
+  "right": 1
+ },
+ {
+  "photo": 2398967,
+  "source": "graph",
+  "question": "Where is the board?",
+  "human": "In the water.",
+  "answer": "Under the man, in the water, on the wave's surface.",
+  "right": 1
+ },
+ {
+  "photo": 2398967,
+  "source": "graph",
+  "question": "What kind of bottoms is the man wearing?",
+  "human": "Shorts.",
+  "answer": "Blue surf shorts.",
+  "right": 1
+ },
+ {
+  "photo": 2398967,
+  "source": "both",
+  "question": "Where is the man?",
+  "human": "Ocean.",
+  "answer": "In the ocean, riding a wave.",
+  "right": 1
+ },
+ {
+  "photo": 2398967,
+  "source": "both",
+  "question": "Where is the board?",
+  "human": "In the water.",
+  "answer": "Under the man, a white surfboard.",
+  "right": 0
+ },
+ {
+  "photo": 2398967,
+  "source": "both",
+  "question": "What kind of bottoms is the man wearing?",
+  "human": "Shorts.",
+  "answer": "Blue surf shorts.",
+  "right": 1
+ },
+ {
+  "photo": 2360894,
+  "source": "photo",
+  "question": "Where is the train?",
+  "human": "On the tracks.",
+  "answer": "On railway tracks, in a rural area with a long freight train.",
+  "right": 1
+ },
+ {
+  "photo": 2360894,
+  "source": "photo",
+  "question": "What is the sky like?",
+  "human": "Clear.",
+  "answer": "Clear and pale blue.",
+  "right": 1
+ },
+ {
+  "photo": 2360894,
+  "source": "photo",
+  "question": "How many trains are in the picture?",
+  "human": "One.",
+  "answer": "One train.",
+  "right": 1
+ },
+ {
+  "photo": 2360894,
+  "source": "graph",
+  "question": "Where is the train?",
+  "human": "On the tracks.",
+  "answer": "On tracks, beside a hill, with grass and gravel.",
+  "right": 1
+ },
+ {
+  "photo": 2360894,
+  "source": "graph",
+  "question": "What is the sky like?",
+  "human": "Clear.",
+  "answer": "Clear and blue.",
+  "right": 1
+ },
+ {
+  "photo": 2360894,
+  "source": "graph",
+  "question": "How many trains are in the picture?",
+  "human": "One.",
+  "answer": "One.",
+  "right": 1
+ },
+ {
+  "photo": 2360894,
+  "source": "both",
+  "question": "Where is the train?",
+  "human": "On the tracks.",
+  "answer": "On tracks, surrounded by gravel and grass",
+  "right": 1
+ },
+ {
+  "photo": 2360894,
+  "source": "both",
+  "question": "What is the sky like?",
+  "human": "Clear.",
+  "answer": "Clear blue",
+  "right": 1
+ },
+ {
+  "photo": 2360894,
+  "source": "both",
+  "question": "How many trains are in the picture?",
+  "human": "One.",
+  "answer": "One",
+  "right": 1
+ },
+ {
+  "photo": 285914,
+  "source": "photo",
+  "question": "Where is the scene happening?",
+  "human": "At a petting zoo.",
+  "answer": "A zoo petting area",
+  "right": 1
+ },
+ {
+  "photo": 285914,
+  "source": "photo",
+  "question": "Where is the photo taken?",
+  "human": "A farm.",
+  "answer": "A zoo enclosure",
+  "right": 0
+ },
+ {
+  "photo": 285914,
+  "source": "photo",
+  "question": "Where is the scene happening?",
+  "human": "A zoo.",
+  "answer": "A zoo petting area",
+  "right": 1
+ },
+ {
+  "photo": 285914,
+  "source": "graph",
+  "question": "Where is the scene happening?",
+  "human": "At a petting zoo.",
+  "answer": "Rural farm or pasture",
+  "right": 0
+ },
+ {
+  "photo": 285914,
+  "source": "graph",
+  "question": "Where is the photo taken?",
+  "human": "A farm.",
+  "answer": "Countryside field with animals",
+  "right": 0
+ },
+ {
+  "photo": 285914,
+  "source": "graph",
+  "question": "Where is the scene happening?",
+  "human": "A zoo.",
+  "answer": "Outdoors on a farm",
+  "right": 0
+ },
+ {
+  "photo": 285914,
+  "source": "both",
+  "question": "Where is the scene happening?",
+  "human": "At a petting zoo.",
+  "answer": "A petting zoo or animal enclosure",
+  "right": 1
+ },
+ {
+  "photo": 285914,
+  "source": "both",
+  "question": "Where is the photo taken?",
+  "human": "A farm.",
+  "answer": "A farm or zoo, outdoors",
+  "right": 0
+ },
+ {
+  "photo": 285914,
+  "source": "both",
+  "question": "Where is the scene happening?",
+  "human": "A zoo.",
+  "answer": "A petting zoo with goats and sheep",
+  "right": 1
+ },
+ {
+  "photo": 2336610,
+  "source": "photo",
+  "question": "How many people are in the photo?",
+  "human": "1.",
+  "answer": "One person",
+  "right": 1
+ },
+ {
+  "photo": 2336610,
+  "source": "photo",
+  "question": "How many skateboards are in the photo?",
+  "human": "1.",
+  "answer": "One skateboard",
+  "right": 1
+ },
+ {
+  "photo": 2336610,
+  "source": "photo",
+  "question": "Where are the wheels?",
+  "human": "On the skateboard.",
+  "answer": "Under the skateboard, on the ground (bottom of the board)",
+  "right": 1
+ },
+ {
+  "photo": 2336610,
+  "source": "graph",
+  "question": "How many people are in the photo?",
+  "human": "1.",
+  "answer": "1 person (the man in the photo)",
+  "right": 1
+ },
+ {
+  "photo": 2336610,
+  "source": "graph",
+  "question": "How many skateboards are in the photo?",
+  "human": "1.",
+  "answer": "4 skateboards",
+  "right": 0
+ },
+ {
+  "photo": 2336610,
+  "source": "graph",
+  "question": "Where are the wheels?",
+  "human": "On the skateboard.",
+  "answer": "On the skateboards' undersides",
+  "right": 1
+ },
+ {
+  "photo": 2336610,
+  "source": "both",
+  "question": "How many people are in the photo?",
+  "human": "1.",
+  "answer": "One person is in the photo.",
+  "right": 1
+ },
+ {
+  "photo": 2336610,
+  "source": "both",
+  "question": "How many skateboards are in the photo?",
+  "human": "1.",
+  "answer": "One skateboard is in the photo.",
+  "right": 1
+ },
+ {
+  "photo": 2336610,
+  "source": "both",
+  "question": "Where are the wheels?",
+  "human": "On the skateboard.",
+  "answer": "The wheels are on the bottom of the skateboard, near the sidewalk.",
+  "right": 1
+ },
+ {
+  "photo": 2393087,
+  "source": "photo",
+  "question": "Who is wearing the aqua blue sweater?",
+  "human": "Gray haired woman.",
+  "answer": "The woman on the right is wearing the aqua blue sweater.",
+  "right": 0
+ },
+ {
+  "photo": 2393087,
+  "source": "photo",
+  "question": "Where is the vase?",
+  "human": "By the wine.",
+  "answer": "The vase is on the left edge of the table, near the wine bottle.",
+  "right": 1
+ },
+ {
+  "photo": 2393087,
+  "source": "photo",
+  "question": "Where are the couple?",
+  "human": "Restaurant.",
+  "answer": "The couple is seated at a table by a window, at a restaurant.",
+  "right": 1
+ },
+ {
+  "photo": 2393087,
+  "source": "graph",
+  "question": "Who is wearing the aqua blue sweater?",
+  "human": "Gray haired woman.",
+  "answer": "Woman#5",
+  "right": 0
+ },
+ {
+  "photo": 2393087,
+  "source": "graph",
+  "question": "Where is the vase?",
+  "human": "By the wine.",
+  "answer": "On table#2 (likely the carafe#8)",
+  "right": 0
+ },
+ {
+  "photo": 2393087,
+  "source": "graph",
+  "question": "Where are the couple?",
+  "human": "Restaurant.",
+  "answer": "Sitting at table#2 in restaurant#24",
+  "right": 1
+ },
+ {
+  "photo": 2393087,
+  "source": "both",
+  "question": "Who is wearing the aqua blue sweater?",
+  "human": "Gray haired woman.",
+  "answer": "The woman on the right.",
+  "right": 0
+ },
+ {
+  "photo": 2393087,
+  "source": "both",
+  "question": "Where is the vase?",
+  "human": "By the wine.",
+  "answer": "On the table, at the left edge.",
+  "right": 0
+ },
+ {
+  "photo": 2393087,
+  "source": "both",
+  "question": "Where are the couple?",
+  "human": "Restaurant.",
+  "answer": "Sitting at the table in a restaurant.",
+  "right": 1
+ },
+ {
+  "photo": 2331443,
+  "source": "photo",
+  "question": "What is the horse pulling?",
+  "human": "A cart.",
+  "answer": "A black carriage (buggy/cart)",
+  "right": 1
+ },
+ {
+  "photo": 2331443,
+  "source": "photo",
+  "question": "What is the color of the pic?",
+  "human": "Black and white.",
+  "answer": "Black and white",
+  "right": 1
+ },
+ {
+  "photo": 2331443,
+  "source": "photo",
+  "question": "Where was the picture taken?",
+  "human": "On a sidewalk.",
+  "answer": "A city street, likely the French Quarter in New Orleans",
+  "right": 0
+ },
+ {
+  "photo": 2331443,
+  "source": "graph",
+  "question": "What is the horse pulling?",
+  "human": "A cart.",
+  "answer": "Carriage",
+  "right": 1
+ },
+ {
+  "photo": 2331443,
+  "source": "graph",
+  "question": "What is the color of the pic?",
+  "human": "Black and white.",
+  "answer": "Not stated in the scene graph",
+  "right": 0
+ },
+ {
+  "photo": 2331443,
+  "source": "graph",
+  "question": "Where was the picture taken?",
+  "human": "On a sidewalk.",
+  "answer": "On a road",
+  "right": 0
+ },
+ {
+  "photo": 2331443,
+  "source": "both",
+  "question": "What is the horse pulling?",
+  "human": "A cart.",
+  "answer": "A carriage",
+  "right": 1
+ },
+ {
+  "photo": 2331443,
+  "source": "both",
+  "question": "What is the color of the pic?",
+  "human": "Black and white.",
+  "answer": "Black and white",
+  "right": 1
+ },
+ {
+  "photo": 2331443,
+  "source": "both",
+  "question": "Where was the picture taken?",
+  "human": "On a sidewalk.",
+  "answer": "A city street",
+  "right": 0
+ },
+ {
+  "photo": 2356963,
+  "source": "photo",
+  "question": "Who is about to step on the board?",
+  "human": "The one with black shoes.",
+  "answer": "A person's foot in a black sneaker",
+  "right": 1
+ },
+ {
+  "photo": 2356963,
+  "source": "photo",
+  "question": "What color is the board?",
+  "human": "Black.",
+  "answer": "Gray",
+  "right": 0
+ },
+ {
+  "photo": 2356963,
+  "source": "photo",
+  "question": "What are they standing on?",
+  "human": "Skateboard.",
+  "answer": "Concrete",
+  "right": 0
+ },
+ {
+  "photo": 2356963,
+  "source": "graph",
+  "question": "Who is about to step on the board?",
+  "human": "The one with black shoes.",
+  "answer": "Person#12, the one in shorts and knee socks",
+  "right": 0
+ },
+ {
+  "photo": 2356963,
+  "source": "graph",
+  "question": "What color is the board?",
+  "human": "Black.",
+  "answer": "Brown (wood deck, color not given)",
+  "right": 0
+ },
+ {
+  "photo": 2356963,
+  "source": "graph",
+  "question": "What are they standing on?",
+  "human": "Skateboard.",
+  "answer": "Concrete sidewalk",
+  "right": 0
+ },
+ {
+  "photo": 2356963,
+  "source": "both",
+  "question": "Who is about to step on the board?",
+  "human": "The one with black shoes.",
+  "answer": "The person in the black sneaker at the top right.",
+  "right": 1
+ },
+ {
+  "photo": 2356963,
+  "source": "both",
+  "question": "What color is the board?",
+  "human": "Black.",
+  "answer": "Gray.",
+  "right": 0
+ },
+ {
+  "photo": 2356963,
+  "source": "both",
+  "question": "What are they standing on?",
+  "human": "Skateboard.",
+  "answer": "Concrete sidewalk.",
+  "right": 0
+ },
+ {
+  "photo": 2416725,
+  "source": "photo",
+  "question": "Where was this photo taken?",
+  "human": "The zoo.",
+  "answer": "Zoo or wildlife park, with a dirt embankment",
+  "right": 1
+ },
+ {
+  "photo": 2416725,
+  "source": "photo",
+  "question": "What are they?",
+  "human": "Girraffes.",
+  "answer": "Giraffes (two, one partly behind the other)",
+  "right": 1
+ },
+ {
+  "photo": 2416725,
+  "source": "photo",
+  "question": "Who is present?",
+  "human": "Nobody.",
+  "answer": "No people visible",
+  "right": 1
+ },
+ {
+  "photo": 2416725,
+  "source": "graph",
+  "question": "Where was this photo taken?",
+  "human": "The zoo.",
+  "answer": "Savanna or dry grassland with trees, likely Africa",
+  "right": 0
+ },
+ {
+  "photo": 2416725,
+  "source": "graph",
+  "question": "What are they?",
+  "human": "Girraffes.",
+  "answer": "Giraffes",
+  "right": 1
+ },
+ {
+  "photo": 2416725,
+  "source": "graph",
+  "question": "Who is present?",
+  "human": "Nobody.",
+  "answer": "Two giraffes, one adult, running or walking",
+  "right": 0
+ },
+ {
+  "photo": 2416725,
+  "source": "both",
+  "question": "Where was this photo taken?",
+  "human": "The zoo.",
+  "answer": "A zoo or wildlife park, near a dirt bank and wooded enclosure.",
+  "right": 1
+ },
+ {
+  "photo": 2416725,
+  "source": "both",
+  "question": "What are they?",
+  "human": "Girraffes.",
+  "answer": "Giraffes.",
+  "right": 1
+ },
+ {
+  "photo": 2416725,
+  "source": "both",
+  "question": "Who is present?",
+  "human": "Nobody.",
+  "answer": "Two giraffes, one walking past the other.",
+  "right": 0
+ },
+ {
+  "photo": 2350312,
+  "source": "photo",
+  "question": "What is on the man's face?",
+  "human": "Sunglasses.",
+  "answer": "Sunglasses",
+  "right": 1
+ },
+ {
+  "photo": 2350312,
+  "source": "photo",
+  "question": "How many dogs are there?",
+  "human": "One.",
+  "answer": "Two",
+  "right": 0
+ },
+ {
+  "photo": 2350312,
+  "source": "photo",
+  "question": "What is the dog wearing?",
+  "human": "Goggles.",
+  "answer": "Goggles",
+  "right": 1
+ },
+ {
+  "photo": 2350312,
+  "source": "graph",
+  "question": "What is on the man's face?",
+  "human": "Sunglasses.",
+  "answer": "Sunglasses",
+  "right": 1
+ },
+ {
+  "photo": 2350312,
+  "source": "graph",
+  "question": "How many dogs are there?",
+  "human": "One.",
+  "answer": "Two dogs... wait, one dog (dog#3)",
+  "right": 1
+ },
+ {
+  "photo": 2350312,
+  "source": "graph",
+  "question": "What is the dog wearing?",
+  "human": "Goggles.",
+  "answer": "Goggles",
+  "right": 1
+ },
+ {
+  "photo": 2350312,
+  "source": "both",
+  "question": "What is on the man's face?",
+  "human": "Sunglasses.",
+  "answer": "Sunglasses",
+  "right": 1
+ },
+ {
+  "photo": 2350312,
+  "source": "both",
+  "question": "How many dogs are there?",
+  "human": "One.",
+  "answer": "Two dogs",
+  "right": 0
+ },
+ {
+  "photo": 2350312,
+  "source": "both",
+  "question": "What is the dog wearing?",
+  "human": "Goggles.",
+  "answer": "Goggles",
+  "right": 1
+ },
+ {
+  "photo": 2403520,
+  "source": "photo",
+  "question": "What rooms are visible?",
+  "human": "Living room and bathroom.",
+  "answer": "Living room and hallway (bathroom visible through doorway)",
+  "right": 1
+ },
+ {
+  "photo": 2403520,
+  "source": "photo",
+  "question": "Who is in the picture?",
+  "human": "Nobody.",
+  "answer": "No people visible; a framed portrait on the wall",
+  "right": 1
+ },
+ {
+  "photo": 2403520,
+  "source": "photo",
+  "question": "Where is the mirror?",
+  "human": "On the wall.",
+  "answer": "On the left wall, above the TV stand",
+  "right": 1
+ },
+ {
+  "photo": 2403520,
+  "source": "graph",
+  "question": "What rooms are visible?",
+  "human": "Living room and bathroom.",
+  "answer": "Living room, kitchen",
+  "right": 0
+ },
+ {
+  "photo": 2403520,
+  "source": "graph",
+  "question": "Who is in the picture?",
+  "human": "Nobody.",
+  "answer": "No people visible",
+  "right": 1
+ },
+ {
+  "photo": 2403520,
+  "source": "graph",
+  "question": "Where is the mirror?",
+  "human": "On the wall.",
+  "answer": "On wall#9",
+  "right": 1
+ },
+ {
+  "photo": 2403520,
+  "source": "both",
+  "question": "What rooms are visible?",
+  "human": "Living room and bathroom.",
+  "answer": "Living room and kitchen (entrance to kitchen visible)",
+  "right": 0
+ },
+ {
+  "photo": 2403520,
+  "source": "both",
+  "question": "Who is in the picture?",
+  "human": "Nobody.",
+  "answer": "No people visible; a black dog is present",
+  "right": 1
+ },
+ {
+  "photo": 2403520,
+  "source": "both",
+  "question": "Where is the mirror?",
+  "human": "On the wall.",
+  "answer": "On the wall to the left, above the entertainment center",
+  "right": 1
+ },
+ {
+  "photo": 2317700,
+  "source": "photo",
+  "question": "What is in photo?",
+  "human": "Food.",
+  "answer": "Grilled sausages, fajita peppers and onions, and foil packet on a grill",
+  "right": 1
+ },
+ {
+  "photo": 2317700,
+  "source": "photo",
+  "question": "How many sausages?",
+  "human": "5.",
+  "answer": "Four sausages",
+  "right": 0
+ },
+ {
+  "photo": 2317700,
+  "source": "photo",
+  "question": "What is colorful?",
+  "human": "Vegetables.",
+  "answer": "The bell peppers and vegetables",
+  "right": 1
+ },
+ {
+  "photo": 2317700,
+  "source": "graph",
+  "question": "What is in photo?",
+  "human": "Food.",
+  "answer": "Sausages, peppers, and onions grilling",
+  "right": 1
+ },
+ {
+  "photo": 2317700,
+  "source": "graph",
+  "question": "How many sausages?",
+  "human": "5.",
+  "answer": "About 18",
+  "right": 0
+ },
+ {
+  "photo": 2317700,
+  "source": "graph",
+  "question": "What is colorful?",
+  "human": "Vegetables.",
+  "answer": "Peppers (yellow, red, green)",
+  "right": 1
+ },
+ {
+  "photo": 2317700,
+  "source": "both",
+  "question": "What is in photo?",
+  "human": "Food.",
+  "answer": "Sausages, peppers, and onions grilling on a barbecue.",
+  "right": 1
+ },
+ {
+  "photo": 2317700,
+  "source": "both",
+  "question": "How many sausages?",
+  "human": "5.",
+  "answer": "About 6 sausages.",
+  "right": 0
+ },
+ {
+  "photo": 2317700,
+  "source": "both",
+  "question": "What is colorful?",
+  "human": "Vegetables.",
+  "answer": "The bell peppers (red, yellow, green) on the plate.",
+  "right": 1
+ },
+ {
+  "photo": 2409412,
+  "source": "photo",
+  "question": "What is as tall as the trees?",
+  "human": "A clocktower.",
+  "answer": "Palm tree",
+  "right": 0
+ },
+ {
+  "photo": 2409412,
+  "source": "photo",
+  "question": "Where is the clock tower?",
+  "human": "By the curb.",
+  "answer": "Center of the intersection (in a traffic island)",
+  "right": 0
+ },
+ {
+  "photo": 2409412,
+  "source": "photo",
+  "question": "What does the large store sign say?",
+  "human": "Axl Discount Line.",
+  "answer": "AKL Discount Line",
+  "right": 0
+ },
+ {
+  "photo": 2409412,
+  "source": "graph",
+  "question": "What is as tall as the trees?",
+  "human": "A clocktower.",
+  "answer": "The brick tower",
+  "right": 1
+ },
+ {
+  "photo": 2409412,
+  "source": "graph",
+  "question": "Where is the clock tower?",
+  "human": "By the curb.",
+  "answer": "In the median, by the road",
+  "right": 0
+ },
+ {
+  "photo": 2409412,
+  "source": "graph",
+  "question": "What does the large store sign say?",
+  "human": "Axl Discount Line.",
+  "answer": "Probably \"Open\" (guess)",
+  "right": 0
+ },
+ {
+  "photo": 2409412,
+  "source": "both",
+  "question": "What is as tall as the trees?",
+  "human": "A clocktower.",
+  "answer": "The clock tower",
+  "right": 1
+ },
+ {
+  "photo": 2409412,
+  "source": "both",
+  "question": "Where is the clock tower?",
+  "human": "By the curb.",
+  "answer": "In the median",
+  "right": 0
+ },
+ {
+  "photo": 2409412,
+  "source": "both",
+  "question": "What does the large store sign say?",
+  "human": "Axl Discount Line.",
+  "answer": "\"AKL Discount Line\"",
+  "right": 0
+ },
+ {
+  "photo": 2354385,
+  "source": "photo",
+  "question": "What color are the skis?",
+  "human": "Red.",
+  "answer": "Red",
+  "right": 1
+ },
+ {
+  "photo": 2354385,
+  "source": "photo",
+  "question": "How many people are in this picture?",
+  "human": "One.",
+  "answer": "One",
+  "right": 1
+ },
+ {
+  "photo": 2354385,
+  "source": "photo",
+  "question": "What is on the person's head?",
+  "human": "A hat.",
+  "answer": "A blue helmet",
+  "right": 0
+ },
+ {
+  "photo": 2354385,
+  "source": "graph",
+  "question": "What color are the skis?",
+  "human": "Red.",
+  "answer": "Red",
+  "right": 1
+ },
+ {
+  "photo": 2354385,
+  "source": "graph",
+  "question": "How many people are in this picture?",
+  "human": "One.",
+  "answer": "One",
+  "right": 1
+ },
+ {
+  "photo": 2354385,
+  "source": "graph",
+  "question": "What is on the person's head?",
+  "human": "A hat.",
+  "answer": "Hat",
+  "right": 1
+ },
+ {
+  "photo": 2354385,
+  "source": "both",
+  "question": "What color are the skis?",
+  "human": "Red.",
+  "answer": "Red",
+  "right": 1
+ },
+ {
+  "photo": 2354385,
+  "source": "both",
+  "question": "How many people are in this picture?",
+  "human": "One.",
+  "answer": "One person",
+  "right": 1
+ },
+ {
+  "photo": 2354385,
+  "source": "both",
+  "question": "What is on the person's head?",
+  "human": "A hat.",
+  "answer": "Blue hat",
+  "right": 1
+ },
+ {
+  "photo": 2414415,
+  "source": "photo",
+  "question": "Who is in the blue car?",
+  "human": "No one.",
+  "answer": "Nobody visible; empty driver seat.",
+  "right": 1
+ },
+ {
+  "photo": 2414415,
+  "source": "photo",
+  "question": "How is the sky?",
+  "human": "Blue with a few white clouds.",
+  "answer": "Clear and blue.",
+  "right": 0
+ },
+ {
+  "photo": 2414415,
+  "source": "photo",
+  "question": "What color are the stripes on the pavement?",
+  "human": "Yellow.",
+  "answer": "Yellow.",
+  "right": 1
+ },
+ {
+  "photo": 2414415,
+  "source": "graph",
+  "question": "Who is in the blue car?",
+  "human": "No one.",
+  "answer": "A person in a black shirt, probably.",
+  "right": 0
+ },
+ {
+  "photo": 2414415,
+  "source": "graph",
+  "question": "How is the sky?",
+  "human": "Blue with a few white clouds.",
+  "answer": "Clear blue and sunny.",
+  "right": 0
+ },
+ {
+  "photo": 2414415,
+  "source": "graph",
+  "question": "What color are the stripes on the pavement?",
+  "human": "Yellow.",
+  "answer": "Yellow.",
+  "right": 1
+ },
+ {
+  "photo": 2414415,
+  "source": "both",
+  "question": "Who is in the blue car?",
+  "human": "No one.",
+  "answer": "No one is visible in the light blue car.",
+  "right": 1
+ },
+ {
+  "photo": 2414415,
+  "source": "both",
+  "question": "How is the sky?",
+  "human": "Blue with a few white clouds.",
+  "answer": "Clear blue and sunny.",
+  "right": 0
+ },
+ {
+  "photo": 2414415,
+  "source": "both",
+  "question": "What color are the stripes on the pavement?",
+  "human": "Yellow.",
+  "answer": "Yellow.",
+  "right": 1
+ },
+ {
+  "photo": 2411391,
+  "source": "photo",
+  "question": "How many people are in the photo?",
+  "human": "Two.",
+  "answer": "Three people",
+  "right": 0
+ },
+ {
+  "photo": 2411391,
+  "source": "photo",
+  "question": "What is the landscape like?",
+  "human": "There is a hill.",
+  "answer": "Snowy, flat urban landscape",
+  "right": 0
+ },
+ {
+  "photo": 2411391,
+  "source": "photo",
+  "question": "What covers the roof?",
+  "human": "Snow.",
+  "answer": "Snow",
+  "right": 1
+ },
+ {
+  "photo": 2411391,
+  "source": "graph",
+  "question": "How many people are in the photo?",
+  "human": "Two.",
+  "answer": "One person",
+  "right": 0
+ },
+ {
+  "photo": 2411391,
+  "source": "graph",
+  "question": "What is the landscape like?",
+  "human": "There is a hill.",
+  "answer": "Snowy, with trees and a building",
+  "right": 0
+ },
+ {
+  "photo": 2411391,
+  "source": "graph",
+  "question": "What covers the roof?",
+  "human": "Snow.",
+  "answer": "Snow",
+  "right": 1
+ },
+ {
+  "photo": 2411391,
+  "source": "both",
+  "question": "How many people are in the photo?",
+  "human": "Two.",
+  "answer": "Two people",
+  "right": 1
+ },
+ {
+  "photo": 2411391,
+  "source": "both",
+  "question": "What is the landscape like?",
+  "human": "There is a hill.",
+  "answer": "Snowy, flat, with trees",
+  "right": 0
+ },
+ {
+  "photo": 2411391,
+  "source": "both",
+  "question": "What covers the roof?",
+  "human": "Snow.",
+  "answer": "Snow",
+  "right": 1
+ },
+ {
+  "photo": 2380573,
+  "source": "photo",
+  "question": "What is climbing the wall?",
+  "human": "Ivy.",
+  "answer": "Ivy",
+  "right": 1
+ },
+ {
+  "photo": 2380573,
+  "source": "photo",
+  "question": "What is white?",
+  "human": "Pants.",
+  "answer": "Shirts",
+  "right": 0
+ },
+ {
+  "photo": 2380573,
+  "source": "photo",
+  "question": "What is striped?",
+  "human": "Jackets.",
+  "answer": "Ties",
+  "right": 0
+ },
+ {
+  "photo": 2380573,
+  "source": "graph",
+  "question": "What is climbing the wall?",
+  "human": "Ivy.",
+  "answer": "Ivy",
+  "right": 1
+ },
+ {
+  "photo": 2380573,
+  "source": "graph",
+  "question": "What is white?",
+  "human": "Pants.",
+  "answer": "Shirt#5, shoes#6, pants#8, socks#33? (no, socks are black) \u2014 so: Shirt, shoes, and pants",
+  "right": 0
+ },
+ {
+  "photo": 2380573,
+  "source": "graph",
+  "question": "What is striped?",
+  "human": "Jackets.",
+  "answer": "Jacket",
+  "right": 1
+ },
+ {
+  "photo": 2380573,
+  "source": "both",
+  "question": "What is climbing the wall?",
+  "human": "Ivy.",
+  "answer": "Ivy",
+  "right": 1
+ },
+ {
+  "photo": 2380573,
+  "source": "both",
+  "question": "What is white?",
+  "human": "Pants.",
+  "answer": "Shirts",
+  "right": 0
+ },
+ {
+  "photo": 2380573,
+  "source": "both",
+  "question": "What is striped?",
+  "human": "Jackets.",
+  "answer": "Jacket",
+  "right": 1
+ },
+ {
+  "photo": 2399121,
+  "source": "photo",
+  "question": "Where is the dog?",
+  "human": "In the basket.",
+  "answer": "In the basket",
+  "right": 1
+ },
+ {
+  "photo": 2399121,
+  "source": "photo",
+  "question": "Where is the dog?",
+  "human": "In a basket.",
+  "answer": "In the basket",
+  "right": 1
+ },
+ {
+  "photo": 2399121,
+  "source": "photo",
+  "question": "Where is the seat?",
+  "human": "On the bike.",
+  "answer": "On the tricycle",
+  "right": 0
+ },
+ {
+  "photo": 2399121,
+  "source": "graph",
+  "question": "Where is the dog?",
+  "human": "In the basket.",
+  "answer": "In the basket",
+  "right": 1
+ },
+ {
+  "photo": 2399121,
+  "source": "graph",
+  "question": "Where is the dog?",
+  "human": "In a basket.",
+  "answer": "In the basket",
+  "right": 1
+ },
+ {
+  "photo": 2399121,
+  "source": "graph",
+  "question": "Where is the seat?",
+  "human": "On the bike.",
+  "answer": "On the bike",
+  "right": 1
+ },
+ {
+  "photo": 2399121,
+  "source": "both",
+  "question": "Where is the dog?",
+  "human": "In the basket.",
+  "answer": "In the basket",
+  "right": 1
+ },
+ {
+  "photo": 2399121,
+  "source": "both",
+  "question": "Where is the dog?",
+  "human": "In a basket.",
+  "answer": "On the tricycle",
+  "right": 0
+ },
+ {
+  "photo": 2399121,
+  "source": "both",
+  "question": "Where is the seat?",
+  "human": "On the bike.",
+  "answer": "On the bike",
+  "right": 1
+ },
+ {
+  "photo": 2347326,
+  "source": "photo",
+  "question": "How many people are there?",
+  "human": "0.",
+  "answer": "Zero people visible",
+  "right": 1
+ },
+ {
+  "photo": 2347326,
+  "source": "photo",
+  "question": "What pattern is on the curtains?",
+  "human": "Floral.",
+  "answer": "Floral pattern",
+  "right": 1
+ },
+ {
+  "photo": 2347326,
+  "source": "photo",
+  "question": "How many vases are shown?",
+  "human": "1.",
+  "answer": "One vase",
+  "right": 1
+ },
+ {
+  "photo": 2347326,
+  "source": "graph",
+  "question": "How many people are there?",
+  "human": "0.",
+  "answer": "Zero people are shown.",
+  "right": 1
+ },
+ {
+  "photo": 2347326,
+  "source": "graph",
+  "question": "What pattern is on the curtains?",
+  "human": "Floral.",
+  "answer": "Floral print (sunflowers).",
+  "right": 1
+ },
+ {
+  "photo": 2347326,
+  "source": "graph",
+  "question": "How many vases are shown?",
+  "human": "1.",
+  "answer": "One vase is shown.",
+  "right": 1
+ },
+ {
+  "photo": 2347326,
+  "source": "both",
+  "question": "How many people are there?",
+  "human": "0.",
+  "answer": "Zero people",
+  "right": 1
+ },
+ {
+  "photo": 2347326,
+  "source": "both",
+  "question": "What pattern is on the curtains?",
+  "human": "Floral.",
+  "answer": "Floral print",
+  "right": 1
+ },
+ {
+  "photo": 2347326,
+  "source": "both",
+  "question": "How many vases are shown?",
+  "human": "1.",
+  "answer": "One vase",
+  "right": 1
+ },
+ {
+  "photo": 2414359,
+  "source": "photo",
+  "question": "How many rings are on the person's finger?",
+  "human": "One.",
+  "answer": "One ring",
+  "right": 1
+ },
+ {
+  "photo": 2414359,
+  "source": "photo",
+  "question": "How is the tie designed?",
+  "human": "With an embroidery cat.",
+  "answer": "Cream with polka dots and a cat design",
+  "right": 1
+ },
+ {
+  "photo": 2414359,
+  "source": "photo",
+  "question": "What is on the woman's finger?",
+  "human": "A yellow stone ring.",
+  "answer": "A gold ring",
+  "right": 0
+ },
+ {
+  "photo": 2414359,
+  "source": "graph",
+  "question": "How many rings are on the person's finger?",
+  "human": "One.",
+  "answer": "One ring",
+  "right": 1
+ },
+ {
+  "photo": 2414359,
+  "source": "graph",
+  "question": "How is the tie designed?",
+  "human": "With an embroidery cat.",
+  "answer": "Yellow-gold, dotted with polka dots and cat designs",
+  "right": 1
+ },
+ {
+  "photo": 2414359,
+  "source": "graph",
+  "question": "What is on the woman's finger?",
+  "human": "A yellow stone ring.",
+  "answer": "A ring",
+  "right": 0
+ },
+ {
+  "photo": 2414359,
+  "source": "both",
+  "question": "How many rings are on the person's finger?",
+  "human": "One.",
+  "answer": "One gold ring.",
+  "right": 1
+ },
+ {
+  "photo": 2414359,
+  "source": "both",
+  "question": "How is the tie designed?",
+  "human": "With an embroidery cat.",
+  "answer": "Yellow polka-dot tie with a white and gold cat design.",
+  "right": 1
+ },
+ {
+  "photo": 2414359,
+  "source": "both",
+  "question": "What is on the woman's finger?",
+  "human": "A yellow stone ring.",
+  "answer": "A gold ring.",
+  "right": 0
+ },
+ {
+  "photo": 2406944,
+  "source": "photo",
+  "question": "Where is the dog's front paws?",
+  "human": "Air.",
+  "answer": "In the air, front paws stretched forward",
+  "right": 1
+ },
+ {
+  "photo": 2406944,
+  "source": "photo",
+  "question": "What is the dog in?",
+  "human": "Grass.",
+  "answer": "A grassy field (in midair)",
+  "right": 1
+ },
+ {
+  "photo": 2406944,
+  "source": "photo",
+  "question": "Where is the dog?",
+  "human": "At the park.",
+  "answer": "Outdoors, on a grassy park field",
+  "right": 1
+ },
+ {
+  "photo": 2406944,
+  "source": "graph",
+  "question": "Where is the dog's front paws?",
+  "human": "Air.",
+  "answer": "On the ground.",
+  "right": 0
+ },
+ {
+  "photo": 2406944,
+  "source": "graph",
+  "question": "What is the dog in?",
+  "human": "Grass.",
+  "answer": "A field.",
+  "right": 0
+ },
+ {
+  "photo": 2406944,
+  "source": "graph",
+  "question": "Where is the dog?",
+  "human": "At the park.",
+  "answer": "In a field, on the grass.",
+  "right": 0
+ },
+ {
+  "photo": 2406944,
+  "source": "both",
+  "question": "Where is the dog's front paws?",
+  "human": "Air.",
+  "answer": "In the air, extended forward",
+  "right": 1
+ },
+ {
+  "photo": 2406944,
+  "source": "both",
+  "question": "What is the dog in?",
+  "human": "Grass.",
+  "answer": "In the air, mid-leap",
+  "right": 0
+ },
+ {
+  "photo": 2406944,
+  "source": "both",
+  "question": "Where is the dog?",
+  "human": "At the park.",
+  "answer": "On a grassy field",
+  "right": 0
+ },
+ {
+  "photo": 2364053,
+  "source": "photo",
+  "question": "Where are the people wearing jeans?",
+  "human": "Behind the fence.",
+  "answer": "Legs of people in jeans at left edge, standing beside the animals",
+  "right": 0
+ },
+ {
+  "photo": 2364053,
+  "source": "photo",
+  "question": "What type of place is this?",
+  "human": "Petting zoo.",
+  "answer": "Petting zoo or farm animal exhibit",
+  "right": 1
+ },
+ {
+  "photo": 2364053,
+  "source": "photo",
+  "question": "What is in the cow's ear?",
+  "human": "Tag.",
+  "answer": "A tag (ear tag)",
+  "right": 1
+ },
+ {
+  "photo": 2364053,
+  "source": "graph",
+  "question": "Where are the people wearing jeans?",
+  "human": "Behind the fence.",
+  "answer": "In the petting zoo, with the woman and person#45.",
+  "right": 0
+ },
+ {
+  "photo": 2364053,
+  "source": "graph",
+  "question": "What type of place is this?",
+  "human": "Petting zoo.",
+  "answer": "A petting zoo.",
+  "right": 1
+ },
+ {
+  "photo": 2364053,
+  "source": "graph",
+  "question": "What is in the cow's ear?",
+  "human": "Tag.",
+  "answer": "A tag.",
+  "right": 1
+ },
+ {
+  "photo": 2364053,
+  "source": "both",
+  "question": "Where are the people wearing jeans?",
+  "human": "Behind the fence.",
+  "answer": "At the left edge of the photo, near the pen.",
+  "right": 0
+ },
+ {
+  "photo": 2364053,
+  "source": "both",
+  "question": "What type of place is this?",
+  "human": "Petting zoo.",
+  "answer": "A petting zoo.",
+  "right": 1
+ },
+ {
+  "photo": 2364053,
+  "source": "both",
+  "question": "What is in the cow's ear?",
+  "human": "Tag.",
+  "answer": "A round ear tag.",
+  "right": 1
+ },
+ {
+  "photo": 2355710,
+  "source": "photo",
+  "question": "What sport are the boys playing?",
+  "human": "Baseball.",
+  "answer": "Baseball",
+  "right": 1
+ },
+ {
+  "photo": 2355710,
+  "source": "photo",
+  "question": "What is on the boys hand?",
+  "human": "Gloves.",
+  "answer": "A baseball glove (mitt)",
+  "right": 0
+ },
+ {
+  "photo": 2355710,
+  "source": "photo",
+  "question": "Who is wearing cleats?",
+  "human": "Players.",
+  "answer": "The player in the back on the right",
+  "right": 0
+ },
+ {
+  "photo": 2355710,
+  "source": "graph",
+  "question": "What sport are the boys playing?",
+  "human": "Baseball.",
+  "answer": "Baseball",
+  "right": 1
+ },
+ {
+  "photo": 2355710,
+  "source": "graph",
+  "question": "What is on the boys hand?",
+  "human": "Gloves.",
+  "answer": "Baseball glove",
+  "right": 0
+ },
+ {
+  "photo": 2355710,
+  "source": "graph",
+  "question": "Who is wearing cleats?",
+  "human": "Players.",
+  "answer": "Nobody is wearing cleats; sneakers#1 is the only footwear listed, and no one is confirmed to wear it.",
+  "right": 0
+ },
+ {
+  "photo": 2355710,
+  "source": "both",
+  "question": "What sport are the boys playing?",
+  "human": "Baseball.",
+  "answer": "Baseball",
+  "right": 1
+ },
+ {
+  "photo": 2355710,
+  "source": "both",
+  "question": "What is on the boys hand?",
+  "human": "Gloves.",
+  "answer": "A baseball glove",
+  "right": 0
+ },
+ {
+  "photo": 2355710,
+  "source": "both",
+  "question": "Who is wearing cleats?",
+  "human": "Players.",
+  "answer": "The boy in the air (the jumping player on the right)",
+  "right": 1
+ },
+ {
+  "photo": 2350566,
+  "source": "photo",
+  "question": "What color is the haystack?",
+  "human": "Green.",
+  "answer": "Green",
+  "right": 1
+ },
+ {
+  "photo": 2350566,
+  "source": "photo",
+  "question": "What color is the fence?",
+  "human": "Gray.",
+  "answer": "Gray",
+  "right": 1
+ },
+ {
+  "photo": 2350566,
+  "source": "photo",
+  "question": "What color are the cows?",
+  "human": "Black and brown.",
+  "answer": "Brown and black",
+  "right": 1
+ },
+ {
+  "photo": 2350566,
+  "source": "graph",
+  "question": "What color is the haystack?",
+  "human": "Green.",
+  "answer": "Yellow (no haystack in graph; best guess)",
+  "right": 0
+ },
+ {
+  "photo": 2350566,
+  "source": "graph",
+  "question": "What color is the fence?",
+  "human": "Gray.",
+  "answer": "Gray",
+  "right": 1
+ },
+ {
+  "photo": 2350566,
+  "source": "graph",
+  "question": "What color are the cows?",
+  "human": "Black and brown.",
+  "answer": "Brown and black",
+  "right": 1
+ },
+ {
+  "photo": 2350566,
+  "source": "both",
+  "question": "What color is the haystack?",
+  "human": "Green.",
+  "answer": "Green haystack",
+  "right": 1
+ },
+ {
+  "photo": 2350566,
+  "source": "both",
+  "question": "What color is the fence?",
+  "human": "Gray.",
+  "answer": "Gray fence",
+  "right": 1
+ },
+ {
+  "photo": 2350566,
+  "source": "both",
+  "question": "What color are the cows?",
+  "human": "Black and brown.",
+  "answer": "Brown and black cows",
+  "right": 1
+ },
+ {
+  "photo": 2319139,
+  "source": "photo",
+  "question": "What color is the bike?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2319139,
+  "source": "photo",
+  "question": "How many people can you FULLY see?",
+  "human": "1.",
+  "answer": "One (the rider; a second person is only partly visible at top)",
+  "right": 1
+ },
+ {
+  "photo": 2319139,
+  "source": "photo",
+  "question": "What is the bike laying on?",
+  "human": "Dirt.",
+  "answer": "Asphalt track (on the gravel/dirt runoff area edge)",
+  "right": 0
+ },
+ {
+  "photo": 2319139,
+  "source": "graph",
+  "question": "What color is the bike?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2319139,
+  "source": "graph",
+  "question": "How many people can you FULLY see?",
+  "human": "1.",
+  "answer": "1",
+  "right": 1
+ },
+ {
+  "photo": 2319139,
+  "source": "graph",
+  "question": "What is the bike laying on?",
+  "human": "Dirt.",
+  "answer": "Ground",
+  "right": 0
+ },
+ {
+  "photo": 2319139,
+  "source": "both",
+  "question": "What color is the bike?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2319139,
+  "source": "both",
+  "question": "How many people can you FULLY see?",
+  "human": "1.",
+  "answer": "One",
+  "right": 1
+ },
+ {
+  "photo": 2319139,
+  "source": "both",
+  "question": "What is the bike laying on?",
+  "human": "Dirt.",
+  "answer": "The ground (track edge)",
+  "right": 0
+ },
+ {
+  "photo": 2381037,
+  "source": "photo",
+  "question": "What color is the train?",
+  "human": "White and yellow.",
+  "answer": "Yellow and white",
+  "right": 1
+ },
+ {
+  "photo": 2381037,
+  "source": "photo",
+  "question": "What are the train tracks made of?",
+  "human": "Metal.",
+  "answer": "Steel",
+  "right": 1
+ },
+ {
+  "photo": 2381037,
+  "source": "photo",
+  "question": "What color are the train tracks?",
+  "human": "Brown.",
+  "answer": "Silver/gray",
+  "right": 0
+ },
+ {
+  "photo": 2381037,
+  "source": "graph",
+  "question": "What color is the train?",
+  "human": "White and yellow.",
+  "answer": "Yellow",
+  "right": 0
+ },
+ {
+  "photo": 2381037,
+  "source": "graph",
+  "question": "What are the train tracks made of?",
+  "human": "Metal.",
+  "answer": "Metal",
+  "right": 1
+ },
+ {
+  "photo": 2381037,
+  "source": "graph",
+  "question": "What color are the train tracks?",
+  "human": "Brown.",
+  "answer": "Grey",
+  "right": 0
+ },
+ {
+  "photo": 2381037,
+  "source": "both",
+  "question": "What color is the train?",
+  "human": "White and yellow.",
+  "answer": "Yellow and white",
+  "right": 1
+ },
+ {
+  "photo": 2381037,
+  "source": "both",
+  "question": "What are the train tracks made of?",
+  "human": "Metal.",
+  "answer": "Metal",
+  "right": 1
+ },
+ {
+  "photo": 2381037,
+  "source": "both",
+  "question": "What color are the train tracks?",
+  "human": "Brown.",
+  "answer": "Silver",
+  "right": 0
+ },
+ {
+  "photo": 2395670,
+  "source": "photo",
+  "question": "Where is the picture taken?",
+  "human": "On something green.",
+  "answer": "Outdoors, at a dog costume event or parade",
+  "right": 0
+ },
+ {
+  "photo": 2395670,
+  "source": "photo",
+  "question": "What is the dog wearing?",
+  "human": "Costume.",
+  "answer": "An orange fairy costume with wings, a tutu, and a tiara",
+  "right": 1
+ },
+ {
+  "photo": 2395670,
+  "source": "photo",
+  "question": "What does the dog act like?",
+  "human": "Butterfly.",
+  "answer": "Playful and goofy, like it's happily posing",
+  "right": 0
+ },
+ {
+  "photo": 2395670,
+  "source": "graph",
+  "question": "Where is the picture taken?",
+  "human": "On something green.",
+  "answer": "Costume party, fairy-themed setting",
+  "right": 0
+ },
+ {
+  "photo": 2395670,
+  "source": "graph",
+  "question": "What is the dog wearing?",
+  "human": "Costume.",
+  "answer": "Orange fairy costume with wings, crown, and collar",
+  "right": 1
+ },
+ {
+  "photo": 2395670,
+  "source": "graph",
+  "question": "What does the dog act like?",
+  "human": "Butterfly.",
+  "answer": "Smiling, playful, and happy",
+  "right": 0
+ },
+ {
+  "photo": 2395670,
+  "source": "both",
+  "question": "Where is the picture taken?",
+  "human": "On something green.",
+  "answer": "Outdoors, at a sunny park or dog show event",
+  "right": 0
+ },
+ {
+  "photo": 2395670,
+  "source": "both",
+  "question": "What is the dog wearing?",
+  "human": "Costume.",
+  "answer": "A fairy costume: orange wings, tutu skirt, orange shirt, tiara, and antennae",
+  "right": 1
+ },
+ {
+  "photo": 2395670,
+  "source": "both",
+  "question": "What does the dog act like?",
+  "human": "Butterfly.",
+  "answer": "Happy and playful, smiling with its tongue out",
+  "right": 0
+ },
+ {
+  "photo": 2346094,
+  "source": "photo",
+  "question": "What color is the sand?",
+  "human": "Brown.",
+  "answer": "Tan/beige",
+  "right": 0
+ },
+ {
+  "photo": 2346094,
+  "source": "photo",
+  "question": "What color is he?",
+  "human": "White.",
+  "answer": "Tan/light brown (skin)",
+  "right": 0
+ },
+ {
+  "photo": 2346094,
+  "source": "photo",
+  "question": "Where was this photo taken?",
+  "human": "At the beach.",
+  "answer": "A beach",
+  "right": 1
+ },
+ {
+  "photo": 2346094,
+  "source": "graph",
+  "question": "What color is the sand?",
+  "human": "Brown.",
+  "answer": "Sand is tan.",
+  "right": 0
+ },
+ {
+  "photo": 2346094,
+  "source": "graph",
+  "question": "What color is he?",
+  "human": "White.",
+  "answer": "He is black and white. (Wearing black and white swimming shorts.)",
+  "right": 0
+ },
+ {
+  "photo": 2346094,
+  "source": "graph",
+  "question": "Where was this photo taken?",
+  "human": "At the beach.",
+  "answer": "Beach by a lake.",
+  "right": 1
+ },
+ {
+  "photo": 2346094,
+  "source": "both",
+  "question": "What color is the sand?",
+  "human": "Brown.",
+  "answer": "Tan",
+  "right": 0
+ },
+ {
+  "photo": 2346094,
+  "source": "both",
+  "question": "What color is he?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2346094,
+  "source": "both",
+  "question": "Where was this photo taken?",
+  "human": "At the beach.",
+  "answer": "Beach",
+  "right": 1
+ },
+ {
+  "photo": 2320951,
+  "source": "photo",
+  "question": "How many paper food containers do you see?",
+  "human": "Two.",
+  "answer": "Two",
+  "right": 1
+ },
+ {
+  "photo": 2320951,
+  "source": "photo",
+  "question": "What are the toothpicks made of?",
+  "human": "Wood.",
+  "answer": "Wood",
+  "right": 1
+ },
+ {
+  "photo": 2320951,
+  "source": "photo",
+  "question": "Where is the picture taken?",
+  "human": "At a table.",
+  "answer": "A restaurant or food stand",
+  "right": 0
+ },
+ {
+  "photo": 2320951,
+  "source": "graph",
+  "question": "How many paper food containers do you see?",
+  "human": "Two.",
+  "answer": "One, likely the basket",
+  "right": 0
+ },
+ {
+  "photo": 2320951,
+  "source": "graph",
+  "question": "What are the toothpicks made of?",
+  "human": "Wood.",
+  "answer": "Wood",
+  "right": 1
+ },
+ {
+  "photo": 2320951,
+  "source": "graph",
+  "question": "Where is the picture taken?",
+  "human": "At a table.",
+  "answer": "A restaurant or diner",
+  "right": 0
+ },
+ {
+  "photo": 2320951,
+  "source": "both",
+  "question": "How many paper food containers do you see?",
+  "human": "Two.",
+  "answer": "Two (one under the sandwich, one in the background)",
+  "right": 1
+ },
+ {
+  "photo": 2320951,
+  "source": "both",
+  "question": "What are the toothpicks made of?",
+  "human": "Wood.",
+  "answer": "Wood",
+  "right": 1
+ },
+ {
+  "photo": 2320951,
+  "source": "both",
+  "question": "Where is the picture taken?",
+  "human": "At a table.",
+  "answer": "Outdoors, at a caf\u00e9 or sandwich shop table",
+  "right": 1
+ },
+ {
+  "photo": 2386522,
+  "source": "photo",
+  "question": "What is mostly white?",
+  "human": "The airplane.",
+  "answer": "White",
+  "right": 0
+ },
+ {
+  "photo": 2386522,
+  "source": "photo",
+  "question": "What color is the plane's tail?",
+  "human": "Red.",
+  "answer": "Red",
+  "right": 1
+ },
+ {
+  "photo": 2386522,
+  "source": "photo",
+  "question": "What is on the plane's sides?",
+  "human": "Wings.",
+  "answer": "Logo/text (Qantas-style branding)",
+  "right": 0
+ },
+ {
+  "photo": 2386522,
+  "source": "graph",
+  "question": "What is mostly white?",
+  "human": "The airplane.",
+  "answer": "Airplane (fuselage/body)",
+  "right": 1
+ },
+ {
+  "photo": 2386522,
+  "source": "graph",
+  "question": "What color is the plane's tail?",
+  "human": "Red.",
+  "answer": "Red and white",
+  "right": 0
+ },
+ {
+  "photo": 2386522,
+  "source": "graph",
+  "question": "What is on the plane's sides?",
+  "human": "Wings.",
+  "answer": "Logo (Qantas) and passenger windows",
+  "right": 0
+ },
+ {
+  "photo": 2386522,
+  "source": "both",
+  "question": "What is mostly white?",
+  "human": "The airplane.",
+  "answer": "Airplane body (white)",
+  "right": 1
+ },
+ {
+  "photo": 2386522,
+  "source": "both",
+  "question": "What color is the plane's tail?",
+  "human": "Red.",
+  "answer": "Red",
+  "right": 1
+ },
+ {
+  "photo": 2386522,
+  "source": "both",
+  "question": "What is on the plane's sides?",
+  "human": "Wings.",
+  "answer": "Logo (Qantas)",
+  "right": 0
+ },
+ {
+  "photo": 2341779,
+  "source": "photo",
+  "question": "Where is the grass?",
+  "human": "Beside the dirt.",
+  "answer": "Along the roadside, beside the road and dirt shoulder",
+  "right": 1
+ },
+ {
+  "photo": 2341779,
+  "source": "photo",
+  "question": "What color is the bike?",
+  "human": "Black.",
+  "answer": "Black",
+  "right": 1
+ },
+ {
+  "photo": 2341779,
+  "source": "photo",
+  "question": "Where is the motorbike?",
+  "human": "The dirt.",
+  "answer": "On the gravel shoulder, parked beside the road",
+  "right": 0
+ },
+ {
+  "photo": 2341779,
+  "source": "graph",
+  "question": "Where is the grass?",
+  "human": "Beside the dirt.",
+  "answer": "Grass is on the field.",
+  "right": 0
+ },
+ {
+  "photo": 2341779,
+  "source": "graph",
+  "question": "What color is the bike?",
+  "human": "Black.",
+  "answer": "The bike is black and red.",
+  "right": 0
+ },
+ {
+  "photo": 2341779,
+  "source": "graph",
+  "question": "Where is the motorbike?",
+  "human": "The dirt.",
+  "answer": "The motorbike is parked on the road.",
+  "right": 0
+ },
+ {
+  "photo": 2341779,
+  "source": "both",
+  "question": "Where is the grass?",
+  "human": "Beside the dirt.",
+  "answer": "Grass is beside the road, on the right side.",
+  "right": 0
+ },
+ {
+  "photo": 2341779,
+  "source": "both",
+  "question": "What color is the bike?",
+  "human": "Black.",
+  "answer": "The bike is black and red.",
+  "right": 0
+ },
+ {
+  "photo": 2341779,
+  "source": "both",
+  "question": "Where is the motorbike?",
+  "human": "The dirt.",
+  "answer": "The motorbike is parked on the dirt shoulder beside the road.",
+  "right": 1
+ },
+ {
+  "photo": 2362676,
+  "source": "photo",
+  "question": "Where is the window?",
+  "human": "Behind the baby.",
+  "answer": "Left side, behind the baby (top-left of photo)",
+  "right": 1
+ },
+ {
+  "photo": 2362676,
+  "source": "photo",
+  "question": "What do you see in the closet?",
+  "human": "Clothes.",
+  "answer": "Clothes hanging on rails, plus a pair of jeans on the floor",
+  "right": 1
+ },
+ {
+  "photo": 2362676,
+  "source": "photo",
+  "question": "What time of day is it?",
+  "human": "Daytime.",
+  "answer": "Afternoon",
+  "right": 1
+ },
+ {
+  "photo": 2362676,
+  "source": "graph",
+  "question": "Where is the window?",
+  "human": "Behind the baby.",
+  "answer": "Next to a bed.",
+  "right": 0
+ },
+ {
+  "photo": 2362676,
+  "source": "graph",
+  "question": "What do you see in the closet?",
+  "human": "Clothes.",
+  "answer": "Clothes hanging.",
+  "right": 1
+ },
+ {
+  "photo": 2362676,
+  "source": "graph",
+  "question": "What time of day is it?",
+  "human": "Daytime.",
+  "answer": "Daytime.",
+  "right": 1
+ },
+ {
+  "photo": 2362676,
+  "source": "both",
+  "question": "Where is the window?",
+  "human": "Behind the baby.",
+  "answer": "On the left wall, behind the baby, beside the bed.",
+  "right": 1
+ },
+ {
+  "photo": 2362676,
+  "source": "both",
+  "question": "What do you see in the closet?",
+  "human": "Clothes.",
+  "answer": "Clothes hanging on a rod.",
+  "right": 1
+ },
+ {
+  "photo": 2362676,
+  "source": "both",
+  "question": "What time of day is it?",
+  "human": "Daytime.",
+  "answer": "Daytime, likely afternoon.",
+  "right": 1
+ },
+ {
+  "photo": 2364381,
+  "source": "photo",
+  "question": "What is in the bowls?",
+  "human": "Food.",
+  "answer": "Soup and salad (gazpacho-style dishes with toppings)",
+  "right": 1
+ },
+ {
+  "photo": 2364381,
+  "source": "photo",
+  "question": "What pattern is the tablecloth?",
+  "human": "Floral.",
+  "answer": "Floral pattern",
+  "right": 1
+ },
+ {
+  "photo": 2364381,
+  "source": "photo",
+  "question": "What is in the glass?",
+  "human": "Beer.",
+  "answer": "Beer",
+  "right": 1
+ },
+ {
+  "photo": 2364381,
+  "source": "graph",
+  "question": "What is in the bowls?",
+  "human": "Food.",
+  "answer": "Soup (orange soup, sauce, food)",
+  "right": 1
+ },
+ {
+  "photo": 2364381,
+  "source": "graph",
+  "question": "What pattern is the tablecloth?",
+  "human": "Floral.",
+  "answer": "Floral",
+  "right": 1
+ },
+ {
+  "photo": 2364381,
+  "source": "graph",
+  "question": "What is in the glass?",
+  "human": "Beer.",
+  "answer": "Beer",
+  "right": 1
+ },
+ {
+  "photo": 2364381,
+  "source": "both",
+  "question": "What is in the bowls?",
+  "human": "Food.",
+  "answer": "Soup, with grated cheese, herbs, and chopped vegetables/meat",
+  "right": 1
+ },
+ {
+  "photo": 2364381,
+  "source": "both",
+  "question": "What pattern is the tablecloth?",
+  "human": "Floral.",
+  "answer": "Floral",
+  "right": 1
+ },
+ {
+  "photo": 2364381,
+  "source": "both",
+  "question": "What is in the glass?",
+  "human": "Beer.",
+  "answer": "Beer",
+  "right": 1
+ },
+ {
+  "photo": 2396777,
+  "source": "photo",
+  "question": "What is the young man doing?",
+  "human": "Eating a hot dog.",
+  "answer": "The young man is eating a snack, biting into a hot dog or food item.",
+  "right": 1
+ },
+ {
+  "photo": 2396777,
+  "source": "photo",
+  "question": "What type of stand is behind the man?",
+  "human": "Hot dog.",
+  "answer": "A food cart stand is behind him, likely a hot dog vendor.",
+  "right": 1
+ },
+ {
+  "photo": 2396777,
+  "source": "photo",
+  "question": "What is the man doing?",
+  "human": "Eating hot dog.",
+  "answer": "He is eating while standing on the sidewalk.",
+  "right": 0
+ },
+ {
+  "photo": 2396777,
+  "source": "graph",
+  "question": "What is the young man doing?",
+  "human": "Eating a hot dog.",
+  "answer": "Eating a hot dog.",
+  "right": 1
+ },
+ {
+  "photo": 2396777,
+  "source": "graph",
+  "question": "What type of stand is behind the man?",
+  "human": "Hot dog.",
+  "answer": "Hot dog cart.",
+  "right": 1
+ },
+ {
+  "photo": 2396777,
+  "source": "graph",
+  "question": "What is the man doing?",
+  "human": "Eating hot dog.",
+  "answer": "Eating a hot dog.",
+  "right": 1
+ },
+ {
+  "photo": 2396777,
+  "source": "both",
+  "question": "What is the young man doing?",
+  "human": "Eating a hot dog.",
+  "answer": "Eating a hot dog.",
+  "right": 1
+ },
+ {
+  "photo": 2396777,
+  "source": "both",
+  "question": "What type of stand is behind the man?",
+  "human": "Hot dog.",
+  "answer": "A hot dog cart.",
+  "right": 1
+ },
+ {
+  "photo": 2396777,
+  "source": "both",
+  "question": "What is the man doing?",
+  "human": "Eating hot dog.",
+  "answer": "Eating a hot dog.",
+  "right": 1
+ },
+ {
+  "photo": 2369666,
+  "source": "photo",
+  "question": "What is on the sidewalk?",
+  "human": "A large tree.",
+  "answer": "Bus stop shelter and phone booth",
+  "right": 0
+ },
+ {
+  "photo": 2369666,
+  "source": "photo",
+  "question": "Who are the sidewalk?",
+  "human": "Three men.",
+  "answer": "Man walking and crossing worker",
+  "right": 0
+ },
+ {
+  "photo": 2369666,
+  "source": "photo",
+  "question": "What are painted on the street?",
+  "human": "White lines.",
+  "answer": "Crosswalk lines and red brick pavement",
+  "right": 0
+ },
+ {
+  "photo": 2369666,
+  "source": "graph",
+  "question": "What is on the sidewalk?",
+  "human": "A large tree.",
+  "answer": "A businessman walking.",
+  "right": 0
+ },
+ {
+  "photo": 2369666,
+  "source": "graph",
+  "question": "Who are the sidewalk?",
+  "human": "Three men.",
+  "answer": "The businessman.",
+  "right": 0
+ },
+ {
+  "photo": 2369666,
+  "source": "graph",
+  "question": "What are painted on the street?",
+  "human": "White lines.",
+  "answer": "White lines.",
+  "right": 1
+ },
+ {
+  "photo": 2369666,
+  "source": "both",
+  "question": "What is on the sidewalk?",
+  "human": "A large tree.",
+  "answer": "A businessman walking with a red shoulder bag.",
+  "right": 0
+ },
+ {
+  "photo": 2369666,
+  "source": "both",
+  "question": "Who are the sidewalk?",
+  "human": "Three men.",
+  "answer": "A businessman, walking quickly with a red shoulder bag.",
+  "right": 0
+ },
+ {
+  "photo": 2369666,
+  "source": "both",
+  "question": "What are painted on the street?",
+  "human": "White lines.",
+  "answer": "White lines.",
+  "right": 1
+ },
+ {
+  "photo": 2414606,
+  "source": "photo",
+  "question": "What is painted on the side of the train car?",
+  "human": "Graffiti.",
+  "answer": "\"SP 9739\" (lettering on the caboose, roughly; the markings are faded)",
+  "right": 0
+ },
+ {
+  "photo": 2414606,
+  "source": "photo",
+  "question": "Where are the clouds?",
+  "human": "In the sky.",
+  "answer": "In the sky, across the top of the photo",
+  "right": 1
+ },
+ {
+  "photo": 2414606,
+  "source": "photo",
+  "question": "What color is the dirt?",
+  "human": "Brown.",
+  "answer": "Gray (the gravel/dirt ground)",
+  "right": 0
+ },
+ {
+  "photo": 2414606,
+  "source": "graph",
+  "question": "What is painted on the side of the train car?",
+  "human": "Graffiti.",
+  "answer": "Graffiti",
+  "right": 1
+ },
+ {
+  "photo": 2414606,
+  "source": "graph",
+  "question": "Where are the clouds?",
+  "human": "In the sky.",
+  "answer": "Likely in the sky above the train",
+  "right": 1
+ },
+ {
+  "photo": 2414606,
+  "source": "graph",
+  "question": "What color is the dirt?",
+  "human": "Brown.",
+  "answer": "Brown",
+  "right": 1
+ },
+ {
+  "photo": 2414606,
+  "source": "both",
+  "question": "What is painted on the side of the train car?",
+  "human": "Graffiti.",
+  "answer": "Graffiti",
+  "right": 1
+ },
+ {
+  "photo": 2414606,
+  "source": "both",
+  "question": "Where are the clouds?",
+  "human": "In the sky.",
+  "answer": "Across the sky, above the scene",
+  "right": 1
+ },
+ {
+  "photo": 2414606,
+  "source": "both",
+  "question": "What color is the dirt?",
+  "human": "Brown.",
+  "answer": "Gray",
+  "right": 0
+ },
+ {
+  "photo": 2352053,
+  "source": "photo",
+  "question": "What is the person doing?",
+  "human": "Snowboarding.",
+  "answer": "Snowboarding down a slope.",
+  "right": 1
+ },
+ {
+  "photo": 2352053,
+  "source": "photo",
+  "question": "How many lines of rope are presented?",
+  "human": "Three.",
+  "answer": "Two lines of rope.",
+  "right": 0
+ },
+ {
+  "photo": 2352053,
+  "source": "photo",
+  "question": "What color is the ground?",
+  "human": "White.",
+  "answer": "White.",
+  "right": 1
+ },
+ {
+  "photo": 2352053,
+  "source": "graph",
+  "question": "What is the person doing?",
+  "human": "Snowboarding.",
+  "answer": "Snowboarding through the snow.",
+  "right": 1
+ },
+ {
+  "photo": 2352053,
+  "source": "graph",
+  "question": "How many lines of rope are presented?",
+  "human": "Three.",
+  "answer": "2",
+  "right": 0
+ },
+ {
+  "photo": 2352053,
+  "source": "graph",
+  "question": "What color is the ground?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2352053,
+  "source": "both",
+  "question": "What is the person doing?",
+  "human": "Snowboarding.",
+  "answer": "Snowboarding down a slope.",
+  "right": 1
+ },
+ {
+  "photo": 2352053,
+  "source": "both",
+  "question": "How many lines of rope are presented?",
+  "human": "Three.",
+  "answer": "Two lines of rope.",
+  "right": 0
+ },
+ {
+  "photo": 2352053,
+  "source": "both",
+  "question": "What color is the ground?",
+  "human": "White.",
+  "answer": "White.",
+  "right": 1
+ },
+ {
+  "photo": 2384571,
+  "source": "photo",
+  "question": "What is the building behind the animals made of?",
+  "human": "Bricks.",
+  "answer": "Brick",
+  "right": 1
+ },
+ {
+  "photo": 2384571,
+  "source": "photo",
+  "question": "What is the subject of the photo?",
+  "human": "Animals.",
+  "answer": "Giraffes",
+  "right": 1
+ },
+ {
+  "photo": 2384571,
+  "source": "photo",
+  "question": "What kind of animals are visible?",
+  "human": "Giraffes.",
+  "answer": "Giraffes",
+  "right": 1
+ },
+ {
+  "photo": 2384571,
+  "source": "graph",
+  "question": "What is the building behind the animals made of?",
+  "human": "Bricks.",
+  "answer": "Brick.",
+  "right": 1
+ },
+ {
+  "photo": 2384571,
+  "source": "graph",
+  "question": "What is the subject of the photo?",
+  "human": "Animals.",
+  "answer": "Giraffes on a farm.",
+  "right": 1
+ },
+ {
+  "photo": 2384571,
+  "source": "graph",
+  "question": "What kind of animals are visible?",
+  "human": "Giraffes.",
+  "answer": "Giraffes.",
+  "right": 1
+ },
+ {
+  "photo": 2384571,
+  "source": "both",
+  "question": "What is the building behind the animals made of?",
+  "human": "Bricks.",
+  "answer": "Brick, with metal doors.",
+  "right": 1
+ },
+ {
+  "photo": 2384571,
+  "source": "both",
+  "question": "What is the subject of the photo?",
+  "human": "Animals.",
+  "answer": "Giraffes standing near a brick barn.",
+  "right": 1
+ },
+ {
+  "photo": 2384571,
+  "source": "both",
+  "question": "What kind of animals are visible?",
+  "human": "Giraffes.",
+  "answer": "Giraffes.",
+  "right": 1
+ },
+ {
+  "photo": 2383794,
+  "source": "photo",
+  "question": "What is in the sky?",
+  "human": "Clouds.",
+  "answer": "Clouds and blue sky",
+  "right": 1
+ },
+ {
+  "photo": 2383794,
+  "source": "photo",
+  "question": "Who can be seen in photo?",
+  "human": "Nobody.",
+  "answer": "No people visible",
+  "right": 1
+ },
+ {
+  "photo": 2383794,
+  "source": "photo",
+  "question": "How many boats are there?",
+  "human": "Two.",
+  "answer": "Two boats",
+  "right": 1
+ },
+ {
+  "photo": 2383794,
+  "source": "graph",
+  "question": "What is in the sky?",
+  "human": "Clouds.",
+  "answer": "Clouds",
+  "right": 1
+ },
+ {
+  "photo": 2383794,
+  "source": "graph",
+  "question": "Who can be seen in photo?",
+  "human": "Nobody.",
+  "answer": "No people",
+  "right": 1
+ },
+ {
+  "photo": 2383794,
+  "source": "graph",
+  "question": "How many boats are there?",
+  "human": "Two.",
+  "answer": "5",
+  "right": 0
+ },
+ {
+  "photo": 2383794,
+  "source": "both",
+  "question": "What is in the sky?",
+  "human": "Clouds.",
+  "answer": "Clouds, white and blue sky",
+  "right": 1
+ },
+ {
+  "photo": 2383794,
+  "source": "both",
+  "question": "Who can be seen in photo?",
+  "human": "Nobody.",
+  "answer": "No people visible",
+  "right": 1
+ },
+ {
+  "photo": 2383794,
+  "source": "both",
+  "question": "How many boats are there?",
+  "human": "Two.",
+  "answer": "Three boats",
+  "right": 0
+ },
+ {
+  "photo": 2317875,
+  "source": "photo",
+  "question": "What color is the bird's plumage?",
+  "human": "Gray.",
+  "answer": "Gray and white",
+  "right": 0
+ },
+ {
+  "photo": 2317875,
+  "source": "photo",
+  "question": "What is on the other side of the creek?",
+  "human": "Rocks.",
+  "answer": "Rocks and greenery",
+  "right": 1
+ },
+ {
+  "photo": 2317875,
+  "source": "photo",
+  "question": "What kind of bird is this?",
+  "human": "Shoebill.",
+  "answer": "Shoebill stork",
+  "right": 1
+ },
+ {
+  "photo": 2317875,
+  "source": "graph",
+  "question": "What color is the bird's plumage?",
+  "human": "Gray.",
+  "answer": "Gray",
+  "right": 1
+ },
+ {
+  "photo": 2317875,
+  "source": "graph",
+  "question": "What is on the other side of the creek?",
+  "human": "Rocks.",
+  "answer": "Grass and rocks",
+  "right": 1
+ },
+ {
+  "photo": 2317875,
+  "source": "graph",
+  "question": "What kind of bird is this?",
+  "human": "Shoebill.",
+  "answer": "Heron",
+  "right": 0
+ },
+ {
+  "photo": 2317875,
+  "source": "both",
+  "question": "What color is the bird's plumage?",
+  "human": "Gray.",
+  "answer": "Gray (with some white and dark gray)",
+  "right": 1
+ },
+ {
+  "photo": 2317875,
+  "source": "both",
+  "question": "What is on the other side of the creek?",
+  "human": "Rocks.",
+  "answer": "Rocks and boulders",
+  "right": 1
+ },
+ {
+  "photo": 2317875,
+  "source": "both",
+  "question": "What kind of bird is this?",
+  "human": "Shoebill.",
+  "answer": "Shoebill (shoebill stork)",
+  "right": 1
+ },
+ {
+  "photo": 2348101,
+  "source": "photo",
+  "question": "What is in the picture?",
+  "human": "A surfboard.",
+  "answer": "A surfboard being waxed or repaired on a wooden stand, with two men and a seated person nearby",
+  "right": 1
+ },
+ {
+  "photo": 2348101,
+  "source": "photo",
+  "question": "What color are the men's shorts?",
+  "human": "Orange and white.",
+  "answer": "Orange and white (patterned)",
+  "right": 1
+ },
+ {
+  "photo": 2348101,
+  "source": "photo",
+  "question": "Where is this picture taken?",
+  "human": "The backyard.",
+  "answer": "A backyard or patio next to a brick house",
+  "right": 1
+ },
+ {
+  "photo": 2348101,
+  "source": "graph",
+  "question": "What is in the picture?",
+  "human": "A surfboard.",
+  "answer": "People with surfboards and flip flops on a patio",
+  "right": 0
+ },
+ {
+  "photo": 2348101,
+  "source": "graph",
+  "question": "What color are the men's shorts?",
+  "human": "Orange and white.",
+  "answer": "White",
+  "right": 0
+ },
+ {
+  "photo": 2348101,
+  "source": "graph",
+  "question": "Where is this picture taken?",
+  "human": "The backyard.",
+  "answer": "Outdoors, at a beach house patio",
+  "right": 0
+ },
+ {
+  "photo": 2348101,
+  "source": "both",
+  "question": "What is in the picture?",
+  "human": "A surfboard.",
+  "answer": "Men with a surfboard, sanding it outdoors",
+  "right": 1
+ },
+ {
+  "photo": 2348101,
+  "source": "both",
+  "question": "What color are the men's shorts?",
+  "human": "Orange and white.",
+  "answer": "White and orange (Hawaiian print)",
+  "right": 1
+ },
+ {
+  "photo": 2348101,
+  "source": "both",
+  "question": "Where is this picture taken?",
+  "human": "The backyard.",
+  "answer": "A backyard or patio near a brick wall",
+  "right": 1
+ },
+ {
+  "photo": 2324756,
+  "source": "photo",
+  "question": "What color are the trucks?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2324756,
+  "source": "photo",
+  "question": "What color is the largest domed roof?",
+  "human": "Gold.",
+  "answer": "Gold",
+  "right": 1
+ },
+ {
+  "photo": 2324756,
+  "source": "photo",
+  "question": "Where are the trucks?",
+  "human": "On the road.",
+  "answer": "On the street",
+  "right": 1
+ },
+ {
+  "photo": 2324756,
+  "source": "graph",
+  "question": "What color are the trucks?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2324756,
+  "source": "graph",
+  "question": "What color is the largest domed roof?",
+  "human": "Gold.",
+  "answer": "Gold",
+  "right": 1
+ },
+ {
+  "photo": 2324756,
+  "source": "graph",
+  "question": "Where are the trucks?",
+  "human": "On the road.",
+  "answer": "On paved ground",
+  "right": 0
+ },
+ {
+  "photo": 2324756,
+  "source": "both",
+  "question": "What color are the trucks?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2324756,
+  "source": "both",
+  "question": "What color is the largest domed roof?",
+  "human": "Gold.",
+  "answer": "Gold",
+  "right": 1
+ },
+ {
+  "photo": 2324756,
+  "source": "both",
+  "question": "Where are the trucks?",
+  "human": "On the road.",
+  "answer": "On the street",
+  "right": 1
+ },
+ {
+  "photo": 2404266,
+  "source": "photo",
+  "question": "Where are teddy bears poking out of at the top of the stairs?",
+  "human": "A wooden house.",
+  "answer": "A wooden house or cabinet",
+  "right": 1
+ },
+ {
+  "photo": 2404266,
+  "source": "photo",
+  "question": "What is in the windows of the house?",
+  "human": "Bears.",
+  "answer": "A small teddy bear",
+  "right": 1
+ },
+ {
+  "photo": 2404266,
+  "source": "photo",
+  "question": "Where is the tiny bear on first step sitting?",
+  "human": "Stroller.",
+  "answer": "On a tan cushion",
+  "right": 0
+ },
+ {
+  "photo": 2404266,
+  "source": "graph",
+  "question": "Where are teddy bears poking out of at the top of the stairs?",
+  "human": "A wooden house.",
+  "answer": "On the blue rail.",
+  "right": 0
+ },
+ {
+  "photo": 2404266,
+  "source": "graph",
+  "question": "What is in the windows of the house?",
+  "human": "Bears.",
+  "answer": "Teddy bears (in the barn).",
+  "right": 1
+ },
+ {
+  "photo": 2404266,
+  "source": "graph",
+  "question": "Where is the tiny bear on first step sitting?",
+  "human": "Stroller.",
+  "answer": "On the step.",
+  "right": 0
+ },
+ {
+  "photo": 2404266,
+  "source": "both",
+  "question": "Where are teddy bears poking out of at the top of the stairs?",
+  "human": "A wooden house.",
+  "answer": "Inside a small wooden barn.",
+  "right": 1
+ },
+ {
+  "photo": 2404266,
+  "source": "both",
+  "question": "What is in the windows of the house?",
+  "human": "Bears.",
+  "answer": "A teddy bear.",
+  "right": 1
+ },
+ {
+  "photo": 2404266,
+  "source": "both",
+  "question": "Where is the tiny bear on first step sitting?",
+  "human": "Stroller.",
+  "answer": "On a tan heart-shaped pillow.",
+  "right": 0
+ },
+ {
+  "photo": 2408966,
+  "source": "photo",
+  "question": "What is on the ground?",
+  "human": "Grass.",
+  "answer": "Grass and dirt",
+  "right": 1
+ },
+ {
+  "photo": 2408966,
+  "source": "photo",
+  "question": "What color is the bird?",
+  "human": "Brown.",
+  "answer": "Golden-brown (buff)",
+  "right": 1
+ },
+ {
+  "photo": 2408966,
+  "source": "photo",
+  "question": "What material is the corner of the cage?",
+  "human": "Wood.",
+  "answer": "Wood",
+  "right": 1
+ },
+ {
+  "photo": 2408966,
+  "source": "graph",
+  "question": "What is on the ground?",
+  "human": "Grass.",
+  "answer": "Grass",
+  "right": 1
+ },
+ {
+  "photo": 2408966,
+  "source": "graph",
+  "question": "What color is the bird?",
+  "human": "Brown.",
+  "answer": "Orange",
+  "right": 0
+ },
+ {
+  "photo": 2408966,
+  "source": "graph",
+  "question": "What material is the corner of the cage?",
+  "human": "Wood.",
+  "answer": "Wood",
+  "right": 1
+ },
+ {
+  "photo": 2408966,
+  "source": "both",
+  "question": "What is on the ground?",
+  "human": "Grass.",
+  "answer": "Grass",
+  "right": 1
+ },
+ {
+  "photo": 2408966,
+  "source": "both",
+  "question": "What color is the bird?",
+  "human": "Brown.",
+  "answer": "Orange",
+  "right": 0
+ },
+ {
+  "photo": 2408966,
+  "source": "both",
+  "question": "What material is the corner of the cage?",
+  "human": "Wood.",
+  "answer": "Wood",
+  "right": 1
+ },
+ {
+  "photo": 2403399,
+  "source": "photo",
+  "question": "What is the green item on the animal's back?",
+  "human": "Ribbon.",
+  "answer": "Green ribbon (show award tag)",
+  "right": 1
+ },
+ {
+  "photo": 2403399,
+  "source": "photo",
+  "question": "How does the crouching man see?",
+  "human": "Glasses.",
+  "answer": "Through eyeglasses",
+  "right": 1
+ },
+ {
+  "photo": 2403399,
+  "source": "photo",
+  "question": "What design is on the older man's shirt?",
+  "human": "Stripes.",
+  "answer": "Vertical pinstripes",
+  "right": 1
+ },
+ {
+  "photo": 2403399,
+  "source": "graph",
+  "question": "What is the green item on the animal's back?",
+  "human": "Ribbon.",
+  "answer": "Green ribbon.",
+  "right": 1
+ },
+ {
+  "photo": 2403399,
+  "source": "graph",
+  "question": "How does the crouching man see?",
+  "human": "Glasses.",
+  "answer": "Through glasses.",
+  "right": 1
+ },
+ {
+  "photo": 2403399,
+  "source": "graph",
+  "question": "What design is on the older man's shirt?",
+  "human": "Stripes.",
+  "answer": "Stripes.",
+  "right": 1
+ },
+ {
+  "photo": 2403399,
+  "source": "both",
+  "question": "What is the green item on the animal's back?",
+  "human": "Ribbon.",
+  "answer": "Green ribbon (a fair award tag)",
+  "right": 1
+ },
+ {
+  "photo": 2403399,
+  "source": "both",
+  "question": "How does the crouching man see?",
+  "human": "Glasses.",
+  "answer": "Through glasses",
+  "right": 1
+ },
+ {
+  "photo": 2403399,
+  "source": "both",
+  "question": "What design is on the older man's shirt?",
+  "human": "Stripes.",
+  "answer": "Vertical stripes",
+  "right": 1
+ },
+ {
+  "photo": 2369062,
+  "source": "photo",
+  "question": "What is the white plate made out of?",
+  "human": "Paper.",
+  "answer": "Paper (paper plate)",
+  "right": 1
+ },
+ {
+  "photo": 2369062,
+  "source": "photo",
+  "question": "What is the pizza sitting on?",
+  "human": "A white paper plate.",
+  "answer": "A wooden table (or wooden deck)",
+  "right": 0
+ },
+ {
+  "photo": 2369062,
+  "source": "photo",
+  "question": "What is the man eating?",
+  "human": "Pizza.",
+  "answer": "Pizza (a slice of pepperoni pizza)",
+  "right": 1
+ },
+ {
+  "photo": 2369062,
+  "source": "graph",
+  "question": "What is the white plate made out of?",
+  "human": "Paper.",
+  "answer": "Paper",
+  "right": 1
+ },
+ {
+  "photo": 2369062,
+  "source": "graph",
+  "question": "What is the pizza sitting on?",
+  "human": "A white paper plate.",
+  "answer": "Plate",
+  "right": 0
+ },
+ {
+  "photo": 2369062,
+  "source": "graph",
+  "question": "What is the man eating?",
+  "human": "Pizza.",
+  "answer": "Pizza",
+  "right": 1
+ },
+ {
+  "photo": 2369062,
+  "source": "both",
+  "question": "What is the white plate made out of?",
+  "human": "Paper.",
+  "answer": "Paper",
+  "right": 1
+ },
+ {
+  "photo": 2369062,
+  "source": "both",
+  "question": "What is the pizza sitting on?",
+  "human": "A white paper plate.",
+  "answer": "Paper plate",
+  "right": 1
+ },
+ {
+  "photo": 2369062,
+  "source": "both",
+  "question": "What is the man eating?",
+  "human": "Pizza.",
+  "answer": "Pizza",
+  "right": 1
+ },
+ {
+  "photo": 2408929,
+  "source": "photo",
+  "question": "What color is the mouse?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2408929,
+  "source": "photo",
+  "question": "What color is the wall?",
+  "human": "Off white.",
+  "answer": "Off-white (cream)",
+  "right": 1
+ },
+ {
+  "photo": 2408929,
+  "source": "photo",
+  "question": "What does the pattern in the monitor resemble?",
+  "human": "A barcode.",
+  "answer": "A barcode",
+  "right": 1
+ },
+ {
+  "photo": 2408929,
+  "source": "graph",
+  "question": "What color is the mouse?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2408929,
+  "source": "graph",
+  "question": "What color is the wall?",
+  "human": "Off white.",
+  "answer": "Cream",
+  "right": 1
+ },
+ {
+  "photo": 2408929,
+  "source": "graph",
+  "question": "What does the pattern in the monitor resemble?",
+  "human": "A barcode.",
+  "answer": "Lines (a blue, black, and white abstract pattern resembling lines or a stripe design)",
+  "right": 0
+ },
+ {
+  "photo": 2408929,
+  "source": "both",
+  "question": "What color is the mouse?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2408929,
+  "source": "both",
+  "question": "What color is the wall?",
+  "human": "Off white.",
+  "answer": "Cream",
+  "right": 1
+ },
+ {
+  "photo": 2408929,
+  "source": "both",
+  "question": "What does the pattern in the monitor resemble?",
+  "human": "A barcode.",
+  "answer": "Barcode",
+  "right": 1
+ },
+ {
+  "photo": 2359362,
+  "source": "photo",
+  "question": "What is the shape of the signs?",
+  "human": "Rectangle.",
+  "answer": "Rectangular",
+  "right": 1
+ },
+ {
+  "photo": 2359362,
+  "source": "photo",
+  "question": "What type is the blue sign?",
+  "human": "Long rectangle.",
+  "answer": "Traffic sign (Signal Sync)",
+  "right": 0
+ },
+ {
+  "photo": 2359362,
+  "source": "photo",
+  "question": "What number is shown?",
+  "human": "600.",
+  "answer": "600",
+  "right": 1
+ },
+ {
+  "photo": 2359362,
+  "source": "graph",
+  "question": "What is the shape of the signs?",
+  "human": "Rectangle.",
+  "answer": "Rectangular",
+  "right": 1
+ },
+ {
+  "photo": 2359362,
+  "source": "graph",
+  "question": "What type is the blue sign?",
+  "human": "Long rectangle.",
+  "answer": "Road sign (street sign)",
+  "right": 0
+ },
+ {
+  "photo": 2359362,
+  "source": "graph",
+  "question": "What number is shown?",
+  "human": "600.",
+  "answer": "5",
+  "right": 0
+ },
+ {
+  "photo": 2359362,
+  "source": "both",
+  "question": "What is the shape of the signs?",
+  "human": "Rectangle.",
+  "answer": "Rectangular",
+  "right": 1
+ },
+ {
+  "photo": 2359362,
+  "source": "both",
+  "question": "What type is the blue sign?",
+  "human": "Long rectangle.",
+  "answer": "Street sign (signal sync)",
+  "right": 0
+ },
+ {
+  "photo": 2359362,
+  "source": "both",
+  "question": "What number is shown?",
+  "human": "600.",
+  "answer": "600",
+  "right": 1
+ },
+ {
+  "photo": 2380762,
+  "source": "photo",
+  "question": "What is floating on the water?",
+  "human": "Boats.",
+  "answer": "Boats (a duck)",
+  "right": 0
+ },
+ {
+  "photo": 2380762,
+  "source": "photo",
+  "question": "What is on the ground?",
+  "human": "Snow.",
+  "answer": "Snow",
+  "right": 1
+ },
+ {
+  "photo": 2380762,
+  "source": "photo",
+  "question": "What color is the top of tables?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2380762,
+  "source": "graph",
+  "question": "What is floating on the water?",
+  "human": "Boats.",
+  "answer": "Boat(s) and ducks",
+  "right": 0
+ },
+ {
+  "photo": 2380762,
+  "source": "graph",
+  "question": "What is on the ground?",
+  "human": "Snow.",
+  "answer": "Snow",
+  "right": 1
+ },
+ {
+  "photo": 2380762,
+  "source": "graph",
+  "question": "What color is the top of tables?",
+  "human": "White.",
+  "answer": "Brown",
+  "right": 0
+ },
+ {
+  "photo": 2380762,
+  "source": "both",
+  "question": "What is floating on the water?",
+  "human": "Boats.",
+  "answer": "Ducks",
+  "right": 0
+ },
+ {
+  "photo": 2380762,
+  "source": "both",
+  "question": "What is on the ground?",
+  "human": "Snow.",
+  "answer": "Snow",
+  "right": 1
+ },
+ {
+  "photo": 2380762,
+  "source": "both",
+  "question": "What color is the top of tables?",
+  "human": "White.",
+  "answer": "Brown",
+  "right": 0
+ },
+ {
+  "photo": 2354500,
+  "source": "photo",
+  "question": "How many traffic lights are there?",
+  "human": "Three.",
+  "answer": "Two",
+  "right": 0
+ },
+ {
+  "photo": 2354500,
+  "source": "photo",
+  "question": "What color is the sky?",
+  "human": "Blue.",
+  "answer": "Blue",
+  "right": 1
+ },
+ {
+  "photo": 2354500,
+  "source": "photo",
+  "question": "What season is it?",
+  "human": "Summer.",
+  "answer": "Winter",
+  "right": 0
+ },
+ {
+  "photo": 2354500,
+  "source": "graph",
+  "question": "How many traffic lights are there?",
+  "human": "Three.",
+  "answer": "One",
+  "right": 0
+ },
+ {
+  "photo": 2354500,
+  "source": "graph",
+  "question": "What color is the sky?",
+  "human": "Blue.",
+  "answer": "Blue",
+  "right": 1
+ },
+ {
+  "photo": 2354500,
+  "source": "graph",
+  "question": "What season is it?",
+  "human": "Summer.",
+  "answer": "Summer",
+  "right": 1
+ },
+ {
+  "photo": 2354500,
+  "source": "both",
+  "question": "How many traffic lights are there?",
+  "human": "Three.",
+  "answer": "3",
+  "right": 1
+ },
+ {
+  "photo": 2354500,
+  "source": "both",
+  "question": "What color is the sky?",
+  "human": "Blue.",
+  "answer": "Blue",
+  "right": 1
+ },
+ {
+  "photo": 2354500,
+  "source": "both",
+  "question": "What season is it?",
+  "human": "Summer.",
+  "answer": "Summer",
+  "right": 1
+ },
+ {
+  "photo": 2343618,
+  "source": "photo",
+  "question": "How many people are in the picture?",
+  "human": "One.",
+  "answer": "One",
+  "right": 1
+ },
+ {
+  "photo": 2343618,
+  "source": "photo",
+  "question": "What color is the oven?",
+  "human": "Black.",
+  "answer": "Black",
+  "right": 1
+ },
+ {
+  "photo": 2343618,
+  "source": "photo",
+  "question": "Where is the woman?",
+  "human": "In the kitchen.",
+  "answer": "In the kitchen, in front of the oven",
+  "right": 1
+ },
+ {
+  "photo": 2343618,
+  "source": "graph",
+  "question": "How many people are in the picture?",
+  "human": "One.",
+  "answer": "Two people",
+  "right": 0
+ },
+ {
+  "photo": 2343618,
+  "source": "graph",
+  "question": "What color is the oven?",
+  "human": "Black.",
+  "answer": "Golden-knobbed, electric double oven: white (cabinets light-colored)",
+  "right": 0
+ },
+ {
+  "photo": 2343618,
+  "source": "graph",
+  "question": "Where is the woman?",
+  "human": "In the kitchen.",
+  "answer": "Standing in the kitchen, peering into the oven",
+  "right": 1
+ },
+ {
+  "photo": 2343618,
+  "source": "both",
+  "question": "How many people are in the picture?",
+  "human": "One.",
+  "answer": "One person",
+  "right": 1
+ },
+ {
+  "photo": 2343618,
+  "source": "both",
+  "question": "What color is the oven?",
+  "human": "Black.",
+  "answer": "Silver-gray",
+  "right": 0
+ },
+ {
+  "photo": 2343618,
+  "source": "both",
+  "question": "Where is the woman?",
+  "human": "In the kitchen.",
+  "answer": "Standing in front of the oven",
+  "right": 0
+ },
+ {
+  "photo": 2339852,
+  "source": "photo",
+  "question": "What is the food on top of?",
+  "human": "A plate.",
+  "answer": "Sandwich (on a plate, beside pickles and tomato)",
+  "right": 1
+ },
+ {
+  "photo": 2339852,
+  "source": "photo",
+  "question": "What is the red vegetable on the left?",
+  "human": "A tomato.",
+  "answer": "Tomato",
+  "right": 1
+ },
+ {
+  "photo": 2339852,
+  "source": "photo",
+  "question": "Where was this taken?",
+  "human": "In a restaurant.",
+  "answer": "Restaurant or caf\u00e9",
+  "right": 1
+ },
+ {
+  "photo": 2339852,
+  "source": "graph",
+  "question": "What is the food on top of?",
+  "human": "A plate.",
+  "answer": "Plate",
+  "right": 1
+ },
+ {
+  "photo": 2339852,
+  "source": "graph",
+  "question": "What is the red vegetable on the left?",
+  "human": "A tomato.",
+  "answer": "Tomato",
+  "right": 1
+ },
+ {
+  "photo": 2339852,
+  "source": "graph",
+  "question": "Where was this taken?",
+  "human": "In a restaurant.",
+  "answer": "Restaurant or deli",
+  "right": 1
+ },
+ {
+  "photo": 2339852,
+  "source": "both",
+  "question": "What is the food on top of?",
+  "human": "A plate.",
+  "answer": "The food is on top of a plate.",
+  "right": 1
+ },
+ {
+  "photo": 2339852,
+  "source": "both",
+  "question": "What is the red vegetable on the left?",
+  "human": "A tomato.",
+  "answer": "The red vegetable on the left is a tomato.",
+  "right": 1
+ },
+ {
+  "photo": 2339852,
+  "source": "both",
+  "question": "Where was this taken?",
+  "human": "In a restaurant.",
+  "answer": "This was taken at a restaurant or cafe, likely at a lunch table.",
+  "right": 1
+ },
+ {
+  "photo": 2366922,
+  "source": "photo",
+  "question": "Where is the sky?",
+  "human": "Above the bird.",
+  "answer": "Above the ground, filling the background.",
+  "right": 0
+ },
+ {
+  "photo": 2366922,
+  "source": "photo",
+  "question": "What is on the picture?",
+  "human": "A bird.",
+  "answer": "A white-tailed kite bird flying.",
+  "right": 1
+ },
+ {
+  "photo": 2366922,
+  "source": "photo",
+  "question": "How does the sky look?",
+  "human": "Blue and clear.",
+  "answer": "Clear, pale blue with a few wisps.",
+  "right": 1
+ },
+ {
+  "photo": 2366922,
+  "source": "graph",
+  "question": "Where is the sky?",
+  "human": "Above the bird.",
+  "answer": "Sky is above the birds.",
+  "right": 1
+ },
+ {
+  "photo": 2366922,
+  "source": "graph",
+  "question": "What is on the picture?",
+  "human": "A bird.",
+  "answer": "Birds, a hawk, and a palm tree.",
+  "right": 0
+ },
+ {
+  "photo": 2366922,
+  "source": "graph",
+  "question": "How does the sky look?",
+  "human": "Blue and clear.",
+  "answer": "Clear and blue.",
+  "right": 1
+ },
+ {
+  "photo": 2366922,
+  "source": "both",
+  "question": "Where is the sky?",
+  "human": "Above the bird.",
+  "answer": "Behind the bird, across the whole frame.",
+  "right": 0
+ },
+ {
+  "photo": 2366922,
+  "source": "both",
+  "question": "What is on the picture?",
+  "human": "A bird.",
+  "answer": "A white-tailed kite bird flying.",
+  "right": 1
+ },
+ {
+  "photo": 2366922,
+  "source": "both",
+  "question": "How does the sky look?",
+  "human": "Blue and clear.",
+  "answer": "Clear, pale blue, with a few faint clouds.",
+  "right": 1
+ },
+ {
+  "photo": 2363162,
+  "source": "photo",
+  "question": "What is on design?",
+  "human": "A towel.",
+  "answer": "Sun face and zodiac-style circular medallions",
+  "right": 0
+ },
+ {
+  "photo": 2363162,
+  "source": "photo",
+  "question": "How is the animal part of clock base?",
+  "human": "Green and gold bronze.",
+  "answer": "Carved crocodile/dragon heads holding up the base",
+  "right": 0
+ },
+ {
+  "photo": 2363162,
+  "source": "photo",
+  "question": "What is gold here?",
+  "human": "The statue.",
+  "answer": "Sun rays and decorative trim",
+  "right": 0
+ },
+ {
+  "photo": 2363162,
+  "source": "graph",
+  "question": "What is on design?",
+  "human": "A towel.",
+  "answer": "A square",
+  "right": 0
+ },
+ {
+  "photo": 2363162,
+  "source": "graph",
+  "question": "How is the animal part of clock base?",
+  "human": "Green and gold bronze.",
+  "answer": "Lizard sits on statue",
+  "right": 0
+ },
+ {
+  "photo": 2363162,
+  "source": "graph",
+  "question": "What is gold here?",
+  "human": "The statue.",
+  "answer": "Scrollwork on clock",
+  "right": 0
+ },
+ {
+  "photo": 2363162,
+  "source": "both",
+  "question": "What is on design?",
+  "human": "A towel.",
+  "answer": "Rug, which is gold, blue, and ornate",
+  "right": 0
+ },
+ {
+  "photo": 2363162,
+  "source": "both",
+  "question": "How is the animal part of clock base?",
+  "human": "Green and gold bronze.",
+  "answer": "Lizard sits on the statue, forming the base",
+  "right": 0
+ },
+ {
+  "photo": 2363162,
+  "source": "both",
+  "question": "What is gold here?",
+  "human": "The statue.",
+  "answer": "Sun, knobs, and scrollwork",
+  "right": 0
+ },
+ {
+  "photo": 2361413,
+  "source": "photo",
+  "question": "Where is the boy?",
+  "human": "Next to the basket.",
+  "answer": "The boy is outdoors, standing on a dirt path near trees, throwing a disc at a disc golf basket.",
+  "right": 1
+ },
+ {
+  "photo": 2361413,
+  "source": "photo",
+  "question": "What is the young man wearing?",
+  "human": "Sunglasses.",
+  "answer": "The young man is wearing a white t-shirt, tan cargo shorts, and sunglasses.",
+  "right": 1
+ },
+ {
+  "photo": 2361413,
+  "source": "photo",
+  "question": "What is the man wearing?",
+  "human": "A white shirt.",
+  "answer": "The man is wearing a white t-shirt and light-colored pants.",
+  "right": 1
+ },
+ {
+  "photo": 2361413,
+  "source": "graph",
+  "question": "Where is the boy?",
+  "human": "Next to the basket.",
+  "answer": "Park, on the asphalt terrain (no boy in the scene graph)",
+  "right": 0
+ },
+ {
+  "photo": 2361413,
+  "source": "graph",
+  "question": "What is the young man wearing?",
+  "human": "Sunglasses.",
+  "answer": "Blue shirt",
+  "right": 0
+ },
+ {
+  "photo": 2361413,
+  "source": "graph",
+  "question": "What is the man wearing?",
+  "human": "A white shirt.",
+  "answer": "Blue shirt",
+  "right": 0
+ },
+ {
+  "photo": 2361413,
+  "source": "both",
+  "question": "Where is the boy?",
+  "human": "Next to the basket.",
+  "answer": "The boy is on a disc golf course, standing by the metal basket.",
+  "right": 1
+ },
+ {
+  "photo": 2361413,
+  "source": "both",
+  "question": "What is the young man wearing?",
+  "human": "Sunglasses.",
+  "answer": "The young man is wearing a white tee shirt with a blue design, khaki shorts, and black sunglasses.",
+  "right": 1
+ },
+ {
+  "photo": 2361413,
+  "source": "both",
+  "question": "What is the man wearing?",
+  "human": "A white shirt.",
+  "answer": "The man is wearing a white shirt with blue stripes.",
+  "right": 1
+ },
+ {
+  "photo": 2324272,
+  "source": "photo",
+  "question": "Who is standing over the toilet?",
+  "human": "The man.",
+  "answer": "A man in a blue shirt",
+  "right": 1
+ },
+ {
+  "photo": 2324272,
+  "source": "photo",
+  "question": "What is the man touching?",
+  "human": "Toilet tank.",
+  "answer": "The toilet tank lid",
+  "right": 1
+ },
+ {
+  "photo": 2324272,
+  "source": "photo",
+  "question": "How many men are there?",
+  "human": "One.",
+  "answer": "One man",
+  "right": 1
+ },
+ {
+  "photo": 2324272,
+  "source": "graph",
+  "question": "Who is standing over the toilet?",
+  "human": "The man.",
+  "answer": "The man (man#5)",
+  "right": 1
+ },
+ {
+  "photo": 2324272,
+  "source": "graph",
+  "question": "What is the man touching?",
+  "human": "Toilet tank.",
+  "answer": "A plunger (its handle)",
+  "right": 0
+ },
+ {
+  "photo": 2324272,
+  "source": "graph",
+  "question": "How many men are there?",
+  "human": "One.",
+  "answer": "One",
+  "right": 1
+ },
+ {
+  "photo": 2324272,
+  "source": "both",
+  "question": "Who is standing over the toilet?",
+  "human": "The man.",
+  "answer": "The man in the blue shirt is standing over the toilet.",
+  "right": 1
+ },
+ {
+  "photo": 2324272,
+  "source": "both",
+  "question": "What is the man touching?",
+  "human": "Toilet tank.",
+  "answer": "The man is touching the toilet tank lid.",
+  "right": 1
+ },
+ {
+  "photo": 2324272,
+  "source": "both",
+  "question": "How many men are there?",
+  "human": "One.",
+  "answer": "There is one man.",
+  "right": 1
+ },
+ {
+  "photo": 2393870,
+  "source": "photo",
+  "question": "What is surrounding the horse?",
+  "human": "Fence.",
+  "answer": "A fence and trees/grass (a pasture with a wooden fence and trees)",
+  "right": 1
+ },
+ {
+  "photo": 2393870,
+  "source": "photo",
+  "question": "Where is the horse?",
+  "human": "Corral.",
+  "answer": "In a grassy pasture, in front of a tree line",
+  "right": 0
+ },
+ {
+  "photo": 2393870,
+  "source": "photo",
+  "question": "Where is the horses head?",
+  "human": "Down towards grass.",
+  "answer": "Down near the grass, grazing on the ground",
+  "right": 1
+ },
+ {
+  "photo": 2393870,
+  "source": "graph",
+  "question": "What is surrounding the horse?",
+  "human": "Fence.",
+  "answer": "A fence and grassy field",
+  "right": 1
+ },
+ {
+  "photo": 2393870,
+  "source": "graph",
+  "question": "Where is the horse?",
+  "human": "Corral.",
+  "answer": "In a grassy field",
+  "right": 0
+ },
+ {
+  "photo": 2393870,
+  "source": "graph",
+  "question": "Where is the horses head?",
+  "human": "Down towards grass.",
+  "answer": "Down, near the grass",
+  "right": 1
+ },
+ {
+  "photo": 2393870,
+  "source": "both",
+  "question": "What is surrounding the horse?",
+  "human": "Fence.",
+  "answer": "Surrounded by a wooden fence and grass",
+  "right": 1
+ },
+ {
+  "photo": 2393870,
+  "source": "both",
+  "question": "Where is the horse?",
+  "human": "Corral.",
+  "answer": "In a grassy field, pasture",
+  "right": 0
+ },
+ {
+  "photo": 2393870,
+  "source": "both",
+  "question": "Where is the horses head?",
+  "human": "Down towards grass.",
+  "answer": "Down, grazing near the grass",
+  "right": 1
+ },
+ {
+  "photo": 2375320,
+  "source": "photo",
+  "question": "Where are green leaves?",
+  "human": "On trees.",
+  "answer": "Trees in background (top of image)",
+  "right": 1
+ },
+ {
+  "photo": 2375320,
+  "source": "photo",
+  "question": "How many road signs are displayed?",
+  "human": "3.",
+  "answer": "None",
+  "right": 0
+ },
+ {
+  "photo": 2375320,
+  "source": "photo",
+  "question": "What activity is shown here?",
+  "human": "Wakeboarding.",
+  "answer": "Water skiing",
+  "right": 0
+ },
+ {
+  "photo": 2375320,
+  "source": "graph",
+  "question": "Where are green leaves?",
+  "human": "On trees.",
+  "answer": "Trees and bushes near the water.",
+  "right": 0
+ },
+ {
+  "photo": 2375320,
+  "source": "graph",
+  "question": "How many road signs are displayed?",
+  "human": "3.",
+  "answer": "Zero road signs are shown.",
+  "right": 0
+ },
+ {
+  "photo": 2375320,
+  "source": "graph",
+  "question": "What activity is shown here?",
+  "human": "Wakeboarding.",
+  "answer": "Man waterboarding while person walks.",
+  "right": 0
+ },
+ {
+  "photo": 2375320,
+  "source": "both",
+  "question": "Where are green leaves?",
+  "human": "On trees.",
+  "answer": "Trees in background, near the shore",
+  "right": 1
+ },
+ {
+  "photo": 2375320,
+  "source": "both",
+  "question": "How many road signs are displayed?",
+  "human": "3.",
+  "answer": "Zero road signs visible",
+  "right": 0
+ },
+ {
+  "photo": 2375320,
+  "source": "both",
+  "question": "What activity is shown here?",
+  "human": "Wakeboarding.",
+  "answer": "Water jetpack/hydroboarding (man on water toy)",
+  "right": 0
+ },
+ {
+  "photo": 2344554,
+  "source": "photo",
+  "question": "What are the words on the bottom of the photo?",
+  "human": "Mark winterbourne Photography.",
+  "answer": "mark winterbourne | PHOTOGRAPHY",
+  "right": 1
+ },
+ {
+  "photo": 2344554,
+  "source": "photo",
+  "question": "How many wings does the plane have?",
+  "human": "Two.",
+  "answer": "Two",
+  "right": 1
+ },
+ {
+  "photo": 2344554,
+  "source": "photo",
+  "question": "Where is this taking place?",
+  "human": "In the sky.",
+  "answer": "In the sky, during approach",
+  "right": 1
+ },
+ {
+  "photo": 2344554,
+  "source": "graph",
+  "question": "What are the words on the bottom of the photo?",
+  "human": "Mark winterbourne Photography.",
+  "answer": "copymark#15 (no visible text; likely \"British Airways\" branding)",
+  "right": 0
+ },
+ {
+  "photo": 2344554,
+  "source": "graph",
+  "question": "How many wings does the plane have?",
+  "human": "Two.",
+  "answer": "2 wings",
+  "right": 1
+ },
+ {
+  "photo": 2344554,
+  "source": "graph",
+  "question": "Where is this taking place?",
+  "human": "In the sky.",
+  "answer": "Airport runway",
+  "right": 0
+ },
+ {
+  "photo": 2344554,
+  "source": "both",
+  "question": "What are the words on the bottom of the photo?",
+  "human": "Mark winterbourne Photography.",
+  "answer": "mark winterbourne | PHOTOGRAPHY",
+  "right": 1
+ },
+ {
+  "photo": 2344554,
+  "source": "both",
+  "question": "How many wings does the plane have?",
+  "human": "Two.",
+  "answer": "Two",
+  "right": 1
+ },
+ {
+  "photo": 2344554,
+  "source": "both",
+  "question": "Where is this taking place?",
+  "human": "In the sky.",
+  "answer": "In the sky, during approach/landing",
+  "right": 1
+ },
+ {
+  "photo": 2325703,
+  "source": "photo",
+  "question": "What time of day is it?",
+  "human": "Daytime.",
+  "answer": "Daytime (afternoon)",
+  "right": 1
+ },
+ {
+  "photo": 2325703,
+  "source": "photo",
+  "question": "What color is her shirt?",
+  "human": "Brown.",
+  "answer": "Brown",
+  "right": 1
+ },
+ {
+  "photo": 2325703,
+  "source": "photo",
+  "question": "What is on her head?",
+  "human": "Sunglasses.",
+  "answer": "Sunglasses",
+  "right": 1
+ },
+ {
+  "photo": 2325703,
+  "source": "graph",
+  "question": "What time of day is it?",
+  "human": "Daytime.",
+  "answer": "Daytime, likely afternoon",
+  "right": 1
+ },
+ {
+  "photo": 2325703,
+  "source": "graph",
+  "question": "What color is her shirt?",
+  "human": "Brown.",
+  "answer": "Brown",
+  "right": 1
+ },
+ {
+  "photo": 2325703,
+  "source": "graph",
+  "question": "What is on her head?",
+  "human": "Sunglasses.",
+  "answer": "Glasses",
+  "right": 0
+ },
+ {
+  "photo": 2325703,
+  "source": "both",
+  "question": "What time of day is it?",
+  "human": "Daytime.",
+  "answer": "Daytime, likely afternoon",
+  "right": 1
+ },
+ {
+  "photo": 2325703,
+  "source": "both",
+  "question": "What color is her shirt?",
+  "human": "Brown.",
+  "answer": "Brown",
+  "right": 1
+ },
+ {
+  "photo": 2325703,
+  "source": "both",
+  "question": "What is on her head?",
+  "human": "Sunglasses.",
+  "answer": "Sunglasses",
+  "right": 1
+ },
+ {
+  "photo": 2410873,
+  "source": "photo",
+  "question": "What can the conductor of the train see out of?",
+  "human": "Windshield.",
+  "answer": "The conductor can see out of the front window.",
+  "right": 1
+ },
+ {
+  "photo": 2410873,
+  "source": "photo",
+  "question": "How are the skies in the photo?",
+  "human": "Overcast.",
+  "answer": "The skies are hazy and overcast.",
+  "right": 1
+ },
+ {
+  "photo": 2410873,
+  "source": "photo",
+  "question": "What is side by side?",
+  "human": "Many tracks.",
+  "answer": "The train tracks are side by side.",
+  "right": 1
+ },
+ {
+  "photo": 2410873,
+  "source": "graph",
+  "question": "What can the conductor of the train see out of?",
+  "human": "Windshield.",
+  "answer": "Out of the windows.",
+  "right": 0
+ },
+ {
+  "photo": 2410873,
+  "source": "graph",
+  "question": "How are the skies in the photo?",
+  "human": "Overcast.",
+  "answer": "White.",
+  "right": 0
+ },
+ {
+  "photo": 2410873,
+  "source": "graph",
+  "question": "What is side by side?",
+  "human": "Many tracks.",
+  "answer": "Tracks and buildings are side by side... (fence and pile, or poles and telephone, are also side by side)",
+  "right": 0
+ },
+ {
+  "photo": 2410873,
+  "source": "both",
+  "question": "What can the conductor of the train see out of?",
+  "human": "Windshield.",
+  "answer": "Windows (front windshield)",
+  "right": 1
+ },
+ {
+  "photo": 2410873,
+  "source": "both",
+  "question": "How are the skies in the photo?",
+  "human": "Overcast.",
+  "answer": "Clear and white",
+  "right": 0
+ },
+ {
+  "photo": 2410873,
+  "source": "both",
+  "question": "What is side by side?",
+  "human": "Many tracks.",
+  "answer": "Train tracks",
+  "right": 1
+ },
+ {
+  "photo": 2338016,
+  "source": "photo",
+  "question": "What is hanging from the tree?",
+  "human": "A swing.",
+  "answer": "A blue cross-country ski (wooden bench seat, chains)",
+  "right": 0
+ },
+ {
+  "photo": 2338016,
+  "source": "photo",
+  "question": "Where was this picture taken?",
+  "human": "In the forest.",
+  "answer": "A snowy forest by a river",
+  "right": 1
+ },
+ {
+  "photo": 2338016,
+  "source": "photo",
+  "question": "What color is the snow?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2338016,
+  "source": "graph",
+  "question": "What is hanging from the tree?",
+  "human": "A swing.",
+  "answer": "Swing on chains",
+  "right": 1
+ },
+ {
+  "photo": 2338016,
+  "source": "graph",
+  "question": "Where was this picture taken?",
+  "human": "In the forest.",
+  "answer": "A snowy playground in a forest",
+  "right": 1
+ },
+ {
+  "photo": 2338016,
+  "source": "graph",
+  "question": "What color is the snow?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2338016,
+  "source": "both",
+  "question": "What is hanging from the tree?",
+  "human": "A swing.",
+  "answer": "A chain hanging from the tree (swing)",
+  "right": 1
+ },
+ {
+  "photo": 2338016,
+  "source": "both",
+  "question": "Where was this picture taken?",
+  "human": "In the forest.",
+  "answer": "A snowy forest near a stream",
+  "right": 1
+ },
+ {
+  "photo": 2338016,
+  "source": "both",
+  "question": "What color is the snow?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2355599,
+  "source": "photo",
+  "question": "What color is the plate?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2355599,
+  "source": "photo",
+  "question": "What color is the table?",
+  "human": "Brown.",
+  "answer": "Brown",
+  "right": 1
+ },
+ {
+  "photo": 2355599,
+  "source": "photo",
+  "question": "What is the food on?",
+  "human": "Plate.",
+  "answer": "Meat and vegetables (beef stew with carrots and potatoes)",
+  "right": 0
+ },
+ {
+  "photo": 2355599,
+  "source": "graph",
+  "question": "What color is the plate?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2355599,
+  "source": "graph",
+  "question": "What color is the table?",
+  "human": "Brown.",
+  "answer": "Not in the scene graph",
+  "right": 0
+ },
+ {
+  "photo": 2355599,
+  "source": "graph",
+  "question": "What is the food on?",
+  "human": "Plate.",
+  "answer": "Plate",
+  "right": 1
+ },
+ {
+  "photo": 2355599,
+  "source": "both",
+  "question": "What color is the plate?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2355599,
+  "source": "both",
+  "question": "What color is the table?",
+  "human": "Brown.",
+  "answer": "Brown",
+  "right": 1
+ },
+ {
+  "photo": 2355599,
+  "source": "both",
+  "question": "What is the food on?",
+  "human": "Plate.",
+  "answer": "Plate",
+  "right": 1
+ },
+ {
+  "photo": 2404277,
+  "source": "photo",
+  "question": "Where is a carpet?",
+  "human": "On the floor.",
+  "answer": "At the bottom of the image, on the floor beneath the table.",
+  "right": 1
+ },
+ {
+  "photo": 2404277,
+  "source": "photo",
+  "question": "What is the vase casting?",
+  "human": "Shadow.",
+  "answer": "A shadow on the table.",
+  "right": 1
+ },
+ {
+  "photo": 2404277,
+  "source": "photo",
+  "question": "What is the table on?",
+  "human": "Rug.",
+  "answer": "A round, dark wood base with a marble-like top.",
+  "right": 0
+ },
+ {
+  "photo": 2404277,
+  "source": "graph",
+  "question": "Where is a carpet?",
+  "human": "On the floor.",
+  "answer": "Rug#8",
+  "right": 0
+ },
+ {
+  "photo": 2404277,
+  "source": "graph",
+  "question": "What is the vase casting?",
+  "human": "Shadow.",
+  "answer": "A shadow (no vase listed; likely the pot)",
+  "right": 1
+ },
+ {
+  "photo": 2404277,
+  "source": "graph",
+  "question": "What is the table on?",
+  "human": "Rug.",
+  "answer": "A rug",
+  "right": 1
+ },
+ {
+  "photo": 2404277,
+  "source": "both",
+  "question": "Where is a carpet?",
+  "human": "On the floor.",
+  "answer": "Rug under the table",
+  "right": 1
+ },
+ {
+  "photo": 2404277,
+  "source": "both",
+  "question": "What is the vase casting?",
+  "human": "Shadow.",
+  "answer": "A shadow",
+  "right": 1
+ },
+ {
+  "photo": 2404277,
+  "source": "both",
+  "question": "What is the table on?",
+  "human": "Rug.",
+  "answer": "A rug",
+  "right": 1
+ },
+ {
+  "photo": 2354021,
+  "source": "photo",
+  "question": "What color is the refrigerator?",
+  "human": "Silver.",
+  "answer": "Stainless steel",
+  "right": 1
+ },
+ {
+  "photo": 2354021,
+  "source": "photo",
+  "question": "How is the refrigerator door positioned?",
+  "human": "Closed.",
+  "answer": "Closed",
+  "right": 1
+ },
+ {
+  "photo": 2354021,
+  "source": "photo",
+  "question": "Where is the telephone?",
+  "human": "On the counter.",
+  "answer": "Not visible (no telephone in photo)",
+  "right": 0
+ },
+ {
+  "photo": 2354021,
+  "source": "graph",
+  "question": "What color is the refrigerator?",
+  "human": "Silver.",
+  "answer": "Steel (brushed)",
+  "right": 1
+ },
+ {
+  "photo": 2354021,
+  "source": "graph",
+  "question": "How is the refrigerator door positioned?",
+  "human": "Closed.",
+  "answer": "Closed",
+  "right": 1
+ },
+ {
+  "photo": 2354021,
+  "source": "graph",
+  "question": "Where is the telephone?",
+  "human": "On the counter.",
+  "answer": "On the countertop",
+  "right": 1
+ },
+ {
+  "photo": 2354021,
+  "source": "both",
+  "question": "What color is the refrigerator?",
+  "human": "Silver.",
+  "answer": "Steel (brushed stainless)",
+  "right": 1
+ },
+ {
+  "photo": 2354021,
+  "source": "both",
+  "question": "How is the refrigerator door positioned?",
+  "human": "Closed.",
+  "answer": "Closed, double doors",
+  "right": 1
+ },
+ {
+  "photo": 2354021,
+  "source": "both",
+  "question": "Where is the telephone?",
+  "human": "On the counter.",
+  "answer": "On the countertop",
+  "right": 1
+ },
+ {
+  "photo": 2410831,
+  "source": "photo",
+  "question": "What is on the table under the plate?",
+  "human": "Crumbs.",
+  "answer": "Checkered red and white tablecloth",
+  "right": 0
+ },
+ {
+  "photo": 2410831,
+  "source": "photo",
+  "question": "What food is there?",
+  "human": "Pizza.",
+  "answer": "Pizza slices (mushroom and pepperoni)",
+  "right": 1
+ },
+ {
+  "photo": 2410831,
+  "source": "photo",
+  "question": "What color is the plate?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2410831,
+  "source": "graph",
+  "question": "What is on the table under the plate?",
+  "human": "Crumbs.",
+  "answer": "Red-and-white checkered tablecloth",
+  "right": 0
+ },
+ {
+  "photo": 2410831,
+  "source": "graph",
+  "question": "What food is there?",
+  "human": "Pizza.",
+  "answer": "Pizza",
+  "right": 1
+ },
+ {
+  "photo": 2410831,
+  "source": "graph",
+  "question": "What color is the plate?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2410831,
+  "source": "both",
+  "question": "What is on the table under the plate?",
+  "human": "Crumbs.",
+  "answer": "Checkered red and white tablecloth",
+  "right": 0
+ },
+ {
+  "photo": 2410831,
+  "source": "both",
+  "question": "What food is there?",
+  "human": "Pizza.",
+  "answer": "Pizza",
+  "right": 1
+ },
+ {
+  "photo": 2410831,
+  "source": "both",
+  "question": "What color is the plate?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2359172,
+  "source": "photo",
+  "question": "What is hanging out of the dog's mouth?",
+  "human": "Tongue.",
+  "answer": "Tongue",
+  "right": 1
+ },
+ {
+  "photo": 2359172,
+  "source": "photo",
+  "question": "What does the ground look like?",
+  "human": "Muddy.",
+  "answer": "Dry grass",
+  "right": 0
+ },
+ {
+  "photo": 2359172,
+  "source": "photo",
+  "question": "What is the brown stuff on the frisbee?",
+  "human": "Mud.",
+  "answer": "Dirt",
+  "right": 1
+ },
+ {
+  "photo": 2359172,
+  "source": "graph",
+  "question": "What is hanging out of the dog's mouth?",
+  "human": "Tongue.",
+  "answer": "Tongue (pink)",
+  "right": 1
+ },
+ {
+  "photo": 2359172,
+  "source": "graph",
+  "question": "What does the ground look like?",
+  "human": "Muddy.",
+  "answer": "Red and dirty",
+  "right": 0
+ },
+ {
+  "photo": 2359172,
+  "source": "graph",
+  "question": "What is the brown stuff on the frisbee?",
+  "human": "Mud.",
+  "answer": "Brown mud",
+  "right": 1
+ },
+ {
+  "photo": 2359172,
+  "source": "both",
+  "question": "What is hanging out of the dog's mouth?",
+  "human": "Tongue.",
+  "answer": "Tongue (pink tongue hanging out)",
+  "right": 1
+ },
+ {
+  "photo": 2359172,
+  "source": "both",
+  "question": "What does the ground look like?",
+  "human": "Muddy.",
+  "answer": "Muddy, grassy, and reddish-brown",
+  "right": 1
+ },
+ {
+  "photo": 2359172,
+  "source": "both",
+  "question": "What is the brown stuff on the frisbee?",
+  "human": "Mud.",
+  "answer": "Mud",
+  "right": 1
+ },
+ {
+  "photo": 2370511,
+  "source": "photo",
+  "question": "Where is the man standing?",
+  "human": "In the doorway.",
+  "answer": "He is standing in a doorway of a train car.",
+  "right": 1
+ },
+ {
+  "photo": 2370511,
+  "source": "photo",
+  "question": "What is on the man's face?",
+  "human": "Glasses.",
+  "answer": "Sunglasses.",
+  "right": 0
+ },
+ {
+  "photo": 2370511,
+  "source": "photo",
+  "question": "What is on the wall?",
+  "human": "Cabinets on one side of the wall.",
+  "answer": "A red sign reading \"CANADIAN NATIONAL\" with a \"6060\" number.",
+  "right": 0
+ },
+ {
+  "photo": 2370511,
+  "source": "graph",
+  "question": "Where is the man standing?",
+  "human": "In the doorway.",
+  "answer": "Standing in a doorway.",
+  "right": 1
+ },
+ {
+  "photo": 2370511,
+  "source": "graph",
+  "question": "What is on the man's face?",
+  "human": "Glasses.",
+  "answer": "Glasses and facial hair (beard).",
+  "right": 1
+ },
+ {
+  "photo": 2370511,
+  "source": "graph",
+  "question": "What is on the wall?",
+  "human": "Cabinets on one side of the wall.",
+  "answer": "Cabinet, shelves, and a sign with letters.",
+  "right": 1
+ },
+ {
+  "photo": 2370511,
+  "source": "both",
+  "question": "Where is the man standing?",
+  "human": "In the doorway.",
+  "answer": "He is standing in a doorway.",
+  "right": 1
+ },
+ {
+  "photo": 2370511,
+  "source": "both",
+  "question": "What is on the man's face?",
+  "human": "Glasses.",
+  "answer": "He has glasses and facial hair (a beard).",
+  "right": 1
+ },
+ {
+  "photo": 2370511,
+  "source": "both",
+  "question": "What is on the wall?",
+  "human": "Cabinets on one side of the wall.",
+  "answer": "A red sign with white letters, a cabinet, and a red wheel are on the wall.",
+  "right": 0
+ },
+ {
+  "photo": 2382217,
+  "source": "photo",
+  "question": "What color is the sky?",
+  "human": "Grey.",
+  "answer": "Gray",
+  "right": 1
+ },
+ {
+  "photo": 2382217,
+  "source": "photo",
+  "question": "How many people are there?",
+  "human": "Two.",
+  "answer": "3",
+  "right": 0
+ },
+ {
+  "photo": 2382217,
+  "source": "photo",
+  "question": "What does the train say?",
+  "human": "SO.",
+  "answer": "SOB",
+  "right": 0
+ },
+ {
+  "photo": 2382217,
+  "source": "graph",
+  "question": "What color is the sky?",
+  "human": "Grey.",
+  "answer": "Grey",
+  "right": 1
+ },
+ {
+  "photo": 2382217,
+  "source": "graph",
+  "question": "How many people are there?",
+  "human": "Two.",
+  "answer": "Two",
+  "right": 1
+ },
+ {
+  "photo": 2382217,
+  "source": "graph",
+  "question": "What does the train say?",
+  "human": "SO.",
+  "answer": "Letters (unreadable)",
+  "right": 0
+ },
+ {
+  "photo": 2382217,
+  "source": "both",
+  "question": "What color is the sky?",
+  "human": "Grey.",
+  "answer": "Grey",
+  "right": 1
+ },
+ {
+  "photo": 2382217,
+  "source": "both",
+  "question": "How many people are there?",
+  "human": "Two.",
+  "answer": "Three",
+  "right": 0
+ },
+ {
+  "photo": 2382217,
+  "source": "both",
+  "question": "What does the train say?",
+  "human": "SO.",
+  "answer": "SOB",
+  "right": 0
+ },
+ {
+  "photo": 2406877,
+  "source": "photo",
+  "question": "What color is the wall?",
+  "human": "Grey.",
+  "answer": "Gray",
+  "right": 1
+ },
+ {
+  "photo": 2406877,
+  "source": "photo",
+  "question": "How many giraffes are shown?",
+  "human": "3.",
+  "answer": "Three",
+  "right": 1
+ },
+ {
+  "photo": 2406877,
+  "source": "photo",
+  "question": "How many rocks are shown?",
+  "human": "8.",
+  "answer": "Seven",
+  "right": 0
+ },
+ {
+  "photo": 2406877,
+  "source": "graph",
+  "question": "What color is the wall?",
+  "human": "Grey.",
+  "answer": "Gray",
+  "right": 1
+ },
+ {
+  "photo": 2406877,
+  "source": "graph",
+  "question": "How many giraffes are shown?",
+  "human": "3.",
+  "answer": "3",
+  "right": 1
+ },
+ {
+  "photo": 2406877,
+  "source": "graph",
+  "question": "How many rocks are shown?",
+  "human": "8.",
+  "answer": "1",
+  "right": 0
+ },
+ {
+  "photo": 2406877,
+  "source": "both",
+  "question": "What color is the wall?",
+  "human": "Grey.",
+  "answer": "Gray",
+  "right": 1
+ },
+ {
+  "photo": 2406877,
+  "source": "both",
+  "question": "How many giraffes are shown?",
+  "human": "3.",
+  "answer": "Three giraffes",
+  "right": 1
+ },
+ {
+  "photo": 2406877,
+  "source": "both",
+  "question": "How many rocks are shown?",
+  "human": "8.",
+  "answer": "Seven rocks",
+  "right": 0
+ },
+ {
+  "photo": 2401706,
+  "source": "photo",
+  "question": "Where is the zebra standing?",
+  "human": "IN the pasture.",
+  "answer": "Standing on grass in a field",
+  "right": 1
+ },
+ {
+  "photo": 2401706,
+  "source": "photo",
+  "question": "How is the ground covered?",
+  "human": "With grass.",
+  "answer": "Covered with green grass",
+  "right": 1
+ },
+ {
+  "photo": 2401706,
+  "source": "photo",
+  "question": "What is the animal in the back doing?",
+  "human": "Lying down.",
+  "answer": "Lying down resting",
+  "right": 1
+ },
+ {
+  "photo": 2401706,
+  "source": "graph",
+  "question": "Where is the zebra standing?",
+  "human": "IN the pasture.",
+  "answer": "Standing in the field, grazing on grass.",
+  "right": 1
+ },
+ {
+  "photo": 2401706,
+  "source": "graph",
+  "question": "How is the ground covered?",
+  "human": "With grass.",
+  "answer": "Covered with rich green grass.",
+  "right": 1
+ },
+ {
+  "photo": 2401706,
+  "source": "graph",
+  "question": "What is the animal in the back doing?",
+  "human": "Lying down.",
+  "answer": "Laying down on the grass.",
+  "right": 1
+ },
+ {
+  "photo": 2401706,
+  "source": "both",
+  "question": "Where is the zebra standing?",
+  "human": "IN the pasture.",
+  "answer": "On grass, in a field.",
+  "right": 1
+ },
+ {
+  "photo": 2401706,
+  "source": "both",
+  "question": "How is the ground covered?",
+  "human": "With grass.",
+  "answer": "Covered with rich green grass.",
+  "right": 1
+ },
+ {
+  "photo": 2401706,
+  "source": "both",
+  "question": "What is the animal in the back doing?",
+  "human": "Lying down.",
+  "answer": "Laying down, resting.",
+  "right": 1
+ },
+ {
+  "photo": 2414492,
+  "source": "photo",
+  "question": "What color is the water?",
+  "human": "The water is blue.",
+  "answer": "Blue (turquoise)",
+  "right": 1
+ },
+ {
+  "photo": 2414492,
+  "source": "photo",
+  "question": "What color is the water?",
+  "human": "Green.",
+  "answer": "Turquoise (blue-green)",
+  "right": 0
+ },
+ {
+  "photo": 2414492,
+  "source": "photo",
+  "question": "Where are the boats parked?",
+  "human": "In the water near the bank of the sea.",
+  "answer": "Along the harbor wall, in the water near the dock",
+  "right": 1
+ },
+ {
+  "photo": 2414492,
+  "source": "graph",
+  "question": "What color is the water?",
+  "human": "The water is blue.",
+  "answer": "Blue",
+  "right": 1
+ },
+ {
+  "photo": 2414492,
+  "source": "graph",
+  "question": "What color is the water?",
+  "human": "Green.",
+  "answer": "Blue",
+  "right": 0
+ },
+ {
+  "photo": 2414492,
+  "source": "graph",
+  "question": "Where are the boats parked?",
+  "human": "In the water near the bank of the sea.",
+  "answer": "In the water",
+  "right": 1
+ },
+ {
+  "photo": 2414492,
+  "source": "both",
+  "question": "What color is the water?",
+  "human": "The water is blue.",
+  "answer": "Blue (turquoise)",
+  "right": 1
+ },
+ {
+  "photo": 2414492,
+  "source": "both",
+  "question": "What color is the water?",
+  "human": "Green.",
+  "answer": "Blue (turquoise)",
+  "right": 0
+ },
+ {
+  "photo": 2414492,
+  "source": "both",
+  "question": "Where are the boats parked?",
+  "human": "In the water near the bank of the sea.",
+  "answer": "Along the waterfront by the stone ledge",
+  "right": 1
+ },
+ {
+  "photo": 2409892,
+  "source": "photo",
+  "question": "What color is the boy painting with?",
+  "human": "Orange.",
+  "answer": "Orange (red-orange)",
+  "right": 1
+ },
+ {
+  "photo": 2409892,
+  "source": "photo",
+  "question": "What color is in the container?",
+  "human": "Orange.",
+  "answer": "Orange (red-orange paint)",
+  "right": 1
+ },
+ {
+  "photo": 2409892,
+  "source": "photo",
+  "question": "What color are the brush handles?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2409892,
+  "source": "graph",
+  "question": "What color is the boy painting with?",
+  "human": "Orange.",
+  "answer": "Yellow",
+  "right": 0
+ },
+ {
+  "photo": 2409892,
+  "source": "graph",
+  "question": "What color is in the container?",
+  "human": "Orange.",
+  "answer": "Yellow",
+  "right": 0
+ },
+ {
+  "photo": 2409892,
+  "source": "graph",
+  "question": "What color are the brush handles?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2409892,
+  "source": "both",
+  "question": "What color is the boy painting with?",
+  "human": "Orange.",
+  "answer": "Red and orange",
+  "right": 0
+ },
+ {
+  "photo": 2409892,
+  "source": "both",
+  "question": "What color is in the container?",
+  "human": "Orange.",
+  "answer": "Red and orange paint",
+  "right": 0
+ },
+ {
+  "photo": 2409892,
+  "source": "both",
+  "question": "What color are the brush handles?",
+  "human": "Yellow.",
+  "answer": "Yellow",
+  "right": 1
+ },
+ {
+  "photo": 2338246,
+  "source": "photo",
+  "question": "What color is the tennis player's hair?",
+  "human": "Brown.",
+  "answer": "Hair is brown/dark.",
+  "right": 1
+ },
+ {
+  "photo": 2338246,
+  "source": "photo",
+  "question": "What color is the man to the right's shirt?",
+  "human": "Red.",
+  "answer": "Red shirt.",
+  "right": 1
+ },
+ {
+  "photo": 2338246,
+  "source": "photo",
+  "question": "What color is the tennis player wearing?",
+  "human": "White.",
+  "answer": "White outfit.",
+  "right": 1
+ },
+ {
+  "photo": 2338246,
+  "source": "graph",
+  "question": "What color is the tennis player's hair?",
+  "human": "Brown.",
+  "answer": "Brown",
+  "right": 1
+ },
+ {
+  "photo": 2338246,
+  "source": "graph",
+  "question": "What color is the man to the right's shirt?",
+  "human": "Red.",
+  "answer": "Red, white, and black",
+  "right": 0
+ },
+ {
+  "photo": 2338246,
+  "source": "graph",
+  "question": "What color is the tennis player wearing?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2338246,
+  "source": "both",
+  "question": "What color is the tennis player's hair?",
+  "human": "Brown.",
+  "answer": "Hair: dark brown",
+  "right": 1
+ },
+ {
+  "photo": 2338246,
+  "source": "both",
+  "question": "What color is the man to the right's shirt?",
+  "human": "Red.",
+  "answer": "Shirt: red, white, and black",
+  "right": 0
+ },
+ {
+  "photo": 2338246,
+  "source": "both",
+  "question": "What color is the tennis player wearing?",
+  "human": "White.",
+  "answer": "White",
+  "right": 1
+ },
+ {
+  "photo": 2375247,
+  "source": "photo",
+  "question": "What are the steps made of?",
+  "human": "Wood.",
+  "answer": "Wood",
+  "right": 1
+ },
+ {
+  "photo": 2375247,
+  "source": "photo",
+  "question": "What green edible item is displayed?",
+  "human": "Grass.",
+  "answer": "Grass",
+  "right": 1
+ },
+ {
+  "photo": 2375247,
+  "source": "photo",
+  "question": "What color are the bears?",
+  "human": "Black.",
+  "answer": "Black",
+  "right": 1
+ },
+ {
+  "photo": 2375247,
+  "source": "graph",
+  "question": "What are the steps made of?",
+  "human": "Wood.",
+  "answer": "Wooden",
+  "right": 1
+ },
+ {
+  "photo": 2375247,
+  "source": "graph",
+  "question": "What green edible item is displayed?",
+  "human": "Grass.",
+  "answer": "Grass",
+  "right": 1
+ },
+ {
+  "photo": 2375247,
+  "source": "graph",
+  "question": "What color are the bears?",
+  "human": "Black.",
+  "answer": "Black",
+  "right": 1
+ },
+ {
+  "photo": 2375247,
+  "source": "both",
+  "question": "What are the steps made of?",
+  "human": "Wood.",
+  "answer": "Wooden",
+  "right": 1
+ },
+ {
+  "photo": 2375247,
+  "source": "both",
+  "question": "What green edible item is displayed?",
+  "human": "Grass.",
+  "answer": "Grass",
+  "right": 1
+ },
+ {
+  "photo": 2375247,
+  "source": "both",
+  "question": "What color are the bears?",
+  "human": "Black.",
+  "answer": "Black",
+  "right": 1
+ },
+ {
+  "photo": 2344672,
+  "source": "photo",
+  "question": "What is in the background?",
+  "human": "Houses.",
+  "answer": "Houses and trees along a residential street",
+  "right": 1
+ },
+ {
+  "photo": 2344672,
+  "source": "photo",
+  "question": "What vehicles are in the background?",
+  "human": "Cars.",
+  "answer": "A silver sedan and a white car parked by the curb",
+  "right": 1
+ },
+ {
+  "photo": 2344672,
+  "source": "photo",
+  "question": "What type of sign is shown?",
+  "human": "A stop sign.",
+  "answer": "Red octagonal stop sign",
+  "right": 1
+ },
+ {
+  "photo": 2344672,
+  "source": "graph",
+  "question": "What is in the background?",
+  "human": "Houses.",
+  "answer": "Houses, porches, and leafless trees",
+  "right": 1
+ },
+ {
+  "photo": 2344672,
+  "source": "graph",
+  "question": "What vehicles are in the background?",
+  "human": "Cars.",
+  "answer": "Cars (white car, silver car, and another car)",
+  "right": 1
+ },
+ {
+  "photo": 2344672,
+  "source": "graph",
+  "question": "What type of sign is shown?",
+  "human": "A stop sign.",
+  "answer": "Stop sign and street sign",
+  "right": 1
+ },
+ {
+  "photo": 2344672,
+  "source": "both",
+  "question": "What is in the background?",
+  "human": "Houses.",
+  "answer": "Houses, trees, and a street",
+  "right": 1
+ },
+ {
+  "photo": 2344672,
+  "source": "both",
+  "question": "What vehicles are in the background?",
+  "human": "Cars.",
+  "answer": "Silver car, white car",
+  "right": 1
+ },
+ {
+  "photo": 2344672,
+  "source": "both",
+  "question": "What type of sign is shown?",
+  "human": "A stop sign.",
+  "answer": "Stop sign (octagonal, red and white)",
+  "right": 1
+ },
+ {
+  "photo": 2390690,
+  "source": "photo",
+  "question": "What do the women wear on the heads?",
+  "human": "Scarf head coverings.",
+  "answer": "Headscarves (pink/red scarves)",
+  "right": 1
+ },
+ {
+  "photo": 2390690,
+  "source": "photo",
+  "question": "How do the boys' mood appear?",
+  "human": "Happy.",
+  "answer": "Happy/smiling",
+  "right": 1
+ },
+ {
+  "photo": 2390690,
+  "source": "photo",
+  "question": "Where is the cinder block building?",
+  "human": "Behind the animals.",
+  "answer": "Behind the sheep, in the background",
+  "right": 1
+ },
+ {
+  "photo": 2390690,
+  "source": "graph",
+  "question": "What do the women wear on the heads?",
+  "human": "Scarf head coverings.",
+  "answer": "Scarves.",
+  "right": 1
+ },
+ {
+  "photo": 2390690,
+  "source": "graph",
+  "question": "How do the boys' mood appear?",
+  "human": "Happy.",
+  "answer": "Smiling, happy.",
+  "right": 1
+ },
+ {
+  "photo": 2390690,
+  "source": "graph",
+  "question": "Where is the cinder block building?",
+  "human": "Behind the animals.",
+  "answer": "The stone house, run down, against the gray sky.",
+  "right": 0
+ },
+ {
+  "photo": 2390690,
+  "source": "both",
+  "question": "What do the women wear on the heads?",
+  "human": "Scarf head coverings.",
+  "answer": "Scarves (headscarves/pink hijabs)",
+  "right": 1
+ },
+ {
+  "photo": 2390690,
+  "source": "both",
+  "question": "How do the boys' mood appear?",
+  "human": "Happy.",
+  "answer": "Happy and smiling",
+  "right": 1
+ },
+ {
+  "photo": 2390690,
+  "source": "both",
+  "question": "Where is the cinder block building?",
+  "human": "Behind the animals.",
+  "answer": "In front of the house, behind the boys",
+  "right": 0
+ },
+ {
+  "photo": 2409670,
+  "source": "photo",
+  "question": "Where is the table?",
+  "human": "Under orange boxes.",
+  "answer": "The table is wooden, under the boxes.",
+  "right": 1
+ },
+ {
+  "photo": 2409670,
+  "source": "photo",
+  "question": "How many cardboard boxes are there?",
+  "human": "2.",
+  "answer": "There are two cardboard boxes.",
+  "right": 1
+ },
+ {
+  "photo": 2409670,
+  "source": "photo",
+  "question": "What does the box say?",
+  "human": "Agricultura Biologica.",
+  "answer": "The box says \"AGRICOLTURA BIOLOGICA.\"",
+  "right": 1
+ },
+ {
+  "photo": 2409670,
+  "source": "graph",
+  "question": "Where is the table?",
+  "human": "Under orange boxes.",
+  "answer": "Under the oranges, on the boxes",
+  "right": 0
+ },
+ {
+  "photo": 2409670,
+  "source": "graph",
+  "question": "How many cardboard boxes are there?",
+  "human": "2.",
+  "answer": "2",
+  "right": 1
+ },
+ {
+  "photo": 2409670,
+  "source": "graph",
+  "question": "What does the box say?",
+  "human": "Agricultura Biologica.",
+  "answer": "Organic Italian oranges",
+  "right": 0
+ },
+ {
+  "photo": 2409670,
+  "source": "both",
+  "question": "Where is the table?",
+  "human": "Under orange boxes.",
+  "answer": "Under the boxes, on a brown wooden table.",
+  "right": 1
+ },
+ {
+  "photo": 2409670,
+  "source": "both",
+  "question": "How many cardboard boxes are there?",
+  "human": "2.",
+  "answer": "Two cardboard boxes.",
+  "right": 1
+ },
+ {
+  "photo": 2409670,
+  "source": "both",
+  "question": "What does the box say?",
+  "human": "Agricultura Biologica.",
+  "answer": "\"AGRICOLTURA BIOLOGICA.\"",
+  "right": 1
+ },
+ {
+  "photo": 2349327,
+  "source": "photo",
+  "question": "What color is the photo?",
+  "human": "Black and white.",
+  "answer": "Black and white",
+  "right": 1
+ },
+ {
+  "photo": 2349327,
+  "source": "photo",
+  "question": "What is above the car?",
+  "human": "Umbrella.",
+  "answer": "An umbrella",
+  "right": 1
+ },
+ {
+  "photo": 2349327,
+  "source": "photo",
+  "question": "What kind of car is this?",
+  "human": "Old.",
+  "answer": "Vintage convertible sports car",
+  "right": 1
+ },
+ {
+  "photo": 2349327,
+  "source": "graph",
+  "question": "What color is the photo?",
+  "human": "Black and white.",
+  "answer": "Black and white",
+  "right": 1
+ },
+ {
+  "photo": 2349327,
+  "source": "graph",
+  "question": "What is above the car?",
+  "human": "Umbrella.",
+  "answer": "Archway",
+  "right": 0
+ },
+ {
+  "photo": 2349327,
+  "source": "graph",
+  "question": "What kind of car is this?",
+  "human": "Old.",
+  "answer": "Antique convertible",
+  "right": 1
+ },
+ {
+  "photo": 2349327,
+  "source": "both",
+  "question": "What color is the photo?",
+  "human": "Black and white.",
+  "answer": "Black and white",
+  "right": 1
+ },
+ {
+  "photo": 2349327,
+  "source": "both",
+  "question": "What is above the car?",
+  "human": "Umbrella.",
+  "answer": "Umbrella",
+  "right": 1
+ },
+ {
+  "photo": 2349327,
+  "source": "both",
+  "question": "What kind of car is this?",
+  "human": "Old.",
+  "answer": "Vintage convertible",
+  "right": 1
+ },
+ {
+  "photo": 2321623,
+  "source": "photo",
+  "question": "What is the color of the grass?",
+  "human": "Green.",
+  "answer": "Green",
+  "right": 1
+ },
+ {
+  "photo": 2321623,
+  "source": "photo",
+  "question": "How many giraffes on the field?",
+  "human": "Two.",
+  "answer": "Two",
+  "right": 1
+ },
+ {
+  "photo": 2321623,
+  "source": "photo",
+  "question": "What is on the field?",
+  "human": "Giraffe.",
+  "answer": "Giraffes",
+  "right": 1
+ },
+ {
+  "photo": 2321623,
+  "source": "graph",
+  "question": "What is the color of the grass?",
+  "human": "Green.",
+  "answer": "Green",
+  "right": 1
+ },
+ {
+  "photo": 2321623,
+  "source": "graph",
+  "question": "How many giraffes on the field?",
+  "human": "Two.",
+  "answer": "Five giraffes",
+  "right": 0
+ },
+ {
+  "photo": 2321623,
+  "source": "graph",
+  "question": "What is on the field?",
+  "human": "Giraffe.",
+  "answer": "Giraffes, grass, rocks, trees, animals",
+  "right": 0
+ },
+ {
+  "photo": 2321623,
+  "source": "both",
+  "question": "What is the color of the grass?",
+  "human": "Green.",
+  "answer": "Green and brown",
+  "right": 0
+ },
+ {
+  "photo": 2321623,
+  "source": "both",
+  "question": "How many giraffes on the field?",
+  "human": "Two.",
+  "answer": "Two giraffes",
+  "right": 1
+ },
+ {
+  "photo": 2321623,
+  "source": "both",
+  "question": "What is on the field?",
+  "human": "Giraffe.",
+  "answer": "Giraffes, grass, and dirt ground",
+  "right": 1
+ },
+ {
+  "photo": 2367086,
+  "source": "photo",
+  "question": "What says Radio Shack?",
+  "human": "Store sign.",
+  "answer": "Radio Shack (sign on the storefront)",
+  "right": 1
+ },
+ {
+  "photo": 2367086,
+  "source": "photo",
+  "question": "Who is riding the bike?",
+  "human": "The man.",
+  "answer": "A woman in a headscarf",
+  "right": 0
+ },
+ {
+  "photo": 2367086,
+  "source": "photo",
+  "question": "What is on the road?",
+  "human": "Black car.",
+  "answer": "A bus, cars, and a crosswalk",
+  "right": 0
+ },
+ {
+  "photo": 2367086,
+  "source": "graph",
+  "question": "What says Radio Shack?",
+  "human": "Store sign.",
+  "answer": "Radio Shack (symbol#39 on the store, radio shack#38)",
+  "right": 0
+ },
+ {
+  "photo": 2367086,
+  "source": "graph",
+  "question": "Who is riding the bike?",
+  "human": "The man.",
+  "answer": "Man (man#11, also person#51)",
+  "right": 1
+ },
+ {
+  "photo": 2367086,
+  "source": "graph",
+  "question": "What is on the road?",
+  "human": "Black car.",
+  "answer": "Car (car#28, with license plate#30 on it)",
+  "right": 1
+ },
+ {
+  "photo": 2367086,
+  "source": "both",
+  "question": "What says Radio Shack?",
+  "human": "Store sign.",
+  "answer": "Radio Shack sign (on building)",
+  "right": 1
+ },
+ {
+  "photo": 2367086,
+  "source": "both",
+  "question": "Who is riding the bike?",
+  "human": "The man.",
+  "answer": "Man on bike",
+  "right": 1
+ },
+ {
+  "photo": 2367086,
+  "source": "both",
+  "question": "What is on the road?",
+  "human": "Black car.",
+  "answer": "Car(s) and bus",
+  "right": 0
+ },
+ {
+  "photo": 2357263,
+  "source": "photo",
+  "question": "What is the focus of this picture?",
+  "human": "Animal drive.",
+  "answer": "A herd of sheep and a cow being led along a dirt road",
+  "right": 1
+ },
+ {
+  "photo": 2357263,
+  "source": "photo",
+  "question": "What color coat does is the person wearing?",
+  "human": "Blue.",
+  "answer": "Red (the person wears a red/maroon top)",
+  "right": 0
+ },
+ {
+  "photo": 2357263,
+  "source": "photo",
+  "question": "What animals are shown?",
+  "human": "Cow, sheep, dog.",
+  "answer": "Sheep and cow (cattle)",
+  "right": 0
+ },
+ {
+  "photo": 2357263,
+  "source": "graph",
+  "question": "What is the focus of this picture?",
+  "human": "Animal drive.",
+  "answer": "Farmers herding cows and sheep across a hillside",
+  "right": 1
+ },
+ {
+  "photo": 2357263,
+  "source": "graph",
+  "question": "What color coat does is the person wearing?",
+  "human": "Blue.",
+  "answer": "Brown",
+  "right": 0
+ },
+ {
+  "photo": 2357263,
+  "source": "graph",
+  "question": "What animals are shown?",
+  "human": "Cow, sheep, dog.",
+  "answer": "Cows and sheep",
+  "right": 0
+ },
+ {
+  "photo": 2357263,
+  "source": "both",
+  "question": "What is the focus of this picture?",
+  "human": "Animal drive.",
+  "answer": "A herd of sheep and cows walking along a dirt path.",
+  "right": 1
+ },
+ {
+  "photo": 2357263,
+  "source": "both",
+  "question": "What color coat does is the person wearing?",
+  "human": "Blue.",
+  "answer": "Blue.",
+  "right": 1
+ },
+ {
+  "photo": 2357263,
+  "source": "both",
+  "question": "What animals are shown?",
+  "human": "Cow, sheep, dog.",
+  "answer": "Cows and sheep.",
+  "right": 0
+ },
+ {
+  "photo": 2363888,
+  "source": "photo",
+  "question": "What on the border of the one way sign?",
+  "human": "Black border.",
+  "answer": "White border",
+  "right": 0
+ },
+ {
+  "photo": 2363888,
+  "source": "photo",
+  "question": "What color is the stop sign?",
+  "human": "Red and white.",
+  "answer": "Red",
+  "right": 0
+ },
+ {
+  "photo": 2363888,
+  "source": "photo",
+  "question": "How is the stop sign shaped?",
+  "human": "Octagon.",
+  "answer": "Octagon",
+  "right": 1
+ },
+ {
+  "photo": 2363888,
+  "source": "graph",
+  "question": "What on the border of the one way sign?",
+  "human": "Black border.",
+  "answer": "Words, likely black letters",
+  "right": 0
+ },
+ {
+  "photo": 2363888,
+  "source": "graph",
+  "question": "What color is the stop sign?",
+  "human": "Red and white.",
+  "answer": "Red",
+  "right": 0
+ },
+ {
+  "photo": 2363888,
+  "source": "graph",
+  "question": "How is the stop sign shaped?",
+  "human": "Octagon.",
+  "answer": "Octagon",
+  "right": 1
+ },
+ {
+  "photo": 2363888,
+  "source": "both",
+  "question": "What on the border of the one way sign?",
+  "human": "Black border.",
+  "answer": "White border/letters on the one way sign",
+  "right": 0
+ },
+ {
+  "photo": 2363888,
+  "source": "both",
+  "question": "What color is the stop sign?",
+  "human": "Red and white.",
+  "answer": "Red",
+  "right": 0
+ },
+ {
+  "photo": 2363888,
+  "source": "both",
+  "question": "How is the stop sign shaped?",
+  "human": "Octagon.",
+  "answer": "Octagon",
+  "right": 1
+ }
+]
